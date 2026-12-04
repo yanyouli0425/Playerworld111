@@ -1,3 +1,4 @@
+import { assetPath } from './assetPaths.js'
 import { HOURLY_RATE } from './pricing.js'
 
 export const shopMenuCategories = [
@@ -31,7 +32,7 @@ const templates = [
 ]
 
 export const shopMenuItems = templates.map(([category, title, image, people, hours, description, configurable], index) => ({
-  id: `menu-${index + 1}`, category, title, image: `/images/${image}.png`, people, hours, price: HOURLY_RATE * people * hours,
+  id: `menu-${index + 1}`, category, title, image: assetPath(`/images/${image}.png`), people, hours, price: HOURLY_RATE * people * hours,
   description, configurable, sold: 38 + (index * 37) % 220,
   badge: index % 3 === 0 ? '套餐' : '',
   variants: [

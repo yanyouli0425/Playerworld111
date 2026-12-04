@@ -1,3 +1,4 @@
+import { assetPath } from './assetPaths.js'
 import { HOURLY_RATE } from './pricing.js'
 import { specialOrderGames } from './games.js'
 
@@ -65,5 +66,5 @@ export const specialOrders = specialOrderGames.flatMap(game => packageTemplates.
   shopTier: shopTiers[service.shop],
   categoryLabel: game.orderTypes.find(category => category.id === service.category).label,
   hours: game.id === 'delta' ? service.hours : service.category === 'escort' ? 2 : service.hours,
-  image: `/images/${service.category}.png`,
+  image: assetPath(`/images/${service.category}.png`),
 }))).map(service => ({ ...service, price: HOURLY_RATE * service.people * service.hours }))
