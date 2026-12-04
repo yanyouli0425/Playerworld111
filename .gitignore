@@ -1,0 +1,85 @@
+# ===== macOS =====
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ===== 编辑器 / IDE =====
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+.vimrc.local
+
+# ===== 日志 =====
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ===== Node.js =====
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+
+# ===== Java / Kotlin =====
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ===== Go =====
+/vendor/
+*.exe
+*.test
+*.out
+
+# ===== Rust =====
+/target/
+Cargo.lock
+
+# ===== C / C++ =====
+*.o
+*.obj
+*.so
+*.dylib
+
+# ===== 系统 / 临时文件 =====
+*.tmp
+*.temp
+*.bak
+*.old
+Thumbs.db
+
+# ===== 密钥 / 凭证 =====
+*.pem
+*.key
+secrets/
