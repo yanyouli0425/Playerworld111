@@ -32,6 +32,10 @@ h1 { margin: 0; font-size: 30px; line-height: 1.2; font-weight: 700; letter-spac
 @supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) { .tabbar { background: #f1f4fa; } .round-button { background: #fff; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
 
+.companion-gender { display:inline-block; flex:none; font-family:Arial,sans-serif; font-weight:600; text-align:center; }
+.companion-gender.female { color:#cb8b9e; }
+.companion-gender.male { color:#7d9bbd; }
+
 /* A light, translucent control layer; content remains on opaque surfaces. */
 .glass-control.glass-control.glass-control {
   width: 44px; height: 44px; flex: none; border-radius: 50%;

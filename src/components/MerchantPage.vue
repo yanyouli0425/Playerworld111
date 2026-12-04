@@ -1,10 +1,9 @@
 <script setup>
-import GlassIconButton from './GlassIconButton.vue'
 import { computed, ref } from 'vue'
 
 const tiers = ['经济型', '标准型', '舒适型', '高端型', '尊享型']
 const selected = ref('')
-const merchant = ref(null)
+const emit = defineEmits(['open-shop'])
 const merchants = [
   { name: '星序电竞', tier: '经济型', cover: 'one', caption: '轻松组队 · 快乐开局' },
   { name: '同行电竞', tier: '标准型', cover: 'two', caption: '发现适合你的伙伴' },
@@ -19,24 +18,18 @@ function selectTier(tier) { selected.value = selected.value === tier ? '' : tier
 
 <template>
   <div class="merchant-page">
-    <template v-if="!merchant">
       <header class="page-header"><h1>商家</h1></header>
       <div class="tiers" role="group" aria-label="商家类型筛选">
         <button v-for="tier in tiers" :key="tier" type="button" :class="{ chosen: selected === tier }" :aria-pressed="selected === tier" @click="selectTier(tier)">{{ tier }}</button>
       </div>
       <p class="demo-note">以下为示例商家</p>
       <div class="merchant-list">
-        <button v-for="item in visible" :key="item.name" class="merchant-row" type="button" @click="merchant = item">
+        <button v-for="item in visible" :key="item.name" class="merchant-row" type="button" @click="emit('open-shop', { shopName: item.name, tier: item.tier })">
           <span class="cover" :class="item.cover" aria-label="示例商家封面"><span class="cover-mark">PLAY<br>TOGETHER</span><span class="cover-foot">商家封面示例</span></span>
           <span class="merchant-info"><strong>{{ item.name }}</strong><span class="tier-label">{{ item.tier }}</span><span class="caption">{{ item.caption }}</span></span>
           <span class="arrow" aria-hidden="true">›</span>
         </button>
       </div>
-    </template>
-    <template v-else>
-      <header class="page-header detail-title"><GlassIconButton aria-label="返回商家列表" @click="merchant = null" /><h1>{{ merchant.name }}</h1></header>
-      <div class="shop-detail"><span class="detail-tier">{{ merchant.tier }}</span><h2>{{ merchant.name }}</h2><p>这是演示商家，店铺详情尚未接入。</p><button type="button" @click="merchant = null">返回商家列表</button></div>
-    </template>
   </div>
 </template>
 

@@ -4,9 +4,12 @@ import GlassIconButton from './GlassIconButton.vue'
 import GlassActionBar from './GlassActionBar.vue'
 import { GlassMenu, GlassMenuItem } from '../../vendor/glassy-liquid/src/vue/index.ts'
 import ThreeDMarquee from './ThreeDMarquee.vue'
+import OrderConfirmationPage from './OrderConfirmationPage.vue'
+import { playerLevels } from '../data/playerLevels.js'
+import { HOURLY_RATE, formatPrice } from '../data/pricing.js'
+import { DEMO_RESPONSE_LIMIT, MAX_ORDER_HOURS, missingOrderFields } from '../data/orderRules.js'
 
 const emit = defineEmits(['back'])
-const service = ref('陪玩服务')
 const game = ref('')
 const people = ref(1)
 const gameMenuOpen = ref(false)
@@ -14,11 +17,16 @@ const hours = ref(1)
 const requirement = ref('')
 const gameInfo = ref('')
 const playerLevel = ref('')
-const error = ref('')
+const missingFields = computed(() => missingOrderFields({ game: game.value, playerLevel: playerLevel.value, gameInfo: gameInfo.value, people: people.value, hours: hours.value }))
+const canPublish = computed(() => missingFields.value.length === 0)
+const formHint = computed(() => canPublish.value
+  ? '必填项已完成，可以确认订单。'
+  : `请先${missingFields.value[0]}。${missingFields.value.length > 1 ? `还有 ${missingFields.value.length} 项必填内容待完成。` : ''}`)
 const reviewing = ref(false)
 const gameOptions = ['三角洲行动', '其他游戏']
-const hourLabel = computed(() => `${hours.value} 小时`)
-function changeHours(value) { hours.value = Math.max(1, Math.min(24, hours.value + value)) }
+const estimatedPrice = computed(() => formatPrice(HOURLY_RATE * people.value * hours.value))
+function changeHours(value) { hours.value = Math.max(1, Math.min(MAX_ORDER_HOURS, hours.value + value)) }
+function changePeople(value) { people.value = Math.max(1, Math.min(DEMO_RESPONSE_LIMIT, people.value + value)) }
 function selectGame(item) { game.value = item; gameMenuOpen.value = false }
 function closeGameMenuOnEscape(event) {
   if (!gameMenuOpen.value) return
@@ -27,57 +35,49 @@ function closeGameMenuOnEscape(event) {
   gameMenuOpen.value = false
 }
 function review() {
-  if (!game.value) {
-    error.value = '请先选择游戏。'
-    return
-  }
-  error.value = ''
+  if (!canPublish.value) return
+  gameInfo.value = gameInfo.value.trim()
   reviewing.value = true
   window.scrollTo({ top: 0, behavior: 'auto' })
 }
 </script>
 
 <template>
-  <div class="quick-order" @keydown.esc.capture="closeGameMenuOnEscape">
-    <header class="header" :class="{ 'header-review': reviewing }">
-      <GlassIconButton :aria-label="reviewing ? '返回修改需求' : '返回首页'" @click="reviewing ? reviewing = false : emit('back')" />
+  <div class="quick-order" :class="{ reviewing }" @keydown.esc.capture="closeGameMenuOnEscape">
+    <header v-if="!reviewing" class="header">
+      <GlassIconButton aria-label="返回首页" @click="emit('back')" />
     </header>
 
     <template v-if="!reviewing">
       <ThreeDMarquee />
 
-      <form class="form compact-form" @submit.prevent="review">
-        <h2 class="service-heading" id="service-heading">陪玩服务</h2>
+      <form class="form compact-form" novalidate @submit.prevent="review">
+        <div class="service-title-row"><h2 class="service-heading" id="service-heading">陪玩服务</h2><span class="required-legend">* 为必填项</span></div>
         <section class="compact-fields" aria-labelledby="service-heading">
-          <div class="compact-row game-row"><span class="field-label">选择游戏</span><div class="compact-options" role="group" aria-label="选择游戏"><button v-for="item in gameOptions" :key="item" type="button" :class="{selected: game === item}" :aria-pressed="game === item" @click="selectGame(item)">{{ item }}</button></div><GlassMenu v-model:open="gameMenuOpen" class="game-menu" placement="bottom-end" @select="selectGame">
+          <div class="compact-row game-row"><span class="field-label required-label">选择游戏<span class="required-mark" aria-hidden="true">*</span></span><div class="compact-options" role="group" aria-label="选择游戏（必填）" aria-describedby="quick-form-hint"><button v-for="item in gameOptions" :key="item" type="button" :class="{selected: game === item}" :aria-pressed="game === item" @click="selectGame(item)">{{ item }}</button></div><GlassMenu v-model:open="gameMenuOpen" class="game-menu" placement="bottom-end" @select="selectGame">
             <button slot="trigger" type="button" class="dropdown-trigger" :aria-expanded="gameMenuOpen" aria-label="展开游戏选项" aria-haspopup="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
             <GlassMenuItem v-for="item in gameOptions" :key="item" :value="item" checkable :checked="game === item" group="games">{{ item }}</GlassMenuItem>
           </GlassMenu></div>
-          <div class="compact-row"><span class="field-label">陪玩人数</span><div class="compact-duration people" role="group" aria-label="陪玩人数"><button type="button" aria-label="减少陪玩人数" :disabled="people <= 1" @click="people = Math.max(1, people - 1)">−</button><span>{{ people }}人</span><button type="button" aria-label="增加陪玩人数" @click="people++">+</button></div><div class="compact-duration"><span>时长</span><button type="button" aria-label="减少一小时" :disabled="hours <= 1" @click="changeHours(-1)">−</button><span>{{ hours }}小时</span><button type="button" aria-label="增加一小时" :disabled="hours >= 24" @click="changeHours(1)">+</button></div></div>
+          <div class="compact-row"><span class="field-label">陪玩人数</span><div class="compact-duration people" role="group" aria-label="陪玩人数"><button type="button" aria-label="减少陪玩人数" :disabled="people <= 1" @click="changePeople(-1)">−</button><span>{{ people }}人</span><button type="button" aria-label="增加陪玩人数" :disabled="people >= DEMO_RESPONSE_LIMIT" @click="changePeople(1)">+</button></div><div class="compact-duration"><span>时长</span><button type="button" aria-label="减少一小时" :disabled="hours <= 1" @click="changeHours(-1)">−</button><span>{{ hours }}小时</span><button type="button" aria-label="增加一小时" :disabled="hours >= MAX_ORDER_HOURS" @click="changeHours(1)">+</button></div></div>
           <div class="compact-row split-row">
-            <div class="split-item"><label class="field-label" for="quick-player-level">陪玩级别</label><select id="quick-player-level" v-model="playerLevel"><option value="">请选择</option><option>一级陪玩</option><option>二级陪玩</option><option>三级陪玩</option></select></div>
-            <div class="split-item"><label class="field-label" for="quick-game-info">游戏信息</label><input id="quick-game-info" v-model="gameInfo" maxlength="80" placeholder="游戏 ID / 组队码" /></div>
+            <div class="split-item"><label class="field-label" for="quick-player-level">陪玩级别<span class="required-mark" aria-hidden="true">*</span></label><select id="quick-player-level" v-model="playerLevel" required aria-describedby="quick-form-hint"><option value="">请选择</option><option v-for="level in playerLevels" :key="level.number" :value="level.value">{{ level.value }}</option></select></div>
+            <div class="split-item"><label class="field-label" for="quick-game-info">游戏信息<span class="required-mark" aria-hidden="true">*</span></label><input id="quick-game-info" v-model="gameInfo" required aria-describedby="quick-form-hint" maxlength="80" placeholder="游戏 ID / 组队码" /></div>
           </div>
           <div class="compact-row"><label class="field-label" for="quick-requirement">服务要求</label><input id="quick-requirement" v-model="requirement" maxlength="200" placeholder="填写需求（选填）" /></div>
         </section>
-        <p v-if="error" class="compact-error" role="alert">{{ error }}</p>
+        <p v-if="people >= DEMO_RESPONSE_LIMIT" class="compact-limit-hint" role="status">本次演示最多选择 {{ DEMO_RESPONSE_LIMIT }} 位陪玩。</p>
+        <p id="quick-form-hint" class="compact-error" :class="{ 'form-ready': canPublish }" role="status" aria-live="polite" aria-atomic="true">{{ formHint }}</p>
         <GlassActionBar class="compact-action">
-          <div class="estimate" aria-label="预估价格，示例金额 28.6 元，价格规则待确认">
+          <div class="estimate" :aria-label="`预估价格，示例金额 ${estimatedPrice} 元`">
             <span class="estimate-label">预估价格</span>
-            <strong class="estimate-price"><small>¥</small> 28.6</strong>
+            <strong class="estimate-price"><small>¥</small> {{ estimatedPrice }}</strong>
             <span class="estimate-note">示例金额 · 价格规则待确认</span>
           </div>
-          <button type="submit">发布需求</button>
+          <button type="submit" :disabled="!canPublish" aria-describedby="quick-form-hint">确认订单</button>
         </GlassActionBar>
       </form>
     </template>
-    <template v-else>
-      <section class="review-card"><div class="review-heading"><h2>需求信息</h2><span>演示</span></div>
-        <dl><div><dt>游戏</dt><dd>{{ game }}</dd></div><div><dt>服务项目</dt><dd>{{ service }}</dd></div><div><dt>陪玩人数</dt><dd>{{ people }}人</dd></div><div><dt>服务时长</dt><dd>{{ hourLabel }}</dd></div><div><dt>陪玩级别</dt><dd>{{ playerLevel || '未选择' }}</dd></div><div><dt>游戏信息</dt><dd>{{ gameInfo || '未填写' }}</dd></div><div><dt>服务要求</dt><dd>{{ requirement || '未填写' }}</dd></div></dl>
-      </section>
-      <p class="review-note">这是需求展示的演示页面，未创建或发布订单。正式流程中由平台安排派单，价格待确定。</p>
-      <button class="edit-button" type="button" @click="reviewing = false">返回修改</button>
-    </template>
+    <OrderConfirmationPage v-else :order="{ game, people, hours, playerLevel, gameInfo, requirement }" @back="reviewing = false" />
   </div>
 </template>
 
@@ -125,7 +125,7 @@ function review() {
 .split-item input, .split-item select { flex:1 1 0; min-width:0; width:0; }
 .split-item select { height:38px; padding:0 22px 0 10px; border:0; border-radius:9px; background:rgba(255,255,255,.65) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2371809a' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 7px center; color:#53647e; font:inherit; font-size:12px; appearance:none; text-overflow:ellipsis; }
 .compact-error { margin: 5px 2px 0; color: #bd4545; font-size: 12px; }
-.compact-action { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 14px -16px 0; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); border-radius: 20px; background: transparent; }
+.compact-action { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 14px -16px 0; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); border-radius:20px; background:transparent; }
 .estimate { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 1px; }
 .estimate-label { color: #7c899f; font-size: 10px; line-height: 1.15; }
 .estimate-price { color: #f25720; font-size: 23px; line-height: 1.05; letter-spacing: -.02em; }
@@ -149,4 +149,15 @@ function review() {
 .compact-duration.people { flex:none; justify-content:flex-start; }
 .quick-order :deep(.marquee-scene) { --marquee-height: min(384px, max(180px, calc(100dvh - 385px))); }
 @media (max-width: 360px) { .field-label { flex-basis: 52px; font-size: 12px; } .compact-options button { padding: 0 5px; font-size: 11px; } .compact-row { gap: 5px; } .compact-duration { gap: 2px; } .compact-duration button { width: 26px; } }
+.service-title-row { display:flex; align-items:baseline; justify-content:space-between; gap:8px; }
+.required-legend { color:#7c899f; font-size:12px; }
+.required-mark { margin-left:2px; color:#c84b36; font-size:12px; font-weight:600; }
+.compact-row .field-label { position:relative; }
+.compact-row .required-mark { position:absolute; top:-2px; right:-5px; }
+.split-item { gap:8px; }
+.compact-error { min-height:20px; margin:7px 2px 0; font-size:12px; line-height:1.6; }
+.compact-limit-hint { margin:5px 2px 0; color:#7c899f; font-size:11px; }
+.form-ready { color:#4e8067; }
+.compact-action button:disabled { background:#f1d8cd; color:#916b5c; cursor:not-allowed; }
+.quick-order :deep(.marquee-scene) { --marquee-height:min(384px, max(160px, calc(100dvh - 415px))); }
 </style>
