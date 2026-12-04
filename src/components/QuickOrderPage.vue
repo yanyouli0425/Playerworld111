@@ -1,5 +1,8 @@
 <script setup>
-import { computed, ref, onMounted, onUnmounted } from 'vue'
+import { computed, ref } from 'vue'
+import GlassIconButton from './GlassIconButton.vue'
+import GlassActionBar from './GlassActionBar.vue'
+import { GlassMenu, GlassMenuItem } from '../../vendor/glassy-liquid/src/vue/index.ts'
 import ThreeDMarquee from './ThreeDMarquee.vue'
 import OrderConfirmationPage from './OrderConfirmationPage.vue'
 import { playerLevels } from '../data/playerLevels.js'
@@ -10,7 +13,6 @@ const emit = defineEmits(['back'])
 const game = ref('')
 const people = ref(1)
 const gameMenuOpen = ref(false)
-const gameMenu = ref(null)
 const hours = ref(1)
 const requirement = ref('')
 const gameInfo = ref('')
@@ -26,14 +28,12 @@ const estimatedPrice = computed(() => formatPrice(HOURLY_RATE * people.value * h
 function changeHours(value) { hours.value = Math.max(1, Math.min(MAX_ORDER_HOURS, hours.value + value)) }
 function changePeople(value) { people.value = Math.max(1, Math.min(DEMO_RESPONSE_LIMIT, people.value + value)) }
 function selectGame(item) { game.value = item; gameMenuOpen.value = false }
-function closeGameMenu(event) {
-  if (gameMenuOpen.value && !gameMenu.value?.contains(event.target)) gameMenuOpen.value = false
+function closeGameMenuOnEscape(event) {
+  if (!gameMenuOpen.value) return
+  event.stopPropagation()
+  event.preventDefault()
+  gameMenuOpen.value = false
 }
-function closeOnEscape(event) {
-  if (event.key === 'Escape' && gameMenuOpen.value) { event.stopPropagation(); gameMenuOpen.value = false }
-}
-onMounted(() => { document.addEventListener('pointerdown', closeGameMenu); document.addEventListener('keydown', closeOnEscape, true) })
-onUnmounted(() => { document.removeEventListener('pointerdown', closeGameMenu); document.removeEventListener('keydown', closeOnEscape, true) })
 function review() {
   if (!canPublish.value) return
   gameInfo.value = gameInfo.value.trim()
@@ -43,11 +43,9 @@ function review() {
 </script>
 
 <template>
-  <div class="quick-order" :class="{ reviewing }">
+  <div class="quick-order" :class="{ reviewing }" @keydown.esc.capture="closeGameMenuOnEscape">
     <header v-if="!reviewing" class="header">
-      <button class="back" type="button" aria-label="返回首页" @click="reviewing ? reviewing = false : emit('back')">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5-7 7 7 7" /></svg>
-      </button>
+      <GlassIconButton aria-label="返回首页" @click="emit('back')" />
     </header>
 
     <template v-if="!reviewing">
@@ -56,7 +54,10 @@ function review() {
       <form class="form compact-form" novalidate @submit.prevent="review">
         <div class="service-title-row"><h2 class="service-heading" id="service-heading">陪玩服务</h2><span class="required-legend">* 为必填项</span></div>
         <section class="compact-fields" aria-labelledby="service-heading">
-          <div class="compact-row game-row"><span class="field-label required-label">选择游戏<span class="required-mark" aria-hidden="true">*</span></span><div class="compact-options" role="group" aria-label="选择游戏（必填）" aria-describedby="quick-form-hint"><button v-for="item in gameOptions" :key="item" type="button" :class="{selected: game === item}" :aria-pressed="game === item" @click="selectGame(item)">{{ item }}</button></div><div ref="gameMenu" class="game-menu"><button type="button" class="dropdown-trigger" :aria-expanded="gameMenuOpen" aria-label="展开游戏选项" aria-haspopup="menu" @click="gameMenuOpen = !gameMenuOpen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button><div v-if="gameMenuOpen" class="dropdown-panel" role="menu" aria-label="游戏选项"><button v-for="item in gameOptions" :key="item" type="button" role="menuitemradio" :aria-checked="game === item" @click="selectGame(item)">{{ item }}<span v-if="game === item">✓</span></button></div></div></div>
+          <div class="compact-row game-row"><span class="field-label required-label">选择游戏<span class="required-mark" aria-hidden="true">*</span></span><div class="compact-options" role="group" aria-label="选择游戏（必填）" aria-describedby="quick-form-hint"><button v-for="item in gameOptions" :key="item" type="button" :class="{selected: game === item}" :aria-pressed="game === item" @click="selectGame(item)">{{ item }}</button></div><GlassMenu v-model:open="gameMenuOpen" class="game-menu" placement="bottom-end" @select="selectGame">
+            <button slot="trigger" type="button" class="dropdown-trigger" :aria-expanded="gameMenuOpen" aria-label="展开游戏选项" aria-haspopup="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
+            <GlassMenuItem v-for="item in gameOptions" :key="item" :value="item" checkable :checked="game === item" group="games">{{ item }}</GlassMenuItem>
+          </GlassMenu></div>
           <div class="compact-row"><span class="field-label">陪玩人数</span><div class="compact-duration people" role="group" aria-label="陪玩人数"><button type="button" aria-label="减少陪玩人数" :disabled="people <= 1" @click="changePeople(-1)">−</button><span>{{ people }}人</span><button type="button" aria-label="增加陪玩人数" :disabled="people >= DEMO_RESPONSE_LIMIT" @click="changePeople(1)">+</button></div><div class="compact-duration"><span>时长</span><button type="button" aria-label="减少一小时" :disabled="hours <= 1" @click="changeHours(-1)">−</button><span>{{ hours }}小时</span><button type="button" aria-label="增加一小时" :disabled="hours >= MAX_ORDER_HOURS" @click="changeHours(1)">+</button></div></div>
           <div class="compact-row split-row">
             <div class="split-item"><label class="field-label" for="quick-player-level">陪玩级别<span class="required-mark" aria-hidden="true">*</span></label><select id="quick-player-level" v-model="playerLevel" required aria-describedby="quick-form-hint"><option value="">请选择</option><option v-for="level in playerLevels" :key="level.number" :value="level.value">{{ level.value }}</option></select></div>
@@ -66,14 +67,14 @@ function review() {
         </section>
         <p v-if="people >= DEMO_RESPONSE_LIMIT" class="compact-limit-hint" role="status">本次演示最多选择 {{ DEMO_RESPONSE_LIMIT }} 位陪玩。</p>
         <p id="quick-form-hint" class="compact-error" :class="{ 'form-ready': canPublish }" role="status" aria-live="polite" aria-atomic="true">{{ formHint }}</p>
-        <div class="compact-action">
+        <GlassActionBar class="compact-action">
           <div class="estimate" :aria-label="`预估价格，示例金额 ${estimatedPrice} 元`">
             <span class="estimate-label">预估价格</span>
             <strong class="estimate-price"><small>¥</small> {{ estimatedPrice }}</strong>
             <span class="estimate-note">示例金额 · 价格规则待确认</span>
           </div>
           <button type="submit" :disabled="!canPublish" aria-describedby="quick-form-hint">确认订单</button>
-        </div>
+        </GlassActionBar>
       </form>
     </template>
     <OrderConfirmationPage v-else :order="{ game, people, hours, playerLevel, gameInfo, requirement }" @back="reviewing = false" />
@@ -124,7 +125,7 @@ function review() {
 .split-item input, .split-item select { flex:1 1 0; min-width:0; width:0; }
 .split-item select { height:38px; padding:0 22px 0 10px; border:0; border-radius:9px; background:rgba(255,255,255,.65) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2371809a' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 7px center; color:#53647e; font:inherit; font-size:12px; appearance:none; text-overflow:ellipsis; }
 .compact-error { margin: 5px 2px 0; color: #bd4545; font-size: 12px; }
-.compact-action { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 14px -16px 0; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); border-radius: 18px 18px 0 0; background: rgba(255,255,255,.92); }
+.compact-action { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 14px -16px 0; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); border-radius:20px; background:transparent; }
 .estimate { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 1px; }
 .estimate-label { color: #7c899f; font-size: 10px; line-height: 1.15; }
 .estimate-price { color: #f25720; font-size: 23px; line-height: 1.05; letter-spacing: -.02em; }

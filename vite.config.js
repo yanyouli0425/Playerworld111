@@ -8,5 +8,5 @@ export default defineConfig({
   plugins: [vue(), tailwindcss()],
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
   cacheDir: '.vite-cache',
-  server: { host: true, port: 5192, strictPort: true },
+  server: { host: true, port: 5174, strictPort: true },
 })
