@@ -1,0 +1,6 @@
+/* Utilities only: preserve the existing Vue prototype's base styles. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@source "./components/ui";
+@theme { --color-primary:#ff5a13; --color-border:#dce2ed; --color-background:#f4f6fb; --color-foreground:#17233b; --color-muted:#e9edf5; }
