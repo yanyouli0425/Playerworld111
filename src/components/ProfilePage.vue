@@ -1,4 +1,5 @@
 <script setup>
+import GlassIconButton from './GlassIconButton.vue'
 import { ref } from 'vue'
 
 const view = ref('')
@@ -57,7 +58,7 @@ function goBack() { view.value = ''; window.scrollTo({ top: 0, behavior: 'auto' 
       </div>
     </template>
     <template v-else>
-      <header class="subhead"><button type="button" aria-label="返回我的" @click="goBack">‹</button><h1>{{ view }}</h1></header>
+      <header class="subhead"><GlassIconButton aria-label="返回我的" @click="goBack" /><h1>{{ view }}</h1></header>
       <template v-if="view === '动态'">
         <div class="feed-intro"><strong>平台动态</strong><span>全平台公开动态 · 示例内容</span></div>
         <article v-for="post in posts" :key="post.name" class="post">

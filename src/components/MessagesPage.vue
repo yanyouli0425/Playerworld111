@@ -1,4 +1,5 @@
 <script setup>
+import GlassIconButton from './GlassIconButton.vue'
 import { ref } from 'vue'
 
 const active = ref(null)
@@ -25,7 +26,7 @@ const messages = [
       </div>
     </template>
     <template v-else>
-      <header class="page-header detail-title"><button class="back" type="button" aria-label="返回消息列表" @click="active = null">‹</button><h1>{{ active.name }}</h1></header>
+      <header class="page-header detail-title"><GlassIconButton aria-label="返回消息列表" @click="active = null" /><h1>{{ active.name }}</h1></header>
       <div v-if="active.id.startsWith('store')" class="conversation">
         <p class="demo-hint">机器人推送示例</p>
         <div class="bubble-row"><span class="avatar small" :class="active.kind">{{ active.avatar }}</span><div class="push-card"><span class="card-label">订单信息</span><strong>陪玩服务 · 示例订单</strong><p>服务状态：已完成</p><span class="card-foot">订单详情示意</span></div></div>

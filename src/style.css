@@ -31,3 +31,32 @@ h1 { margin: 0; font-size: 30px; line-height: 1.2; font-weight: 700; letter-spac
 .search-form svg { width: 18px; height: 18px; flex: none; }.search-form input { min-width: 0; flex: 1; border: 0; outline: 0; background: transparent; font-size: 14px; }.search-form button { color: #2468eb; background: transparent; border: 0; font-size: 14px; }.search-form + .detail-copy { margin-top: 16px; }
 @supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) { .tabbar { background: #f1f4fa; } .round-button { background: #fff; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+
+/* A light, translucent control layer; content remains on opaque surfaces. */
+.glass-control.glass-control.glass-control {
+  width: 44px; height: 44px; flex: none; border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.88); color: #243550;
+  background: linear-gradient(145deg, rgba(255,255,255,.52), rgba(235,242,252,.20));
+  box-shadow: 0 5px 18px rgba(39,57,96,.10), inset 0 1px 1px rgba(255,255,255,.95), inset 0 -1px 1px rgba(105,131,173,.12);
+  -webkit-backdrop-filter: blur(20px) saturate(155%); backdrop-filter: blur(20px) saturate(155%);
+  transition: background .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+.glass-control:active { transform: scale(.95); }
+.tabbar {
+  background: linear-gradient(155deg, rgba(255,255,255,.38), rgba(231,239,251,.22));
+  border-color: rgba(255,255,255,.72);
+  box-shadow: 0 10px 30px rgba(23,38,68,.18), inset 0 1px 1px rgba(255,255,255,.95), inset 0 -1px 1px rgba(105,131,173,.20);
+  -webkit-backdrop-filter: blur(16px) saturate(170%); backdrop-filter: blur(16px) saturate(170%);
+}
+.tab { color:#35445d; text-shadow:0 1px 3px rgba(255,255,255,.75); transition: color .18s ease, background-color .18s ease; }
+.tab.active { color:#1655cf; background: rgba(255,255,255,.64); box-shadow: inset 0 1px rgba(255,255,255,.9), 0 2px 8px rgba(23,38,68,.06); }
+.liquid-nav { position:fixed; z-index:10; left:50%; bottom:max(10px, env(safe-area-inset-bottom)); transform:translateX(-50%); width:min(calc(100% - 24px),456px); }
+.liquid-tabbar { width:100%; --glass-tab-bar-height:70px; --glass-accent:#2468eb; --glass-item-direction:column; --glass-item-gap:4px; font-family:inherit; }
+.liquid-tab-label { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; font-size:12px; font-weight:550; }
+.liquid-tab-label svg { width:23px; height:23px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+@supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .tabbar, .glass-control.glass-control.glass-control { background: #f3f6fb; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .tabbar, .glass-control.glass-control.glass-control { background: #f3f6fb; -webkit-backdrop-filter: none; backdrop-filter: none; }
+}

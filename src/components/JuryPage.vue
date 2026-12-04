@@ -1,4 +1,5 @@
 <script setup>
+import GlassActionBar from './GlassActionBar.vue'
 import { ref } from 'vue'
 
 // 展示交互流程的示例数据，不代表真实评审或投票结果。
@@ -71,12 +72,12 @@ function nextCase() {
       <h4>结单凭证</h4><div class="attachment"><span class="attachment-icon">▧</span><span><strong>结单凭证</strong><small>示意材料</small></span></div>
     </section>
 
-    <div class="vote-actions" v-if="!vote">
+    <GlassActionBar class="vote-actions" v-if="!vote">
       <button class="skip" type="button" @click="nextCase">跳过</button>
       <button class="vote-user" type="button" @click="chooseVote('user')">用户更有理<small>适合展示</small></button>
       <button class="vote-shop" type="button" @click="chooseVote('shop')">商家更有理<small>不适合展示</small></button>
-    </div>
-    <div class="vote-actions" v-else><button class="next" type="button" @click="nextCase">下一个任务</button></div>
+    </GlassActionBar>
+    <GlassActionBar class="vote-actions" v-else><button class="next" type="button" @click="nextCase">下一个任务</button></GlassActionBar>
   </section>
 </template>
 
@@ -113,11 +114,12 @@ h3 { margin:0; font-size:17px; } h4 { font-size:13px; margin:20px 0 10px; }
 .timeline li { position:relative; display:flex; justify-content:space-between; padding:0 0 13px; font-size:12px; color:#5e6b80; }
 .timeline li:last-child { padding-bottom:0; }.timeline li:before { content:''; position:absolute; top:4px; left:-17px; height:7px; width:7px; background:#a5bde9; border-radius:50%; }
 .timeline time { color:#a2abb9; }
-.result-popover { border:1px solid rgba(255,255,255,.9); border-radius:18px; padding:15px; margin:0 0 10px; background:rgba(255,255,255,.88); box-shadow:0 8px 24px rgba(47,69,110,.09); backdrop-filter:blur(18px); }
+.result-popover { border:1px solid #edf0f5; border-radius:18px; padding:15px; margin:0 0 10px; background:#fff; }
 .result-heading,.result-labels { display:flex; justify-content:space-between; gap:8px; font-size:12px; }.result-heading span { color:#9ba6b6; font-size:11px; }
 .result-bar { height:7px; border-radius:8px; background:#8db7fd; overflow:hidden; margin:12px 0 7px; }.result-bar span { display:block; height:100%; background:#ff9852; }
 .result-labels span:first-child { color:#e88743; }.result-labels span:last-child { color:#5b8fe1; }.result-popover p { color:#8591a3; font-size:11px; margin:8px 0 0; }
-.vote-actions { position:sticky; bottom:calc(max(10px, env(safe-area-inset-bottom)) + 78px); z-index:2; display:flex; gap:7px; padding:8px; border-radius:18px; background:rgba(255,255,255,.90); box-shadow:0 5px 20px rgba(35,54,90,.12); backdrop-filter:blur(16px); }
+.vote-actions { position:sticky; bottom:calc(max(10px, env(safe-area-inset-bottom)) + 78px); z-index:2; display:flex; gap:7px; padding:8px; border-radius:18px; border:0; background:transparent; }
+
 .vote-actions button { min-height:44px; border:0; border-radius:12px; font-weight:600; }
 .skip { background:#f2f4f8; color:#77849a; width:52px; font-size:12px; }.vote-user,.vote-shop { flex:1; color:#fff; font-size:13px; }.vote-user { background:#f69b5d; }.vote-shop { background:#76a8f5; }
 .vote-actions small { color:rgba(255,255,255,.85); margin:2px 0 0; font-size:10px; }.next { width:100%; background:#638fe8; color:#fff; font-size:14px; }

@@ -1,4 +1,5 @@
 <script setup>
+import GlassIconButton from './GlassIconButton.vue'
 import { computed, ref } from 'vue'
 
 const tiers = ['经济型', '标准型', '舒适型', '高端型', '尊享型']
@@ -33,7 +34,7 @@ function selectTier(tier) { selected.value = selected.value === tier ? '' : tier
       </div>
     </template>
     <template v-else>
-      <header class="page-header detail-title"><button class="back" type="button" aria-label="返回商家列表" @click="merchant = null">‹</button><h1>{{ merchant.name }}</h1></header>
+      <header class="page-header detail-title"><GlassIconButton aria-label="返回商家列表" @click="merchant = null" /><h1>{{ merchant.name }}</h1></header>
       <div class="shop-detail"><span class="detail-tier">{{ merchant.tier }}</span><h2>{{ merchant.name }}</h2><p>这是演示商家，店铺详情尚未接入。</p><button type="button" @click="merchant = null">返回商家列表</button></div>
     </template>
   </div>

@@ -5,6 +5,12 @@ import JuryPage from './components/JuryPage.vue'
 import MessagesPage from './components/MessagesPage.vue'
 import ProfilePage from './components/ProfilePage.vue'
 import QuickOrderPage from './components/QuickOrderPage.vue'
+import GlassIconButton from './components/GlassIconButton.vue'
+import { GlassTabBar, GlassTab } from '../vendor/glassy-liquid/src/vue/index.ts'
+import { usePressFeedback } from './pressFeedback.js'
+
+const appRoot = ref(null)
+usePressFeedback(appRoot)
 
 const tabs = [
   { id: 'home', label: '首页', icon: 'home' },
@@ -37,7 +43,7 @@ watch(destination, value => { document.title = value ? `${value.title} · 平台
 </script>
 
 <template>
-  <div class="app-shell" @keydown="handleKey">
+  <div ref="appRoot" class="app-shell" @keydown="handleKey">
     <svg class="symbol-bank" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
       <symbol id="search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4.2 4.2"/></symbol>
       <symbol id="home" viewBox="0 0 24 24"><path d="M3 10.4 12 3l9 7.4M5.5 9.5v10h5v-6h3v6h5v-10"/></symbol>
@@ -52,7 +58,7 @@ watch(destination, value => { document.title = value ? `${value.title} · 平台
       <QuickOrderPage v-if="destination?.title === '快速下单'" @back="back" />
       <template v-else-if="destination">
         <header class="detail-header">
-          <button class="round-button back-button" type="button" aria-label="返回" @click="back"><svg><use href="#back" /></svg></button>
+          <GlassIconButton aria-label="返回" @click="back" />
           <h1>{{ destination.title }}</h1>
         </header>
         <section class="detail-content" aria-live="polite">
@@ -75,7 +81,7 @@ watch(destination, value => { document.title = value ? `${value.title} · 平台
       <template v-else-if="currentTab === 'home'">
         <header class="page-header">
           <h1>首页</h1>
-          <button class="round-button search-button" type="button" aria-label="搜索" @click="open('搜索')"><svg aria-hidden="true"><use href="#search" /></svg></button>
+          <GlassIconButton icon="search" aria-label="搜索" @click="open('搜索')" />
         </header>
         <section class="home-grid" aria-label="下单和商品">
           <div class="grid-column">
@@ -99,10 +105,12 @@ watch(destination, value => { document.title = value ? `${value.title} · 平台
       <ProfilePage v-else-if="currentTab === 'profile'" />
     </main>
 
-    <nav v-if="!destination" class="tabbar" aria-label="主导航">
-      <button v-for="tab in tabs" :key="tab.id" type="button" class="tab" :class="{ active: currentTab === tab.id }" :aria-current="currentTab === tab.id ? 'page' : undefined" @click="selectTab(tab.id)">
-        <svg aria-hidden="true"><use :href="`#${tab.icon}`" /></svg><span>{{ tab.label }}</span>
-      </button>
+    <nav v-if="!destination" class="liquid-nav" aria-label="主导航">
+      <GlassTabBar class="liquid-tabbar" :value="currentTab" @value-change="selectTab" appearance="light" material="regular" :blur="2" :refraction="16" :bezel="10" :specular="0.9" :dispersion="0.025" profile="squircle" aria-label="页面切换">
+        <GlassTab v-for="tab in tabs" :key="tab.id" :value="tab.id" :aria-label="tab.label" aria-controls="main-content">
+          <span class="liquid-tab-label"><svg aria-hidden="true"><use :href="`#${tab.icon}`" /></svg><span>{{ tab.label }}</span></span>
+        </GlassTab>
+      </GlassTabBar>
     </nav>
   </div>
 </template>
