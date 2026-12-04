@@ -1,4 +1,6 @@
-export default {
+import { assetPath } from './assetPaths.js'
+
+const icons = {
   "genshin": "/images/games/genshin.jpg",
   "starrail": "/images/games/starrail.jpg",
   "zenless": "/images/games/zenless.jpg",
@@ -20,3 +22,5 @@ export default {
   "valorant": "/images/games/valorant.png",
   "counterstrike": "/images/games/counterstrike.ico"
 }
+
+export default Object.fromEntries(Object.entries(icons).map(([id, path]) => [id, assetPath(path)]))

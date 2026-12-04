@@ -3,37 +3,37 @@ import gameIcons from './gameIcons.js'
 // 游戏品牌素材来自官网与发行方商店页面，来源记录在 public/images/games/SOURCES.md。
 const featuredGames = [
   {
-    id: 'delta', name: '三角洲行动', icon: '/images/games/delta.ico', iconFit: 'cover', color: '#203a32',
+    id: 'delta', name: '三角洲行动', color: '#203a32',
     types: ['体验单', '护航单', '趣味单'],
     titles: ['轻松入门体验', '地图探索体验', '组队协作护航', '战术路线护航', '主题开黑派对', '趣味双人组队'],
   },
   {
-    id: 'league', name: '英雄联盟', icon: '/images/games/league.png', iconFit: 'contain', color: '#16313b',
+    id: 'league', name: '英雄联盟', color: '#16313b',
     types: ['峡谷体验', '组队开黑', '大乱斗'],
     titles: ['峡谷入门体验', '英雄熟悉体验', '双人默契开黑', '团队协作开黑', '欢乐大乱斗', '双人极地开黑'],
   },
   {
-    id: 'valorant', name: '瓦罗兰特', aliases: ['无畏契约', 'VALORANT'], icon: '/images/games/valorant.png', iconFit: 'contain', color: '#18232d',
+    id: 'valorant', name: '瓦罗兰特', aliases: ['无畏契约', 'VALORANT'], color: '#18232d',
     types: ['入门体验', '战术组队', '娱乐开黑'],
     titles: ['基础射击体验', '地图路线体验', '双人战术组队', '小队沟通开黑', '轻松娱乐开黑', '主题玩法组队'],
   },
   {
-    id: 'naraka', name: '永劫无间', icon: '/images/games/naraka.png', iconFit: 'contain', color: '#20242b',
+    id: 'naraka', name: '永劫无间', color: '#20242b',
     types: ['新手体验', '组队同行', '娱乐挑战'],
     titles: ['振刀入门体验', '武器连招体验', '双人组队同行', '三人团队配合', '娱乐玩法挑战', '趣味双人组队'],
   },
   {
-    id: 'honor', name: '王者荣耀', icon: '/images/games/honor.ico', iconFit: 'cover', color: '#b09356',
+    id: 'honor', name: '王者荣耀', color: '#b09356',
     types: ['峡谷体验', '双人开黑', '趣味组队'],
     titles: ['峡谷入门体验', '英雄操作体验', '双人默契开黑', '组队配合练习', '趣味开黑派对', '主题娱乐组队'],
   },
   {
-    id: 'peace', name: '和平精英', icon: '/images/games/peace.jpg', iconFit: 'cover', color: '#d4b970',
+    id: 'peace', name: '和平精英', color: '#d4b970',
     types: ['新手体验', '小队同行', '趣味组队'],
     titles: ['基础操作体验', '地图路线体验', '双人小队同行', '团队沟通配合', '趣味开黑派对', '自由玩法组队'],
   },
   {
-    id: 'counterstrike', name: 'CS2', icon: '/images/games/counterstrike.jpg', iconFit: 'cover', color: '#e4b56a',
+    id: 'counterstrike', name: 'CS2', color: '#e4b56a',
     types: ['入门体验', '战术组队', '休闲开黑'],
     titles: ['射击入门体验', '地图路线体验', '双人战术组队', '团队沟通配合', '休闲开黑体验', '趣味双人组队'],
   },

@@ -48,7 +48,19 @@ npm run build
 
 产物在 `dist/`（已加入 .gitignore，不提交）。
 
-线上预览：https://37np5s8ch8fb9qjfz5i.traesite.cn
+当前线上预览：[打开完整产品](https://yanyouli0425.github.io/Playerworld111/)。
+
+源码保存在 main，完整构建保存在 gh-pages，由 GitHub Pages 托管。当前 GitHub 连接没有新增工作流的权限，因此使用分支发布；合并 main 后执行以下命令即可同步线上全部功能：
+
+```bash
+npm run deploy:preview
+```
+
+命令确认源码已提交并与 origin/main 一致后，运行测试、类型检查及完整构建，然后在独立临时目录发布到 gh-pages；不切换当前源码分支，不强制推送。仓库 Settings → Pages 的发布来源为 gh-pages 的根目录；GitHub 收到该分支更新后自动发布。发布结果可在仓库 Actions 和 Environments → github-pages 查看。
+
+GitHub Pages 构建使用 `VITE_BASE_PATH=/Playerworld111/`，本地开发和其他根域名部署默认使用 `/`。图片、游戏图标、等级徽章及工牌素材共用部署路径处理，功能与本地版本一致。线上 `version.json` 记录发布提交，便于核对是否为最新版本。
+
+历史 Trae 预览：https://37np5s8ch8fb9qjfz5i.traesite.cn 。这是独立托管的旧预览，GitHub 合并不会自动更新该域名；以当前 GitHub Pages 预览为准。
 
 ## 分支规范
 

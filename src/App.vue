@@ -1,5 +1,6 @@
 <script setup>
 import { ref, watch } from 'vue'
+import { assetPath } from './data/assetPaths.js'
 import MerchantPage from './components/MerchantPage.vue'
 import JuryPage from './components/JuryPage.vue'
 import MessagesPage from './components/MessagesPage.vue'
@@ -92,15 +93,15 @@ watch(destination, value => { document.title = value ? `${value.title} · 平台
         <section class="home-grid" aria-label="下单和商品">
           <div class="grid-column">
             <button class="entry-tile quick" type="button" @click="open('快速下单')"><span class="tile-title">快速下单</span><span class="tile-subtitle">按需求发起</span></button>
-            <button class="product-tile" type="button" aria-label="体验单演示商品，查看商家店铺" @click="openShop({ category: 'experience' })"><img src="/images/experience.png" alt="体验单演示商品" /></button>
-            <button class="product-tile" type="button" aria-label="趣味单演示商品，查看商家店铺" @click="openShop({ category: 'fun', shopName: '同行电竞', tier: '标准型' })"><img src="/images/fun.png" alt="趣味单演示商品" /></button>
-            <button class="product-tile" type="button" aria-label="体验单演示商品，查看商家店铺" @click="openShop({ category: 'experience', shopName: '云间电竞', tier: '舒适型' })"><img src="/images/experience.png" alt="体验单演示商品" /></button>
+            <button class="product-tile" type="button" aria-label="体验单演示商品，查看商家店铺" @click="openShop({ category: 'experience' })"><img :src="assetPath('/images/experience.png')" alt="体验单演示商品" /></button>
+            <button class="product-tile" type="button" aria-label="趣味单演示商品，查看商家店铺" @click="openShop({ category: 'fun', shopName: '同行电竞', tier: '标准型' })"><img :src="assetPath('/images/fun.png')" alt="趣味单演示商品" /></button>
+            <button class="product-tile" type="button" aria-label="体验单演示商品，查看商家店铺" @click="openShop({ category: 'experience', shopName: '云间电竞', tier: '舒适型' })"><img :src="assetPath('/images/experience.png')" alt="体验单演示商品" /></button>
           </div>
           <div class="grid-column">
             <button class="entry-tile featured" type="button" @click="open('特色订单')"><span class="tile-title">特色订单</span><span class="tile-subtitle">体验单 · 护航单 · 趣味单</span></button>
             <button class="entry-tile deals" type="button" @click="open('特价团')"><span class="tile-title">特价团</span></button>
-            <button class="product-tile" type="button" aria-label="护航单演示商品，查看商家店铺" @click="openShop({ category: 'escort', shopName: '远航电竞', tier: '高端型' })"><img src="/images/escort.png" alt="护航单演示商品" /></button>
-            <button class="product-tile" type="button" aria-label="陪玩单演示商品，查看商家店铺" @click="openShop({ category: 'companion' })"><img src="/images/companion.png" alt="陪玩单演示商品" /></button>
+            <button class="product-tile" type="button" aria-label="护航单演示商品，查看商家店铺" @click="openShop({ category: 'escort', shopName: '远航电竞', tier: '高端型' })"><img :src="assetPath('/images/escort.png')" alt="护航单演示商品" /></button>
+            <button class="product-tile" type="button" aria-label="陪玩单演示商品，查看商家店铺" @click="openShop({ category: 'companion' })"><img :src="assetPath('/images/companion.png')" alt="陪玩单演示商品" /></button>
           </div>
         </section>
       </template>

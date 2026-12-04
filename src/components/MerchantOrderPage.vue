@@ -2,6 +2,7 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
 import { specialOrderGames } from '../data/games.js'
 import ShopCompanions from './ShopCompanions.vue'
+import { assetPath } from '../data/assetPaths.js'
 import { shopCoupons, shopMenuCategories, shopMenuItems } from '../data/shopMenu.js'
 
 const props = defineProps({ shopName: { type: String, default: '星序电竞' }, tier: { type: String, default: '经济型' }, gameId: { type: String, default: 'delta' }, initialCategory: { type: String, default: 'experience' } })
@@ -18,7 +19,7 @@ const cart = ref({}), notice = ref('')
 const sheet = ref(null), sheetKind = ref(''), selectedProduct = ref(null), selectedVariant = ref('standard'), quantity = ref(1)
 const gameInfo = ref(''), orderNote = ref(''), completedOrder = ref(null)
 let sheetTrigger, scrollFrame = 0, bannerTimer, noticeTimer
-const bannerImages = ['/images/escort.png', '/images/experience.png', '/images/fun.png']
+const bannerImages = ['escort', 'experience', 'fun'].map(name => assetPath(`/images/${name}.png`))
 const featuredProducts = ['experience', 'escort', 'fun'].map(category => shopMenuItems.find(item => item.category === category && item.configurable))
 const sheetTitle = computed(() => ({ product: '选择套餐', cart: '已选套餐', reserve: '预约服务', group: '一起拼单', more: '店铺服务', checkout: '确认订单', result: '订单结果' }[sheetKind.value] || '套餐详情'))
 const menuGroups = computed(() => shopMenuCategories.map(group => ({ ...group, items: shopMenuItems.filter(item => item.category === group.id && (!keyword.value.trim() || `${item.title} ${item.description}`.includes(keyword.value.trim()))) })).filter(group => group.items.length))
