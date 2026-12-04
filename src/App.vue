@@ -5,6 +5,8 @@ import JuryPage from './components/JuryPage.vue'
 import MessagesPage from './components/MessagesPage.vue'
 import ProfilePage from './components/ProfilePage.vue'
 import QuickOrderPage from './components/QuickOrderPage.vue'
+import SpecialOrdersPage from './components/SpecialOrdersPage.vue'
+import MerchantOrderPage from './components/MerchantOrderPage.vue'
 
 const tabs = [
   { id: 'home', label: '首页', icon: 'home' },
@@ -15,21 +17,29 @@ const tabs = [
 ]
 const currentTab = ref('home')
 const destination = ref(null)
+const destinationHistory = ref([])
 const query = ref('')
 const searchSubmitted = ref(false)
 
 function open(title, detail = '') {
+  destinationHistory.value.push(destination.value)
   destination.value = { title, detail }
   query.value = ''
   searchSubmitted.value = false
   window.scrollTo({ top: 0, behavior: 'auto' })
 }
+function openShop(options = {}) {
+  destinationHistory.value.push(destination.value)
+  destination.value = { title: '商家店铺', shopName: options.shopName || '星序电竞', tier: options.tier || '经济型', gameId: options.gameId || 'delta', category: options.category || 'experience' }
+  window.scrollTo({ top: 0, behavior: 'auto' })
+}
 function selectTab(id) {
   currentTab.value = id
   destination.value = null
+  destinationHistory.value = []
   window.scrollTo({ top: 0, behavior: 'auto' })
 }
-function back() { destination.value = null }
+function back() { destination.value = destinationHistory.value.pop() || null }
 function handleKey(event) {
   if (event.key === 'Escape' && destination.value && !(event.target instanceof HTMLSelectElement)) back()
 }
@@ -50,6 +60,8 @@ watch(destination, value => { document.title = value ? `${value.title} · 平台
 
     <main id="main-content" class="page" :class="{ 'is-detail': destination }">
       <QuickOrderPage v-if="destination?.title === '快速下单'" @back="back" />
+      <SpecialOrdersPage v-else-if="destination?.title === '特色订单'" @back="back" @open-shop="openShop" />
+      <MerchantOrderPage v-else-if="destination?.title === '商家店铺'" :shop-name="destination.shopName" :tier="destination.tier" :game-id="destination.gameId" :initial-category="destination.category" @back="back" />
       <template v-else-if="destination">
         <header class="detail-header">
           <button class="round-button back-button" type="button" aria-label="返回" @click="back"><svg><use href="#back" /></svg></button>
@@ -80,20 +92,20 @@ watch(destination, value => { document.title = value ? `${value.title} · 平台
         <section class="home-grid" aria-label="下单和商品">
           <div class="grid-column">
             <button class="entry-tile quick" type="button" @click="open('快速下单')"><span class="tile-title">快速下单</span><span class="tile-subtitle">按需求发起</span></button>
-            <button class="product-tile" type="button" aria-label="体验单演示商品，查看商家店铺" @click="open('商家店铺', '体验单 · 演示商品')"><img src="/images/experience.png" alt="体验单演示商品" /></button>
-            <button class="product-tile" type="button" aria-label="趣味单演示商品，查看商家店铺" @click="open('商家店铺', '趣味单 · 演示商品')"><img src="/images/fun.png" alt="趣味单演示商品" /></button>
-            <button class="product-tile" type="button" aria-label="体验单演示商品，查看商家店铺" @click="open('商家店铺', '体验单 · 演示商品')"><img src="/images/experience.png" alt="体验单演示商品" /></button>
+            <button class="product-tile" type="button" aria-label="体验单演示商品，查看商家店铺" @click="openShop({ category: 'experience' })"><img src="/images/experience.png" alt="体验单演示商品" /></button>
+            <button class="product-tile" type="button" aria-label="趣味单演示商品，查看商家店铺" @click="openShop({ category: 'fun', shopName: '同行电竞', tier: '标准型' })"><img src="/images/fun.png" alt="趣味单演示商品" /></button>
+            <button class="product-tile" type="button" aria-label="体验单演示商品，查看商家店铺" @click="openShop({ category: 'experience', shopName: '云间电竞', tier: '舒适型' })"><img src="/images/experience.png" alt="体验单演示商品" /></button>
           </div>
           <div class="grid-column">
             <button class="entry-tile featured" type="button" @click="open('特色订单')"><span class="tile-title">特色订单</span><span class="tile-subtitle">体验单 · 护航单 · 趣味单</span></button>
             <button class="entry-tile deals" type="button" @click="open('特价团')"><span class="tile-title">特价团</span></button>
-            <button class="product-tile" type="button" aria-label="护航单演示商品，查看商家店铺" @click="open('商家店铺', '护航单 · 演示商品')"><img src="/images/escort.png" alt="护航单演示商品" /></button>
-            <button class="product-tile" type="button" aria-label="陪玩单演示商品，查看商家店铺" @click="open('商家店铺', '陪玩单 · 演示商品')"><img src="/images/companion.png" alt="陪玩单演示商品" /></button>
+            <button class="product-tile" type="button" aria-label="护航单演示商品，查看商家店铺" @click="openShop({ category: 'escort', shopName: '远航电竞', tier: '高端型' })"><img src="/images/escort.png" alt="护航单演示商品" /></button>
+            <button class="product-tile" type="button" aria-label="陪玩单演示商品，查看商家店铺" @click="openShop({ category: 'companion' })"><img src="/images/companion.png" alt="陪玩单演示商品" /></button>
           </div>
         </section>
       </template>
 
-      <MerchantPage v-else-if="currentTab === 'shops'" />
+      <MerchantPage v-else-if="currentTab === 'shops'" @open-shop="openShop" />
       <JuryPage v-else-if="currentTab === 'jury'" />
       <MessagesPage v-else-if="currentTab === 'messages'" />
       <ProfilePage v-else-if="currentTab === 'profile'" />
