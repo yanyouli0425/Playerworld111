@@ -1,0 +1,33 @@
+:root { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; color: #17233b; background: #f4f6fb; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input { font: inherit; }
+button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+button:focus-visible, input:focus-visible { outline: 3px solid #719cff; outline-offset: 3px; }
+.symbol-bank { position: absolute; width: 0; height: 0; overflow: hidden; }
+.app-shell { width: min(100%, 480px); min-height: 100dvh; margin: auto; position: relative; background: #f4f6fb; }
+.page { min-height: 100dvh; padding: calc(env(safe-area-inset-top) + 14px) 16px calc(104px + env(safe-area-inset-bottom)); }
+.page.is-detail { padding-bottom: 30px; }
+.page-header { height: 66px; display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+h1 { margin: 0; font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -.03em; }
+.round-button { border: 1px solid rgba(255,255,255,.7); color: #17233b; display: inline-grid; place-items: center; background: rgba(255,255,255,.64); border-radius: 50%; width: 44px; height: 44px; box-shadow: 0 5px 18px rgba(41,60,100,.06); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%); }
+.round-button svg, .tab svg, .search-form svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.home-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; align-items: start; }
+.grid-column { min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.entry-tile { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 9px; width: 100%; height: 112px; padding: 17px; border: 0; border-radius: 20px; text-align: left; color: #17233b; }
+.quick { background: #dce7fc; } .featured { background: #e8e4fc; } .deals { background: #fcebe0; }
+.tile-title { font-size: clamp(17px,4.7vw,21px); line-height: 1.25; font-weight: 700; letter-spacing: -.025em; }
+.tile-subtitle { color: #72809a; font-size: clamp(10px,2.7vw,12px); line-height: 1.35; white-space: nowrap; }
+.product-tile { display: block; overflow: hidden; width: 100%; aspect-ratio: 1; padding: 0; border: 0; border-radius: 18px; background: #e4e8f0; }
+.product-tile img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tabbar { position: fixed; z-index: 10; left: 50%; bottom: max(10px, env(safe-area-inset-bottom)); transform: translateX(-50%); display: flex; align-items: center; justify-content: space-around; width: min(calc(100% - 24px),456px); height: 70px; padding: 5px 6px; border: 1px solid rgba(255,255,255,.76); border-radius: 36px; background: rgba(242,246,253,.86); box-shadow: 0 7px 24px rgba(39,57,96,.11), inset 0 1px rgba(255,255,255,.75); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%); }
+.tab { flex: 1; min-width: 44px; height: 58px; border: 0; border-radius: 25px; background: transparent; color: #76829a; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; }
+.tab svg { width: 23px; height: 23px; } .tab.active { color: #2468eb; font-weight: 600; }
+.detail-header { display: flex; align-items: center; gap: 12px; min-height: 66px; } .detail-header h1 { font-size: 21px; }
+.detail-content { margin-top: 30px; padding: 26px 20px; border-radius: 22px; background: rgba(255,255,255,.8); }
+.detail-content h2 { font-size: 18px; margin: 14px 0 8px; }.detail-copy { color: #78839a; font-size: 14px; line-height: 1.6; margin: 0; }
+.placeholder-symbol { display: grid; place-items: center; width: 45px; height: 45px; border-radius: 14px; color: #5b76a8; background: #e9effa; font-size: 24px; font-weight: 600; }
+.search-form { display: flex; align-items: center; gap: 8px; background: #eef0f6; border-radius: 14px; padding: 8px 10px; color: #7c899f; }
+.search-form svg { width: 18px; height: 18px; flex: none; }.search-form input { min-width: 0; flex: 1; border: 0; outline: 0; background: transparent; font-size: 14px; }.search-form button { color: #2468eb; background: transparent; border: 0; font-size: 14px; }.search-form + .detail-copy { margin-top: 16px; }
+@supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) { .tabbar { background: #f1f4fa; } .round-button { background: #fff; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
