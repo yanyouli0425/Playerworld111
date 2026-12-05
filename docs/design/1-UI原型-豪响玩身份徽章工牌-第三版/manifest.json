@@ -1,0 +1,777 @@
+{
+  "version": "豪响玩UI原型-第三版",
+  "date": "2026-12-05",
+  "preview": "查看原型.html",
+  "files": [
+    {
+      "path": "01-消费等级1至75.svg",
+      "bytes": 811691,
+      "sha256": "314f9c0130cf05763a6a6d0e7ed3a50ccd5df5396a2e2f59c333f84fa6c8c137"
+    },
+    {
+      "path": "02-店铺粉丝灯牌1至20.svg",
+      "bytes": 53575,
+      "sha256": "133cb538084e651fc9fc5fc2768b2fe9534763d162f5d32b6024de27c2ede708"
+    },
+    {
+      "path": "03-陪玩等级1至8-男女配色.svg",
+      "bytes": 31736,
+      "sha256": "dc2ebede2d4027bb0da83f5ed5696af0081d7ac189ebe663f34542471737ea04"
+    },
+    {
+      "path": "04-陪玩工牌与确认卡-布局原型.svg",
+      "bytes": 32722,
+      "sha256": "245b1f0a3fa9affe7c2e84c0a8b7af98c881dc865cf9e82f672656ebeb2ebfe4"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-01.svg",
+      "bytes": 3266,
+      "sha256": "655153fe6d2341bb503929138124de255f6893d9160a6000a1febf92fbe69600"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-02.svg",
+      "bytes": 3662,
+      "sha256": "f6e5e26cedbd997b0ff7c6139828c0ec3e773ea1151f438095b3cb1012f5bcfd"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-03.svg",
+      "bytes": 3978,
+      "sha256": "26b3b2b494ff6f5dfc0c81220e5f2faca5499822a7e83a5901c9971d5573a39a"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-04.svg",
+      "bytes": 3386,
+      "sha256": "d040b0c1a4e397c84e74cdbc01be82663e35ca48a8ef6972db6e8dd5db70635d"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-05.svg",
+      "bytes": 3742,
+      "sha256": "86babd6da96d67afac22e17b92d5d040fb1710fc1108469615f6deb945c36ea5"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-06.svg",
+      "bytes": 3850,
+      "sha256": "21261eaf4174eb48d6b4763c0792c14df4a211c2ee03afdaae5dd77f61f41448"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-07.svg",
+      "bytes": 3426,
+      "sha256": "d74f6db173a0b1c617995f47847292f1d43820384b896386b12d9d21479d2dfa"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-08.svg",
+      "bytes": 3882,
+      "sha256": "2776b699a9526ffb2653857e9b0be0e1e2b4c6eea8b33d5ec0067e7bdcc38eaf"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-09.svg",
+      "bytes": 3882,
+      "sha256": "81faf616a248a28135c37dc87c8bd16a48b59b4b4556ada8dcdf9de3a5920d8e"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-10.svg",
+      "bytes": 3940,
+      "sha256": "6df9f6b906c715f8093cd4586c0b90b5ab54bf88f2af59622d92fb573efb12ea"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-11.svg",
+      "bytes": 3744,
+      "sha256": "6226e09dcea2cdb18381337f23ebb41bd318387f9c4171292d3e623ede2899c6"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-12.svg",
+      "bytes": 4176,
+      "sha256": "1fb8bf85d89cc3fb3f54875a08662a54f4d780630c2ec3fcecf0b703dde18d7e"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-13.svg",
+      "bytes": 4380,
+      "sha256": "3b0d2a00f90b29d3eca02bbfb20c909ce5d2f45c6c8cda556f72a31b911fca0a"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-14.svg",
+      "bytes": 3964,
+      "sha256": "90c206f9dec0b6fa4edc0e2988d35eb826e93499d34de380d194c280813f1c22"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-15.svg",
+      "bytes": 4212,
+      "sha256": "484ba17d92bba47c861c7a545af4c4960b5f6f98ee6fba4f9fd24e3fde712f25"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-16.svg",
+      "bytes": 4584,
+      "sha256": "a35c180db99bd2a5c2870873d791e85888cb3b4fc33cf42bc757ace5eb7798b4"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-17.svg",
+      "bytes": 4200,
+      "sha256": "d13883e3ca442ad5dcc2c35f6cacc79d925d59ddf598438837ad5a47149355c2"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-18.svg",
+      "bytes": 4660,
+      "sha256": "ce008bd6887147142721f0312aa81e4f168a8ee962ab15aadca1ca7228b0d00b"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-19.svg",
+      "bytes": 4588,
+      "sha256": "4a4804fbf928fe68ee980b162b904628ed591c003a5f9d86ab749c2834c387ec"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-20.svg",
+      "bytes": 4736,
+      "sha256": "2bd92051c8c0bfc4019a11e8a4a4efd65134ca328e3f5c256713e226271b077d"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-21.svg",
+      "bytes": 6344,
+      "sha256": "7dda87a49fe78cd84850bb97cd2aead1a22eab3d740146927b85adbb71ba9857"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-22.svg",
+      "bytes": 6604,
+      "sha256": "bad48d8bf1d6f7de4e024b25d8d3e14745fe4e6aba6a65af6c3ede46da8180c0"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-23.svg",
+      "bytes": 6828,
+      "sha256": "81d86ab0f8a2a56337c9d1028e6f4f6522629b79dae1419499db371b4c5e1435"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-24.svg",
+      "bytes": 6628,
+      "sha256": "22108d9ae1fb2f46022ee3e44c79b69d8bcf1944cb9a008ed5f036f6d1835f48"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-25.svg",
+      "bytes": 6800,
+      "sha256": "add068e8de56ac80ea244a05904b12a7d255fde62ed8fb2cf132342f9361aefa"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-26.svg",
+      "bytes": 6864,
+      "sha256": "aae90ee8606cac31891eb3125840b48ff9d1420f696c87af7ef441756681e833"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-27.svg",
+      "bytes": 6644,
+      "sha256": "c635c8bd211951b06034678797686e0a787cfa0516d6e28f5f5feb5a2ff5d3f7"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-28.svg",
+      "bytes": 6908,
+      "sha256": "8c5b3c7a0ba282c0bbfe5902affcd81909905b55a6da04e35941b2952978ce17"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-29.svg",
+      "bytes": 6832,
+      "sha256": "e9560417db0485f839998d0aabeab0a4cbb55dc7ce0f0bc2a09fdd260dceca03"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-30.svg",
+      "bytes": 6988,
+      "sha256": "4da00eafd55a6b48006c2e9e53645bb33f363d660629d14361dbbc9ec83f21c0"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-31.svg",
+      "bytes": 7196,
+      "sha256": "2ba92fe8d01b55f29c28f7c77116a8a679f538d73cbcad02b52d77afc5cc4a80"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-32.svg",
+      "bytes": 7408,
+      "sha256": "cf7720a97fb7b8de4b7fdd3561c1c8362af068a04ab5234c4cb4be84be6159e1"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-33.svg",
+      "bytes": 7504,
+      "sha256": "9a7db3686ffdc4319a82317779d125962f48f5c335e727417f2b884c899f96d6"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-34.svg",
+      "bytes": 7288,
+      "sha256": "c1d6915c105a93d6e8af96f86b8ed4c4b3376b5def712f7bef7b96e9aef6425f"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-35.svg",
+      "bytes": 7380,
+      "sha256": "2e1e6646d0681664ffa33277d05bfb825c7099a5df5eed0d24792ef43fd3dc2b"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-36.svg",
+      "bytes": 7476,
+      "sha256": "40519a6a54e89384ee2d579efa5cb5b8f6b754cee74302592424829da784948e"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-37.svg",
+      "bytes": 7276,
+      "sha256": "c95343c63b5a693d4b8e78f73b09fe5d2170355a4e95dc4e305143dc570e0d7c"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-38.svg",
+      "bytes": 7508,
+      "sha256": "374fb36e4f25efddd2ae3faee09acb0187d570d565cc9ff3bf47331f4c30700a"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-39.svg",
+      "bytes": 7552,
+      "sha256": "c31624606495481c391caa22a1baf43378967608b2d578d557dde7c45f559caa"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-40.svg",
+      "bytes": 7196,
+      "sha256": "1bda4c2d1e114aff488cee53fdcd892a1c36cd6240743b002625b869467e340e"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-41.svg",
+      "bytes": 9676,
+      "sha256": "cdffbb6aa74bc9ee1a882c650ef37315c87ecc36afdf4e8d683d0c48dec46384"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-42.svg",
+      "bytes": 9824,
+      "sha256": "d2d66d9b9680d2a08a977d50501843bcd2cfb9458a37aa9f24786a798ad62c8e"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-43.svg",
+      "bytes": 9964,
+      "sha256": "b46e11bd8ac819d5ba2d1d0e36a242d5f895539fae492bc596328f27bda50bb3"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-44.svg",
+      "bytes": 9696,
+      "sha256": "06cb162a17aeca4c2772f901d990c62f891f9384f8e653e55f1cb3ad95187469"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-45.svg",
+      "bytes": 9872,
+      "sha256": "4e93f151332c1105de5cc6030a127d6e8de6f1faec8f4a8add88342cc11cf037"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-46.svg",
+      "bytes": 9952,
+      "sha256": "33b9ab1f8b0fc8606d6920036984d8fad719ff70179c5f10f64833b4cecbf402"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-47.svg",
+      "bytes": 9784,
+      "sha256": "21327facdc655b470504cf6b711eb8089bf24d24a59ebf232aada7502301c2af"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-48.svg",
+      "bytes": 9944,
+      "sha256": "311e25263dcab8f1c5a9af74f3dbe8ece077d10e7e405347f08201701c637caf"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-49.svg",
+      "bytes": 9920,
+      "sha256": "494d6a46b29368876222adc42735d09335dac553fc78b7556c63b819e8f1208a"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-50.svg",
+      "bytes": 9996,
+      "sha256": "58fd364aea41edde1b90d8a04d5c6d0d091d77d6ece8d0e8318ed1b3e7ca3920"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-51.svg",
+      "bytes": 11020,
+      "sha256": "25ad8e9ff90ecb147692e85f8b8e222b14d42e154fb3c463383767feb94081b3"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-52.svg",
+      "bytes": 11192,
+      "sha256": "9d3cd5ca0123b9a53b906f1112bf3e5af43f11d25b1107f9a28ced8c28438357"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-53.svg",
+      "bytes": 11396,
+      "sha256": "4b2a2ff22b27c0dfb54a52cfa151ce2b8e0ad12e60065443ddfd6c08f234521f"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-54.svg",
+      "bytes": 11092,
+      "sha256": "ebd5eaa522dcc31f185e71afb9b7b15441a9e4e18ff04a7f69dce4a5c7f6edb8"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-55.svg",
+      "bytes": 11224,
+      "sha256": "6cc6744c9e567606a26158bdb93a4ab461f4207b1496e1a6abd4442d13234795"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-56.svg",
+      "bytes": 11416,
+      "sha256": "f8ac4b580661bcb4e2385e75ea6702d8e66e5e2603d7155baa51cfad80025fcd"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-57.svg",
+      "bytes": 11208,
+      "sha256": "a776fba1504a85afcf82c9447fdb3bc8a010bc478f57c2405c4be3fbccaf54e6"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-58.svg",
+      "bytes": 11444,
+      "sha256": "53731374f904981abe217639ec0004d671556ade3c5c7cea081089cd1ce7940f"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-59.svg",
+      "bytes": 11448,
+      "sha256": "79f9b5f805b61b8c05402e84d5dd2e980b37450361459e63cfbb774b727b7c66"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-60.svg",
+      "bytes": 11608,
+      "sha256": "819e7db3523407d02b7ca49272efca3bc3969f44ae43a67796800761112e9515"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-61.svg",
+      "bytes": 10980,
+      "sha256": "e62a9c01fa1da878240bbb17e96244bb4c02bb179496e0a00a0a27cd9ea52864"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-62.svg",
+      "bytes": 11176,
+      "sha256": "7ab79ae74c41cb12086a18dfe6a1087a08ffe573dfb9b303ae833907f943542e"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-63.svg",
+      "bytes": 11408,
+      "sha256": "96eb40da62213d5c3c2d017d19a3c94cbb3a827fc66a05eb82e6c3464aacb5a6"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-64.svg",
+      "bytes": 11076,
+      "sha256": "c929a49444a5c89b6d547c64db712422990199189172e9238314b279d9ac3546"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-65.svg",
+      "bytes": 11200,
+      "sha256": "77d0f8d0003d07f467d76cffa4910a00fd10984e5936c5d1d84e4ab8a11b54dc"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-66.svg",
+      "bytes": 11244,
+      "sha256": "ab7342db7f8c8b0d3f6a70cba29f88329d7228a2bb82ed8393109272514113fc"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-67.svg",
+      "bytes": 11108,
+      "sha256": "13f86cf76c39e4ed4d05ed3d6f272e8ffc63984619c4610d3ca7443067fd4e33"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-68.svg",
+      "bytes": 11264,
+      "sha256": "ad5fc3826e6dfd4490471900c4da8d298d64ffbb98706ce62228b212108529e8"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-69.svg",
+      "bytes": 11228,
+      "sha256": "f15c2a354809323c1f27b9574f1595aeac5cc3a107f977bef64d096204f29c6a"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-70.svg",
+      "bytes": 10972,
+      "sha256": "f814553a82d1c222b7afbb8048154a973edaf06e6ad1c3489e4ed9ac60dcf9a5"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-71.svg",
+      "bytes": 9628,
+      "sha256": "156e955b7fe700856a4aff73c05548a7832fd9ad59bd51ea16a0983307b95375"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-72.svg",
+      "bytes": 9912,
+      "sha256": "314eec64ddd264d14e52debc5fcbf037d74f46e2df35ce525984869a229283e4"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-73.svg",
+      "bytes": 10144,
+      "sha256": "fce6aa2d3fb5121d94e3a2f4b36ba7827e87d605cdc89b41ea8ef939f19878f4"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-74.svg",
+      "bytes": 9708,
+      "sha256": "83d0b54a7f4d523c8abdd91b99fee868c08630c74d5082d38a0b4f942936ca69"
+    },
+    {
+      "path": "原始素材/消费等级1-75/level-75.svg",
+      "bytes": 9968,
+      "sha256": "52c87e041facc2ecbcba27c665a014013cda69e595f81d6d1fc0553a6035080f"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-01-short.svg",
+      "bytes": 1770,
+      "sha256": "71e12fd64ecb7abb223ec43bed53a3fd9064cebb343ecd63068e05cb055c89e8"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-01.svg",
+      "bytes": 1771,
+      "sha256": "22a616c0bc578fb0ebe7f9c9eb53ab79a6f9cab42ff54bf422e82cbbe97f7934"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-02-short.svg",
+      "bytes": 1770,
+      "sha256": "ba1af4e034c160bc5a90afd7e94d09823e8be20df22c636763cc7b099f64863d"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-02.svg",
+      "bytes": 1771,
+      "sha256": "2ca57ed2d22b5de6338a2a263ac9b20f9efb4183f6d6fee7df44cf0f2d00ea1f"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-03-short.svg",
+      "bytes": 1770,
+      "sha256": "ff7c5d04ba30ffa8266ca3741a39fda7c6e31268f69c26a47f9d2dfc27f732a4"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-03.svg",
+      "bytes": 1771,
+      "sha256": "8fb301d9495593e0814fcc5625794470d8a00ac56beb01b119dcddf7f1e9c1e4"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-04-short.svg",
+      "bytes": 1770,
+      "sha256": "2a506e60eea0271bd6ab2b48452831b12b0988b4c094d6672794a759f4f20a8f"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-04.svg",
+      "bytes": 1771,
+      "sha256": "c1e36243a26b544044b855e3e7c5295866c600042b1bce4e28cdaf93842e19d0"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-05-short.svg",
+      "bytes": 1770,
+      "sha256": "bff81a87cb1b2c6b1c803f735422185a3e255736d530ef8dab95c5c88e58e59c"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-05.svg",
+      "bytes": 1771,
+      "sha256": "ed600881d9cbfad48dce1b5aadaa024836ce8f9ee9c989d3c06948d2521a838e"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-06-short.svg",
+      "bytes": 1770,
+      "sha256": "be70349c2b31bc603252f80536106437949a889994a4637b447bc22bf435f26b"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-06.svg",
+      "bytes": 1771,
+      "sha256": "03aa949d67fb863a072613ef6dfe493c0a90d8abaafdc4b97260c676a7a9c3d6"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-07-short.svg",
+      "bytes": 1770,
+      "sha256": "325435da9158d5d0d4f8163b2589a3f44e6c83e20f1d4b47944323732790e907"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-07.svg",
+      "bytes": 1771,
+      "sha256": "3257b0fd3d487283d0186ad17193cae186fef8547ccebdd7fa0a41b5c0d0d393"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-08-short.svg",
+      "bytes": 1770,
+      "sha256": "286978cea4694600a96a4f2edd9cdfef8b9293af0716c6149ac993ebf3d84f25"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-08.svg",
+      "bytes": 1771,
+      "sha256": "f0cefbbd702dcc1f6f6d292cd01affe671c11c0110ce0d8b50a9f6df3bb0704a"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-09-short.svg",
+      "bytes": 1770,
+      "sha256": "09e96047452c90852d8942c73182146e7a52156095060565d6dd934164b9b7dc"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-09.svg",
+      "bytes": 1771,
+      "sha256": "f8cba6afcdb75b59ac0ef214932296b3744e2b90e21b5dc653a11032e2d09d47"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-10-short.svg",
+      "bytes": 1773,
+      "sha256": "74e0b8874bd560ddb2914f7f99e43da08fd8e913713d89e909984a39484d9e00"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-10.svg",
+      "bytes": 1774,
+      "sha256": "f59a2170ed323f5e92d2ab80670b89e43c2e030ad15d5bfdb1415dd3ad6f5722"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-11-short.svg",
+      "bytes": 1773,
+      "sha256": "3998b350d7b2a71e78783830f78cdab077c0cd8e84ca2affca9460d41930baec"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-11.svg",
+      "bytes": 1774,
+      "sha256": "34e07eba8829e23c5be010743cc3695f58f7022e62461365d3bba4b12d884f3c"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-12-short.svg",
+      "bytes": 1773,
+      "sha256": "6e73a2937e9c47a8d1eb2310a467c84b2c7ccb76bb5e58aadc567f7c85f24022"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-12.svg",
+      "bytes": 1774,
+      "sha256": "63893eaf45cee33ab4d3292ae687f2ca63a273b30eeee93be9146349fe939f77"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-13-short.svg",
+      "bytes": 1834,
+      "sha256": "776fca782b69ce92c172567911d3fa3c449a7ca0d22e7ded54bec220d5299e80"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-13.svg",
+      "bytes": 1835,
+      "sha256": "5eca3d68276264b644c93953bc2a47244b0c9904a56d868ddb22dccd155a3231"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-14-short.svg",
+      "bytes": 1834,
+      "sha256": "75c7cf222abfbc658b5cce94d150a5b4060e54c5094259010e392b711677bfb6"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-14.svg",
+      "bytes": 1835,
+      "sha256": "b890bfafc2b7726bbd28685898d3285ef72a5de1f2c4e44a5ac393338382909a"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-15-short.svg",
+      "bytes": 1834,
+      "sha256": "4548b5cc9ede35ae83b8be79263bffdbedd4fc492625f85a95ce32163539858f"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-15.svg",
+      "bytes": 1835,
+      "sha256": "9f48ee240eef4217e5da159485fd64496a1190891d51ae201036046973a4df99"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-16-short.svg",
+      "bytes": 1834,
+      "sha256": "f8e54865217c23a4cd24c802db272467989a72df965db71d8f13dd85c5751136"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-16.svg",
+      "bytes": 1835,
+      "sha256": "51b3af15b761323fbf1b3aaf992bdb76f8cbe360862d8584e2b6a245d6022b98"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-17-short.svg",
+      "bytes": 1834,
+      "sha256": "d588000f4c25982cf5d24f818dae36e9ec404f7da31838c6d6cc140d69f870e5"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-17.svg",
+      "bytes": 1835,
+      "sha256": "604b74fd095c476213054d828b40ccd072fcabbb970772bb2f5f95814510b563"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-18-short.svg",
+      "bytes": 1834,
+      "sha256": "72b1d66d69e279eab59a7f282d66777ccae71eb9dd15888e8a011c61cdd4143c"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-18.svg",
+      "bytes": 1835,
+      "sha256": "0b69b3e0a3ed44d5c19993c092290405b24ce7389470b783f821dfaaa6a576bd"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-19-short.svg",
+      "bytes": 1834,
+      "sha256": "903fbe4a7db481a96e8d83b021eef2c74fdf8a8fcb0f111f376d34c2abf5f0fd"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-19.svg",
+      "bytes": 1835,
+      "sha256": "a2db0e0c381e6daebd7090d08ea84c6d8cf693ec97f82bfea4092a4b228d05a6"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-20-short.svg",
+      "bytes": 1834,
+      "sha256": "142781c2e40abdccb68ef3086d19182272eeeb2acb69c8c549f05dd47559233d"
+    },
+    {
+      "path": "原始素材/粉丝灯牌1-20/level-20.svg",
+      "bytes": 1835,
+      "sha256": "b7429ff47be2ba6f5ffcf61211812c311003e69e6c22e3696b4ea657f4121dd0"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/female/level-1.svg",
+      "bytes": 968,
+      "sha256": "4b5217b5030701d32a7a33e383792cbe920cbd3cb6b468bd4ecf2528e2c7b615"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/female/level-2.svg",
+      "bytes": 1067,
+      "sha256": "a5db54918d0e523ef5bd40072e3f12f519d3f200fa0cfe31952aa647a07f1fd1"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/female/level-3.svg",
+      "bytes": 1180,
+      "sha256": "8f1d89804d5372fe74732d25483ca8acd019595655811df943f6871b8900d70d"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/female/level-4.svg",
+      "bytes": 1404,
+      "sha256": "554b82f8ba36fbb1557b8718b352050d6db75d278bb8075cc449b5cf0ed8f586"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/female/level-5.svg",
+      "bytes": 1404,
+      "sha256": "d91f7269451620f6276dd639d758f2880527a15a50b5b6536377ca9f8c556716"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/female/level-6.svg",
+      "bytes": 1404,
+      "sha256": "44f7855edc862fee7dddc8f5af39cede58781af8e65c809e70cb982c3a17d4af"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/female/level-7.svg",
+      "bytes": 1576,
+      "sha256": "b768d850b761b43f866ae5fdbf6eb35752195eddd34d8b2885e2268bf594f908"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/female/level-8.svg",
+      "bytes": 1639,
+      "sha256": "b166f5b39cccbe602ef3c4415ca9b68470d78c1fa85398d5be0d539c973d10cd"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/level-1.svg",
+      "bytes": 968,
+      "sha256": "89934495b2b99447a333acafd8192c1279a5f8881b24432e5da590a09818a8fe"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/level-2.svg",
+      "bytes": 1067,
+      "sha256": "9f8cc7b114dc1e0f234abe5bece81fe06d614f07285817063c94b2fb48dea446"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/level-3.svg",
+      "bytes": 1180,
+      "sha256": "01d84bdd13177b6dab96918189762a280d28005ee9474eb607ee3c88dde5e7b3"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/level-4.svg",
+      "bytes": 1404,
+      "sha256": "b8dd79a955ea2f4da4f7d7147f7a45dc5580ba793da0d4e39e4d513e1eb02c6e"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/level-5.svg",
+      "bytes": 1404,
+      "sha256": "8922a98c1cb60694c639b70b84200a8126967cedc2cb90a13dd66ce5629b5f6a"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/level-6.svg",
+      "bytes": 1404,
+      "sha256": "663c5092c047b55630d51cc81f5a8ee18df12a2fe02932e82b5e246da3aecd76"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/level-7.svg",
+      "bytes": 1576,
+      "sha256": "8d7dade6563a0a20e9c1fc1730c775f494ff12a5237a77fffade0fbc9329a1dc"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/level-8.svg",
+      "bytes": 1639,
+      "sha256": "331b8496846f8e5b953d5bbf92b1966629f5b1a88da09ab20b4fa20364f62c73"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/male/level-1.svg",
+      "bytes": 968,
+      "sha256": "89934495b2b99447a333acafd8192c1279a5f8881b24432e5da590a09818a8fe"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/male/level-2.svg",
+      "bytes": 1067,
+      "sha256": "9f8cc7b114dc1e0f234abe5bece81fe06d614f07285817063c94b2fb48dea446"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/male/level-3.svg",
+      "bytes": 1180,
+      "sha256": "01d84bdd13177b6dab96918189762a280d28005ee9474eb607ee3c88dde5e7b3"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/male/level-4.svg",
+      "bytes": 1404,
+      "sha256": "b8dd79a955ea2f4da4f7d7147f7a45dc5580ba793da0d4e39e4d513e1eb02c6e"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/male/level-5.svg",
+      "bytes": 1404,
+      "sha256": "8922a98c1cb60694c639b70b84200a8126967cedc2cb90a13dd66ce5629b5f6a"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/male/level-6.svg",
+      "bytes": 1404,
+      "sha256": "663c5092c047b55630d51cc81f5a8ee18df12a2fe02932e82b5e246da3aecd76"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/male/level-7.svg",
+      "bytes": 1576,
+      "sha256": "8d7dade6563a0a20e9c1fc1730c775f494ff12a5237a77fffade0fbc9329a1dc"
+    },
+    {
+      "path": "原始素材/陪玩等级1-8/male/level-8.svg",
+      "bytes": 1639,
+      "sha256": "331b8496846f8e5b953d5bbf92b1966629f5b1a88da09ab20b4fa20364f62c73"
+    },
+    {
+      "path": "查看原型.html",
+      "bytes": 1058,
+      "sha256": "a0e2f9eee4040526b850bff210df2af62159db157019b3d07969b131e4a4a078"
+    },
+    {
+      "path": "组件源码/MatchConfirmationPanel.vue",
+      "bytes": 4739,
+      "sha256": "512df1af57eff9eb9636767fede3c3f49a30bb7f6c4ac6678e5db79a88f0ecb9"
+    },
+    {
+      "path": "组件源码/MatchParticipantCard.vue",
+      "bytes": 5656,
+      "sha256": "29ff169fdcfc56b7b6bcc4c8fa3aacca43b7c24f9fde0a9c182fb8b5f811740d"
+    },
+    {
+      "path": "组件源码/OrderPlayerIdentity.vue",
+      "bytes": 2616,
+      "sha256": "79edd09ac3551ff7190044750abdf3f25ed5fc6b10083724d52d95a187bcf731"
+    },
+    {
+      "path": "组件源码/UserIdentityBadges.vue",
+      "bytes": 2245,
+      "sha256": "5fe6b0f5a4dd9ff30a5fac0e7c7d61d51ee7bd13f2de7c01b95bc40b5f25f07e"
+    },
+    {
+      "path": "组件源码/companion-badges.css",
+      "bytes": 19865,
+      "sha256": "cc52e94db898e57cb82cac5d719e7b11bd36f9361a45076c2cb2182c04a3ae28"
+    },
+    {
+      "path": "组件源码/companion-badges.tsx",
+      "bytes": 12271,
+      "sha256": "503f73def79a30c54a6e1751f2830f02c60dabcc2a01f79e552c79bca5b86fcc"
+    },
+    {
+      "path": "组件源码/lanyard-badge.tsx",
+      "bytes": 21241,
+      "sha256": "8414d3cd73e9cc241d3db768fa842819866692f6127f823acec0d96f96e39c58"
+    },
+    {
+      "path": "组件源码/playerLevels.js",
+      "bytes": 796,
+      "sha256": "d6e60d5b36d3dc27f32b7257615ec710b5d167bf20b4741c03ef0dcd7268c1b5"
+    },
+    {
+      "path": "组件源码/userIdentityBadges.js",
+      "bytes": 1473,
+      "sha256": "4c293fe8fc20c355b06f6e685bbfe1fe629564be4f724f6b49fb0d2c1d12bc13"
+    },
+    {
+      "path": "说明.txt",
+      "bytes": 690,
+      "sha256": "d0e6f9726d60d2893934bfc0a1185e76e57917726a61d96be77d79e67201846e"
+    }
+  ]
+}

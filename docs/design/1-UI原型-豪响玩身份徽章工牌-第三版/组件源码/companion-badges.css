@@ -1,0 +1,186 @@
+.player-badge-face { height:100%; width:100%; padding:26px 14px 10px; background:#f2eadb; color:#263044; display:flex; flex-direction:column; position:relative; }
+.player-badge-face::before { content:''; position:absolute; width:170px; height:170px; border:1px solid #bba07140; border-radius:50%; bottom:-90px; right:-80px; box-shadow:0 0 0 8px #bba0710a,0 0 0 16px #bba07118,0 0 0 24px #bba0710a; pointer-events:none; }
+.badge-brand { display:flex; justify-content:space-between; align-items:center; gap:4px; font-size:8px; letter-spacing:.08em; color:#9c8058; font-weight:700; }.badge-brand span { font-size:9px; letter-spacing:0; font-weight:500; }
+.badge-line { height:1px; background:#cbb895; opacity:.5; margin:6px 0 8px; flex:none; }
+.badge-photo { width:38px; height:38px; flex:none; overflow:hidden; border-radius:12px; background:#e1d4be; display:grid; place-items:center; border:2px solid #fff9; color:#8a7658; }.badge-photo img { width:100%; height:100%; object-fit:cover; pointer-events:none; }
+.badge-name { display:flex; justify-content:space-between; align-items:center; font-size:22px; font-weight:700; margin-top:5px; }.badge-name span { font-size:10px; color:#9b8059; border:1px solid #c5af8b; padding:2px 4px; border-radius:4px; }
+.badge-shop { font-size:10px; margin-top:3px; color:#7c7364; }.badge-intro { font-size:11px; line-height:1.6; margin:6px 0; color:#7d7466; }
+.badge-bottom { margin-top:auto; display:flex; justify-content:space-between; align-items:center; gap:4px; border-top:1px solid #c6b18e6b; padding-top:7px; }.badge-bottom>span { font-size:9px; color:#84745d; }.badge-bottom strong { font-size:15px; letter-spacing:-.02em; }.badge-bottom small { font-size:8px; font-weight:400; }
+.badge-serial { display:flex; justify-content:space-between; font-size:8px; letter-spacing:.08em; margin-top:6px; color:#a48d6a; }
+.schedule-name { font-size:23px; font-weight:700; margin-top:8px; }.schedule-name span { display:block; font-size:12px; color:#8c785c; font-weight:400; margin-top:5px; }.schedule-subtitle { font-size:10px; color:#8c785c; margin:14px 0 7px; }
+.schedule-slots div { display:flex; justify-content:space-between; align-items:center; padding:10px 0; font-size:11px; border-bottom:1px solid #cbb8956b; }.schedule-slots b { font-size:9px; padding:3px 5px; border-radius:4px; background:#dce3d4; color:#5c7752; font-weight:500; }.schedule-description { font-size:10px; color:#8d7e67; line-height:1.5; }.schedule-footer { font-size:9px; line-height:1.6; color:#9c8b70; margin-top:auto; }
+
+.badge-browser { position:absolute; inset:0; min-width:0; }
+.badge-carousel { position:absolute; inset:0; overflow:hidden; touch-action:pan-y; background:radial-gradient(ellipse at 50% 65%,#e2e5f18c,transparent 70%); }
+.badge-carousel-track { display:flex; height:100%; transition:transform .4s cubic-bezier(.2,.8,.2,1); }
+.badge-slide { position:relative; height:100%; flex:0 0 76%; min-width:0; }
+.badge-slide[aria-hidden="true"] { opacity:.35; filter:blur(1.5px); pointer-events:none; }
+.badge-slide section { position:relative; width:100%; overflow:visible; user-select:none; }
+.badge-slide button { font-size:12px; padding:6px 10px; top:16px; right:6px; color:#65728a; border:1px solid #fff; background:#ffffff80; }
+.badge-swipe-caption { position:absolute; inset:auto 18px 11px; display:flex; justify-content:space-between; gap:10px; color:#7d8aa2; font-size:12px; pointer-events:none; }
+@media(prefers-reduced-motion:reduce) { .badge-carousel-track { transition:none; } }
+
+.badge-level-icon { width:26px; height:26px; object-fit:contain; }
+
+.badge-name-identity { display:flex; align-items:center; gap:6px; min-width:0; }
+.badge-name .badge-name-identity>span:first-child { font-size:inherit; line-height:inherit; font-weight:inherit; color:inherit; padding:0; border:0; }
+.badge-name .companion-gender { font-size:14px; line-height:18px; padding:0; border:0; width:auto; height:auto; border-radius:0; }
+/* Keep the purpose and order information legible above the gallery. */
+.badge-stage-measure { position:absolute; inset:0; pointer-events:none; visibility:hidden; }
+.responding-badges { position:absolute; inset:0 0 35px; display:flex; overflow-x:auto; overflow-y:hidden; touch-action:pan-x; scrollbar-width:none; }
+.responding-badge { position:relative; flex:0 0 calc(100% / var(--response-columns)); min-width:0; }
+.responding-badge canvas { filter:none; opacity:1; }
+.responding-badge section { overflow:visible; }
+.match-status-bar { position:absolute; bottom:8px; left:16px; right:16px; display:flex; align-items:center; justify-content:space-between; gap:8px; color:#73849e; font-size:11px; }
+.match-status-bar button { border:1px solid #dce4f0; border-radius:12px; background:#ffffffbd; color:#6c7f9b; padding:5px 8px; font-size:10px; white-space:nowrap; }
+.match-status-bar button:disabled { opacity:.4; }
+.matching-gallery { position:absolute; inset:125px 0 38px; }
+.circular-gallery { position:relative; width:100%; height:100%; display:flex; align-items:center; justify-content:center; touch-action:pan-y; user-select:none; cursor:grab; overflow:hidden; }
+.circular-gallery:active { cursor:grabbing; }
+.circular-gallery-ring { position:relative; width:100%; height:100%; transform-style:preserve-3d; }
+.circular-gallery-item { position:absolute; width:176px; height:264px; left:50%; top:50%; margin-left:-88px; margin-top:-132px; transition:opacity .3s; backface-visibility:hidden; }
+.star-badge { position:relative; width:100%; height:100%; border-radius:12px; overflow:hidden; box-shadow:0 12px 30px #29354f26; }
+.star-badge-label { position:absolute; top:5px; right:9px; font-size:8px; color:#967b53; }
+.circular-gallery-photo { position:relative; width:100%; height:100%; border-radius:12px; overflow:hidden; }
+.circular-gallery-photo img { width:100%; height:100%; object-fit:cover; }
+.circular-gallery-photo>div { position:absolute; bottom:0; padding:12px; color:#fff; background:linear-gradient(transparent,#000b); width:100%; }
+.circular-gallery-photo h2 { font-size:16px; }.circular-gallery-photo em,.circular-gallery-photo p { font-size:11px; }
+.badge-serial { font-variant-numeric:tabular-nums; letter-spacing:.04em; }
+.badge-serial>span { font-weight:700; letter-spacing:.14em; }
+@media(max-height:650px) { .matching-gallery { inset:120px 0 30px; }.circular-gallery-item { width:140px; height:210px; margin-left:-70px; margin-top:-105px; }.star-badge>.player-badge-face { width:176px; height:264px; transform:scale(.795); transform-origin:top left; } }
+/* Waiting and matched states share the complete hanging badge, including the strap. */
+.hanging-matching-gallery { inset:0; }
+.hanging-matching-gallery .circular-gallery { overflow:hidden; }
+.hanging-matching-gallery .circular-gallery-item { top:0; width:210px; height:100%; margin:0 0 0 -105px; backface-visibility:hidden; }
+.star-hanging-badge { position:relative; width:100%; height:100%; pointer-events:none; }
+.star-hanging-badge section { overflow:visible; }
+.star-hanging-badge canvas, .matched-carousel-slide canvas { filter:none; opacity:1; }
+.matched-carousel { position:absolute; inset:0; overflow:hidden; touch-action:pan-y; }
+.matched-carousel-track { display:flex; height:100%; transition:transform .4s cubic-bezier(.2,.8,.2,1); }
+.matched-carousel-slide { flex:0 0 76%; min-width:0; height:100%; opacity:.7; filter:none; }
+.matched-carousel-slide.is-current { opacity:1; filter:none; }
+.matched-carousel-slide section { overflow:visible; }
+.match-status-bar { bottom:8px; min-height:18px; }
+.match-status-bar>span:last-child { white-space:nowrap; }
+@media(prefers-reduced-motion:reduce) { .matched-carousel-track { transition:none; } }
+
+.matched-center-badge { position:absolute; inset:0 12%; z-index:2; animation:matched-focus-in .22s ease-out; }
+.matched-center-badge section { overflow:visible; }
+.matched-center-badge canvas { filter:none; opacity:1; }
+.matched-ghost { position:absolute; top:0; bottom:0; width:76%; z-index:1; opacity:.24; filter:blur(1.4px); transform:translateY(12px) scale(.82); transform-origin:50% 55%; pointer-events:none; }
+.matched-ghost-left { left:-33%; }.matched-ghost-right { right:-33%; }
+.matched-ghost section { overflow:visible; }
+.pending-ghost { position:relative; display:flex; justify-content:center; width:100%; height:100%; }
+.pending-ghost-strap { position:absolute; top:-12px; bottom:61%; width:20px; background:#54617a; border-radius:8px; }
+.pending-ghost-card { position:absolute; bottom:24px; padding:18px; display:flex; flex-direction:column; gap:15px; border-radius:12px; border:1px solid #cbbfa9; background:#eee5d5; box-shadow:0 12px 30px #29354f26; color:#9c8967; }
+.pending-ghost-card small { font-size:13px; letter-spacing:.15em; }.pending-ghost-avatar { width:42px; height:42px; border-radius:12px; background:#b4b4b1; }
+.pending-ghost-line { height:10px; border-radius:5px; background:#b9b6ab; width:80%; }.pending-ghost-line.short { width:55%; }
+.pending-ghost-label { margin-top:auto; font-size:12px; }
+@keyframes matched-focus-in { from { opacity:.55; } to { opacity:1; } }
+@media(prefers-reduced-motion:reduce) { .matched-center-badge { animation:none; } }
+/* A shared curved rail and spring connect the focused badge to its neighbors. */
+.matched-carousel { perspective:1100px; }
+.badge-rack-rig { --rack-turn:0deg; --rack-tilt:0deg; --rack-roll:0deg; --rack-shift:0px; --rack-lift:0px; position:absolute; inset:0; transform-origin:50% 24px; transform:translate3d(var(--rack-shift),var(--rack-lift),0) rotateX(var(--rack-tilt)) rotateY(var(--rack-turn)) rotateZ(var(--rack-roll)); will-change:transform; }
+.badge-rack-rail { position:absolute; top:0; left:0; width:100%; height:auto; aspect-ratio:480 / 90; z-index:0; overflow:visible; pointer-events:none; }
+.badge-rack-rig .matched-center-badge { z-index:3; }
+.badge-rack-rig .matched-ghost { z-index:1; opacity:.48; filter:blur(1.1px); transform-origin:50% 0; transform:scale(.82); }
+.badge-rack-rig .matched-ghost-left { transform:perspective(900px) rotateY(14deg) scale(.82); }
+.badge-rack-rig .matched-ghost-right { transform:perspective(900px) rotateY(-14deg) scale(.82); }
+.badge-rack-rig .pending-ghost-card { transform-origin:50% 0; transform:translateX(calc(var(--rack-shift) * -1.5)) rotate(calc(var(--rack-turn) * -.4)); transition:transform .12s ease-out; }
+.badge-rack-rig .pending-ghost-strap { top:48px; }
+@media(prefers-reduced-motion:reduce) { .badge-rack-rig .pending-ghost-card { transition:none; } }
+/* Keep keyed badges mounted; the focused badge and both visible neighbors animate continuously. */
+.rack-carousel-card { position:absolute; inset:0 12%; transform-origin:50% 24px; transform:translate3d(calc(var(--card-offset) * 59%),calc(var(--card-y) * 1px),0) rotateY(calc(var(--card-turn) * 1deg)) scale(var(--card-scale)); transition:transform 420ms cubic-bezier(.22,.75,.2,1),opacity 320ms ease; will-change:transform,opacity; contain:layout style; }
+.rack-carousel-card section { overflow:visible; }
+.rack-carousel-card canvas { filter:none; opacity:1; }
+.rack-carousel-card.is-side { filter:none; }
+@media(prefers-reduced-motion:reduce) { .rack-carousel-card { transition:none; } }
+
+/* The visible front arc matches the selection rack; the carousel returns offscreen. */
+.rotating-rack-card { position:absolute; inset:0 12%; transform-origin:50% 24px; visibility:hidden; will-change:transform,opacity; contain:layout style; pointer-events:none; }
+.rotating-rack-card:not([inert]) { pointer-events:auto; }
+.rotating-rack-card section { overflow:visible; }
+.rotating-rack-card canvas { filter:none; opacity:1; }
+
+/* Glass treatment is shared by waiting stars and matched companions. No size or motion changes. */
+.companion-lanyard {
+  --badge-accent:var(--brand-blue,#4387F4);
+  --badge-accent-ink:var(--brand-blue-ink,#245DB0);
+  --badge-accent-rgb:67 135 244;
+  --lanyard-surface-shadow:0 16px 34px -16px #19355145,0 3px 9px #2847691c,inset 0 0 0 1px #ffffffd9;
+}
+.companion-lanyard-female { --badge-accent:var(--brand-red,#DC3848);--badge-accent-ink:var(--brand-red-ink,#AD2436);--badge-accent-rgb:220 56 72; }
+.companion-lanyard-unknown { --badge-accent:var(--brand-subtle,#8391A5);--badge-accent-ink:var(--brand-muted,#5C6670);--badge-accent-rgb:131 145 165; }
+.companion-lanyard .lanyard-card-face { background:#ffffff8c; -webkit-backdrop-filter:blur(14px) saturate(118%);backdrop-filter:blur(14px) saturate(118%); }
+.companion-lanyard .lanyard-card-face::after { content:'';position:absolute;inset:0;z-index:5;pointer-events:none;border:1px solid #ffffffed;border-radius:inherit;box-shadow:inset 1px 1px 1px #fff,inset -1px -1px 1px rgb(var(--badge-accent-rgb) / .22),inset 0 0 10px #ffffff45; }
+.companion-lanyard .lanyard-light-sweep { opacity:.72; }
+#app .companion-lanyard .player-badge-face { background:linear-gradient(132deg,#fffffff2 2%,#ffffffa6 38%,rgb(var(--badge-accent-rgb) / .16) 57%,#ffffffe8 81%),radial-gradient(ellipse at 100% 90%,rgb(var(--badge-accent-rgb) / .20),transparent 68%); }
+#app .companion-lanyard .player-badge-face::before { border-color:rgb(var(--badge-accent-rgb) / .20);box-shadow:0 0 0 8px rgb(var(--badge-accent-rgb) / .025),0 0 0 16px rgb(var(--badge-accent-rgb) / .075),0 0 0 24px rgb(var(--badge-accent-rgb) / .025); }
+#app .companion-lanyard .badge-photo { border-color:#ffffffe6;box-shadow:0 1px 4px #29486712,inset 0 0 0 1px #ffffffb3; }
+#app .companion-lanyard .badge-name .badge-gender { display:inline-flex;align-items:center;justify-content:center;flex:none;width:25px;height:25px;padding:3px;border:1px solid #ffffffeb;border-radius:9px;color:var(--badge-accent-ink);background:linear-gradient(135deg,#fffffff0,rgb(var(--badge-accent-rgb) / .15));box-shadow:inset 0 1px 1px white,inset 0 -1px 2px rgb(var(--badge-accent-rgb) / .18),0 2px 6px rgb(var(--badge-accent-rgb) / .12);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px); }
+.badge-gender svg { display:block;width:100%;height:100%;overflow:visible; }
+.badge-name-identity>span:first-child { min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap; }
+.badge-name-identity { flex:1;min-width:0; }.badge-level-icon { flex:none; }
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more) {
+  #app .companion-lanyard .player-badge-face { background:#fff; }
+  .companion-lanyard .lanyard-card-face { background:white;backdrop-filter:none;-webkit-backdrop-filter:none; }
+  #app .companion-lanyard .badge-name .badge-gender { background:white;border-color:var(--badge-accent);backdrop-filter:none;-webkit-backdrop-filter:none; }
+}
+
+/* Preserve the glass shell on neighbors; soften printed content rather than the entire lens. */
+:is(.rack-carousel-card,.rotating-rack-card) .companion-lanyard .lanyard-card-front::before {
+  content:'';position:absolute;inset:0;z-index:4;pointer-events:none;border-radius:inherit;
+  opacity:var(--badge-side-depth,0);
+  background:linear-gradient(var(--badge-edge-angle,100deg),#ffffffed 0%,rgb(var(--badge-accent-rgb) / .22) 1.2%,#ffffffb3 2.5%,transparent 6%,transparent 67%,#ffffff6b 79%,transparent 86%,rgb(var(--badge-accent-rgb) / .16) 98%,#ffffffe6 100%);
+  box-shadow:inset 2px 0 2px -1px #fff,inset -2px -1px 3px -1px rgb(var(--badge-accent-rgb) / .34);
+}
+:is(.rack-carousel-card,.rotating-rack-card) .companion-lanyard .lanyard-card-front {
+  --lanyard-surface-shadow:0 16px 34px -16px #19355145,0 3px 9px #2847691c,inset 0 0 0 1px #ffffffd9,0 5px 18px -8px rgb(var(--badge-accent-rgb) / calc(var(--badge-side-depth,0) * .25));
+}
+:is(.rack-carousel-card,.rotating-rack-card) .companion-lanyard :is(.badge-brand,.badge-line,.badge-photo,.badge-name,.badge-shop,.badge-intro,.badge-bottom,.badge-serial) {
+  opacity:calc(1 - var(--badge-side-depth,0) * .23);
+  /* Opacity softens the print without per-element blur textures on mobile. */
+  filter:none;
+}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more) {
+  :is(.rack-carousel-card,.rotating-rack-card) .companion-lanyard .lanyard-card-front::before { background:none;box-shadow:inset 0 0 0 1px var(--badge-accent); }
+  :is(.rack-carousel-card,.rotating-rack-card) .companion-lanyard :is(.badge-brand,.badge-line,.badge-photo,.badge-name,.badge-shop,.badge-intro,.badge-bottom,.badge-serial) { opacity:1;filter:none; }
+}
+
+/* Fixed print slots preserve the original 176 × 264 badge independently of source text. */
+.player-badge-face { display:block; }
+.player-badge-face .badge-brand { position:absolute;top:26px;left:14px;right:14px;height:12px;line-height:12px; }
+.player-badge-face .badge-line { position:absolute;top:44px;left:14px;right:14px;height:1px;margin:0; }
+.player-badge-face .badge-photo { position:absolute;top:54px;left:14px;width:38px;height:38px; }
+.player-badge-face .badge-name { position:absolute;top:99px;left:14px;right:14px;height:29px;margin:0;line-height:27px; }
+.player-badge-face .badge-shop { position:absolute;top:132px;left:14px;right:14px;height:14px;margin:0;line-height:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap; }
+.player-badge-face .badge-intro { position:absolute;top:155px;left:14px;right:14px;margin:0;max-height:35.2px;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow-wrap:anywhere;line-height:17.6px; }
+.player-badge-face .badge-bottom { position:absolute;left:14px;right:14px;bottom:27px;height:28px;margin:0;line-height:20px; }
+.player-badge-face .badge-bottom>span { min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap; }
+.player-badge-face .badge-bottom strong { flex:none;white-space:nowrap;line-height:20px; }
+.player-badge-face .badge-serial { position:absolute;left:14px;right:14px;bottom:9px;height:12px;margin:0;line-height:12px; }
+.badge-serial .badge-uid { min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:400;letter-spacing:.04em; }
+
+/* The same brand palette governs the strap, every printed label and the glass lens. */
+.badge-theme-male {--badge-accent:var(--brand-blue,#4387F4);--badge-accent-ink:var(--brand-blue-ink,#245DB0);--badge-accent-rgb:67 135 244}
+.badge-theme-female {--badge-accent:var(--brand-red,#DC3848);--badge-accent-ink:var(--brand-red-ink,#AD2436);--badge-accent-rgb:220 56 72}
+.badge-theme-unknown {--badge-accent:var(--brand-subtle,#8391A5);--badge-accent-ink:var(--brand-muted,#5C6670);--badge-accent-rgb:131 145 165}
+#app .player-badge-face {color:var(--badge-accent-ink)}
+#app .player-badge-face :is(.badge-brand,.badge-brand span,.badge-name,.badge-name-identity>span:first-child,.badge-shop,.badge-intro,.badge-bottom>span,.badge-serial,.badge-serial>span) {color:var(--badge-accent-ink)}
+#app .player-badge-face .badge-line {background:var(--badge-accent)}
+#app .player-badge-face .badge-bottom {border-color:rgb(var(--badge-accent-rgb) / .22);padding-top:5px}
+#app .player-badge-face .badge-photo {color:var(--badge-accent-ink);background:rgb(var(--badge-accent-rgb) / .055)}
+#app .player-badge-face .badge-name .badge-gender {color:var(--badge-accent-ink)}
+#app .player-badge-face .badge-bottom strong {color:var(--brand-red,#DC3848);font-size:18px;font-weight:800;line-height:22px;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+#app .player-badge-face .badge-bottom strong small {color:var(--brand-red,#DC3848);font-size:7.5px;font-weight:500;letter-spacing:0}
+
+/* Side cards already have their own tinted glass face. Sampling the backdrop
+   again through a rotated translucent plane can introduce colored edge seams. */
+:is(.rack-carousel-card,.rotating-rack-card)[aria-hidden="true"] .companion-lanyard .lanyard-card-face {
+  -webkit-backdrop-filter:none;
+  backdrop-filter:none;
+}
+
+/* Three-character platform wordmark stays within both printed corners. */
+.player-badge-face .badge-brand { letter-spacing:.08em; }
+.player-badge-face .badge-serial>span:last-child { flex:none;letter-spacing:.06em; }
