@@ -1,0 +1,769 @@
+{
+	"pages": [{
+			"path": "pages/common/splash",
+			"style": {
+				"navigationBarTitleText": "启动页",
+				"enablePullDownRefresh": false,
+				"disableScroll": true
+			}
+		},
+		{
+			"path": "pages/home/index",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/common/guide",
+			"style": {
+				"navigationBarTitleText": "引导页",
+				"enablePullDownRefresh": false,
+				"disableScroll": true
+			}
+		},
+		{
+			"path": "pages/common/webview",
+			"style": {
+				"navigationBarTitleText": "网页"
+			}
+		},
+		{
+			"path": "pages/home/game",
+			"style": {
+				"navigationBarTitleText": "玩法专区"
+			}
+		},
+		{
+			"path": "pages/home/adDetail",
+			"style": {
+				"navigationBarTitleText": "广告详情"
+			}
+		},
+		{
+			"path": "pages/home/zone-list",
+			"style": {
+				"navigationBarTitleText": "玩法专区"
+			}
+		},
+		{
+			"path": "pages/home/zone-detail",
+			"style": {
+				"navigationBarTitleText": "玩法详情"
+			}
+		},
+		{
+			"path": "pages/home/zone-order-confirm",
+			"style": {
+				"navigationBarTitleText": "订单确认"
+			}
+		},
+		{
+			"path": "pages/home/zone-withhold-order",
+			"style": {
+				"navigationBarTitleText": "玩法下单"
+			}
+		},
+		{
+			"path": "pages/home/quick-order",
+			"style": {
+				"navigationBarTitleText": "快速下单"
+			}
+		},
+		{
+			"path": "pages/home/post-detail",
+			"style": {
+				"navigationBarTitleText": "帖子详情",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"softinputMode": "adjustResize",
+					"safearea": {
+						"bottom": {
+							"offset": "auto"
+						}
+					}
+				}
+			}
+		},
+		{
+			"path": "pages/home/post-comments",
+			"style": {
+				"navigationBarTitleText": "全部评论",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"softinputMode": "adjustResize",
+					"safearea": {
+						"bottom": {
+							"offset": "auto"
+						}
+					}
+				}
+			}
+		},
+		{
+			"path": "pages/home/tag-posts",
+			"style": {
+				"navigationBarTitleText": "帖子动态"
+			}
+		},
+		{
+			"path": "pages/home/club/list",
+			"style": {
+				"navigationBarTitleText": "店铺列表"
+			}
+		},
+		{
+			"path": "pages/home/club/detail",
+			"style": {
+				"navigationBarTitleText": "俱乐部详情"
+			}
+		},
+		{
+			"path": "pages/home/club/qa",
+			"style": {
+				"navigationBarTitleText": "常见问题"
+			}
+		},
+		{
+			"path": "pages/home/club/activity_detail",
+			"style": {
+				"navigationBarTitleText": "活动详情"
+			}
+		},
+		{
+			"path": "pages/home/club/apply",
+			"style": {
+				"navigationBarTitleText": "申请入驻"
+			}
+		},
+		{
+			"path": "pages/home/club/leave",
+			"style": {
+				"navigationBarTitleText": "申请退出"
+			}
+		},
+		{
+			"path": "pages/shop/index",
+			"style": {
+				"navigationBarTitleText": "积分商城"
+			}
+		},
+		{
+			"path": "pages/shop/detail",
+			"style": {
+				"navigationBarTitleText": "商品详情"
+			}
+		},
+		{
+			"path": "pages/shop/confirm-order",
+			"style": {
+				"navigationBarTitleText": "确认下单"
+			}
+		},
+		{
+			"path": "pages/shop/mine",
+			"style": {
+				"navigationBarTitleText": "积分商城订单"
+			}
+		},
+		{
+			"path": "pages/shop/order-list",
+			"style": {
+				"navigationBarTitleText": "我的订单"
+			}
+		},
+		{
+			"path": "pages/shop/order-detail",
+			"style": {
+				"navigationBarTitleText": "订单详情"
+			}
+		},
+		{
+			"path": "pages/shop/order-payment-result",
+			"style": {
+				"navigationBarTitleText": "订单支付结果"
+			}
+		},
+		{
+			"path": "pages/mine/cancel-account",
+			"style": {
+				"navigationBarTitleText": "注销账号"
+			}
+		},
+		{
+			"path": "pages/mine/address/index",
+			"style": {
+				"navigationBarTitleText": "地址管理"
+			}
+		},
+		{
+			"path": "pages/mine/address/edit",
+			"style": {
+				"navigationBarTitleText": "编辑地址"
+			}
+		},
+		{
+			"path": "pages/mine/club/index",
+			"style": {
+				"navigationBarTitleText": "俱乐部统计"
+			}
+		},
+		{
+			"path": "pages/mine/club/apply",
+			"style": {
+				"navigationBarTitleText": "加入俱乐部"
+			}
+		},
+		{
+			"path": "pages/mine/club/apply-rejected",
+			"style": {
+				"navigationBarTitleText": "驳回原因"
+			}
+		},
+		{
+			"path": "pages/team/index",
+			"style": {
+				"navigationBarTitleText": "组队"
+			}
+		},
+		{
+			"path": "pages/team/order-pay",
+			"style": {
+				"navigationBarTitleText": "支付订单"
+			}
+		},
+		{
+			"path": "pages/team/pay-result",
+			"style": {
+				"navigationBarTitleText": "支付结果"
+			}
+		},
+		{
+			"path": "pages/order/user/list",
+			"style": {
+				"navigationBarTitleText": "我的订单"
+			}
+		},
+		{
+			"path": "pages/order/user/detail",
+			"style": {
+				"navigationBarTitleText": "订单详情"
+			}
+		},
+		{
+			"path": "pages/order/user/applyEarlyEnd",
+			"style": {
+				"navigationBarTitleText": "提前结束",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/order/user/review",
+			"style": {
+				"navigationBarTitleText": "评价",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/order/user/after-sale",
+			"style": {
+				"navigationBarTitleText": "投诉售后"
+			}
+		},
+		{
+			"path": "pages/order/user/after-sale-list",
+			"style": {
+				"navigationBarTitleText": "售后记录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/order/user/after-sale-detail",
+			"style": {
+				"navigationBarTitleText": "订单详情",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/order/user/after-sale-appeal",
+			"style": {
+				"navigationBarTitleText": "售后上诉"
+			}
+		},
+		{
+			"path": "pages/order/accompany/list",
+			"style": {
+				"navigationBarTitleText": "我的订单"
+			}
+		},
+		{
+			"path": "pages/order/accompany/detail",
+			"style": {
+				"navigationBarTitleText": "订单详情"
+			}
+		},
+		{
+			"path": "pages/order/accompany/applyEarlyEnd",
+			"style": {
+				"navigationBarTitleText": "提前结束",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/mine/guarantee/index",
+			"style": {
+				"navigationBarTitleText": "保证金"
+			}
+		},
+		{
+			"path": "pages/mine/guarantee/recharge",
+			"style": {
+				"navigationBarTitleText": "充值保证金"
+			}
+		},
+		{
+			"path": "pages/mine/guarantee/pay-result",
+			"style": {
+				"navigationBarTitleText": "充值结果"
+			}
+		},
+		{
+			"path": "pages/mine/guarantee/withdraw",
+			"style": {
+				"navigationBarTitleText": "提现保证金"
+			}
+		},
+		{
+			"path": "pages/team/search",
+			"style": {
+				"navigationBarTitleText": "组队搜索"
+			}
+		},
+		{
+			"path": "pages/team/game-category",
+			"style": {
+				"navigationBarTitleText": "游戏分类"
+			}
+		},
+		{
+			"path": "pages/team/game-list",
+			"style": {
+				"navigationBarTitleText": "陪玩列表"
+			}
+		},
+		{
+			"path": "pages/team/immediate-team",
+			"style": {
+				"navigationBarTitleText": "立即组队"
+			}
+		},
+		{
+			"path": "pages/team/detail",
+			"style": {
+				"navigationBarTitleText": "玩法详情"
+			}
+		},
+		{
+			"path": "pages/team/review-list",
+			"style": {
+				"navigationBarTitleText": "全部评价"
+			}
+		},
+		{
+			"path": "pages/release/index",
+			"style": {
+				"navigationBarTitleText": "发布"
+			}
+		},
+		{
+			"path": "pages/message/index",
+			"style": {
+				"navigationBarTitleText": "消息"
+			}
+		},
+		{
+			"path": "pages/message/noticeDetail",
+			"style": {
+				"navigationBarTitleText": "通知详情"
+			}
+		},
+		{
+			"path": "pages/message/groupChat",
+			"style": {
+				"navigationBarTitleText": "群聊",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"softinputMode": "adjustResize",
+					"safearea": {
+						"bottom": {
+							"offset": "auto"
+						}
+					}
+				}
+			}
+		},
+		{
+			"path": "pages/message/privateChat",
+			"style": {
+				"navigationBarTitleText": "私聊",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"softinputMode": "adjustResize",
+					"safearea": {
+						"bottom": {
+							"offset": "auto"
+						}
+					}
+				}
+			}
+		},
+		{
+			"path": "pages/message/orderNotification",
+			"style": {
+				"navigationBarTitleText": "订单通知"
+			}
+		},
+		{
+			"path": "pages/message/messageNotification",
+			"style": {
+				"navigationBarTitleText": "消息通知"
+			}
+		},
+		{
+			"path": "pages/message/platformActivity",
+			"style": {
+				"navigationBarTitleText": "平台活动"
+			}
+		},
+		{
+			"path": "pages/message/activityDetail",
+			"style": {
+				"navigationBarTitleText": "活动详情"
+			}
+		},
+		{
+			"path": "pages/message/announcementDetail",
+			"style": {
+				"navigationBarTitleText": "公告详情"
+			}
+		},
+		{
+			"path": "pages/message/interaction",
+			"style": {
+				"navigationBarTitleText": "互动通知"
+			}
+		},
+		{
+			"path": "pages/mine/index",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/mine/user/user-home",
+			"style": {
+				"navigationBarTitleText": "我的主页"
+			}
+		},
+		{
+			"path": "pages/mine/user/follow-list",
+			"style": {
+				"navigationBarTitleText": "好友列表"
+			}
+		},
+		{
+			"path": "pages/mine/user/user",
+			"style": {
+				"navigationBarTitleText": "个人资料"
+			}
+		},
+		{
+			"path": "pages/mine/setting",
+			"style": {
+				"navigationBarTitleText": "设置"
+			}
+		},
+		{
+			"path": "pages/mine/vip/index",
+			"style": {
+				"navigationBarTitleText": "会员中心"
+			}
+		},
+		{
+			"path": "pages/mine/vip/vip-record",
+			"style": {
+				"navigationBarTitleText": "开通记录"
+			}
+		},
+		{
+			"path": "pages/mine/vip/result",
+			"style": {
+				"navigationBarTitleText": "支付结果"
+			}
+		},
+		{
+			"path": "pages/mine/vip/recharge",
+			"style": {
+				"navigationBarTitleText": "会员充值"
+			}
+		},
+		{
+			"path": "pages/mine/vip/upgrade-rule",
+			"style": {
+				"navigationBarTitleText": "升级规则"
+			}
+		},
+		{
+			"path": "pages/mine/wallet/index",
+			"style": {
+				"navigationBarTitleText": "钱包"
+			}
+		},
+		{
+			"path": "pages/mine/wallet/log",
+			"style": {
+				"navigationBarTitleText": "交易记录"
+			}
+		},
+		{
+			"path": "pages/mine/wallet/score-log",
+			"style": {
+				"navigationBarTitleText": "积分记录"
+			}
+		},
+		{
+			"path": "pages/mine/wallet/set-password",
+			"style": {
+				"navigationBarTitleText": "设置交易密码"
+			}
+		},
+		{
+			"path": "pages/mine/wallet/income",
+			"style": {
+				"navigationBarTitleText": "我的收益"
+			}
+		},
+		{
+			"path": "pages/mine/wallet/income-log",
+			"style": {
+				"navigationBarTitleText": "收益记录"
+			}
+		},
+		{
+			"path": "pages/mine/wallet/account",
+			"style": {
+				"navigationBarTitleText": "提现账户"
+			}
+		},
+		{
+			"path": "pages/mine/wallet/withdraw",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/mine/wallet/recharge",
+			"style": {
+				"navigationBarTitleText": "充值"
+			}
+		},
+		{
+			"path": "pages/mine/wallet/add-account",
+			"style": {
+				"navigationBarTitleText": "添加账户"
+			}
+		},
+		{
+			"path": "pages/login/index",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"requiresAuth": true,
+				"disableScroll": true
+			}
+		},
+		{
+			"path": "pages/login/register",
+			"style": {
+				"navigationBarTitleText": "用户注册",
+				"requiresAuth": true,
+				"disableScroll": true
+			}
+		},
+		{
+			"path": "pages/login/edit-password",
+			"style": {
+				"navigationBarTitleText": "修改密码",
+				"requiresAuth": true,
+				"disableScroll": true
+			}
+		},
+		{
+			"path": "pages/login/protocol",
+			"style": {
+				"navigationBarTitleText": "协议"
+			}
+		},
+		{
+			"path": "pages/mine/common/settle",
+			"style": {
+				"navigationBarTitleText": "申请入驻"
+			}
+		},
+		{
+			"path": "pages/mine/certification/player",
+			"style": {
+				"navigationBarTitleText": "陪玩入驻"
+			}
+		},
+		{
+			"path": "pages/mine/certification/game-card",
+			"style": {
+				"navigationBarTitleText": "游戏名片"
+			}
+		},
+		{
+			"path": "pages/mine/certification/result",
+			"style": {
+				"navigationBarTitleText": "认证结果"
+			}
+		},
+		{
+			"path": "pages/mine/certification/skill-form",
+			"style": {
+				"navigationBarTitleText": "技能认证"
+			}
+		},
+		{
+			"path": "pages/mine/certification/skill-edit",
+			"style": {
+				"navigationBarTitleText": "技能编辑"
+			}
+		},
+		{
+			"path": "pages/mine/certification/realname",
+			"style": {
+				"navigationBarTitleText": "实名认证"
+			}
+		},
+		{
+			"path": "pages/mine/certification/realname-h5",
+			"style": {
+				"navigationBarTitleText": "实名认证"
+			}
+		},
+		{
+			"path": "pages/mine/certification/club",
+			"style": {
+				"navigationBarTitleText": "俱乐部入驻"
+			}
+		},
+		{
+			"path": "pages/mine/common/coupon",
+			"style": {
+				"navigationBarTitleText": "我的优惠券"
+			}
+		},
+		{
+			"path": "pages/mine/common/promo",
+			"style": {
+				"navigationBarTitleText": "我的推广码"
+			}
+		},
+		{
+			"path": "pages/mine/common/manual",
+			"style": {
+				"navigationBarTitleText": "陪玩手册"
+			}
+		},
+		{
+			"path": "pages/mine/common/manual-detail",
+			"style": {
+				"navigationBarTitleText": "手册详情"
+			}
+		},
+		{
+			"path": "pages/mine/common/invite",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/mine/report/index",
+			"style": {
+				"navigationBarTitleText": "帖子举报"
+			}
+		},
+		{
+			"path": "pages/mine/report/user",
+			"style": {
+				"navigationBarTitleText": "用户举报"
+			}
+		}
+],
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#007AFF",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [{
+				"iconPath": "/static/tabbar/home.png",
+				"selectedIconPath": "/static/tabbar/home_y.png",
+				"pagePath": "pages/home/index",
+				"text": "首页"
+			},
+			{
+				"iconPath": "/static/tabbar/team.png",
+				"selectedIconPath": "/static/tabbar/team_y.png",
+				"pagePath": "pages/team/index",
+				"text": "组队"
+			},
+			{
+				"iconPath": "/static/tabbar/add.png",
+				"selectedIconPath": "/static/tabbar/add.png",
+				"pagePath": "pages/release/index",
+				"text": "发布"
+			},
+			{
+				"iconPath": "/static/tabbar/message.png",
+				"selectedIconPath": "/static/tabbar/message_y.png",
+				"pagePath": "pages/message/index",
+				"text": "消息"
+			},
+			{
+				"iconPath": "/static/tabbar/mine.png",
+				"selectedIconPath": "/static/tabbar/mine_y.png",
+				"pagePath": "pages/mine/index",
+				"text": "我的"
+			}
+		]
+	},
+	"easycom": {
+		"custom": {
+			"^up-(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^u-(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^u-([^-].*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^(?!z-paging-refresh|z-paging-load-more)z-paging(.*)": "@/uni_modules/z-paging/components/z-paging$1/z-paging$1.vue"
+		}
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8",
+		"navigationStyle": "custom",
+		"app-plus": {
+			"titleNView": false,
+			"navigationBarTextStyle": "black",
+			"bounce": "none"
+		},
+		"h5": {
+			"titleNView": false,
+			"navigationBarTextStyle": "black",
+			"navigationBarBackgroundColor": "#F8F8F8"
+		},
+		"mp-weixin": {
+			"navigationBarTextStyle": "black",
+			"navigationStyle": "custom",
+			"backgroundColor": "#F8F8F8"
+		}
+	}
+}

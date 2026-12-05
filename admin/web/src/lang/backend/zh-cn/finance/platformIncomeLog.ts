@@ -1,0 +1,18 @@
+export default {
+    Id: 'ID',
+    amount: '变动金额',
+    before: '变动前余额',
+    after: '变动后余额',
+    type: '变动类型',
+    typeOrderCommission: '订单抽成',
+    typeWithdrawFee: '提现手续费',
+    typeIncome: '收益',
+    source_id: '来源ID',
+    source_no: '来源单号',
+    memo: '备注',
+    is_rollback: '是否回滚',
+    Yes: '是',
+    No: '否',
+    createtime: '创建时间',
+    'Quick search placeholder': '请输入备注或来源单号搜索',
+}

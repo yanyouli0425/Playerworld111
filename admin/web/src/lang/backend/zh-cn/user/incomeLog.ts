@@ -1,0 +1,16 @@
+export default {
+    Id: 'ID',
+    user_id: '用户ID',
+    type: '类型',
+    amount: '金额',
+    before: '变动前金额',
+    after: '变动后金额',
+    relation_id: '关联ID',
+    memo: '备注',
+    'Create time': '创建时间',
+    Operate: '操作',
+    'Quick search placeholder': '搜索备注',
+    'Fuzzy query': '模糊查询',
+    Income: '收入',
+    Withdraw: '提现',
+}

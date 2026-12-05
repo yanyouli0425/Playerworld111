@@ -1,0 +1,18 @@
+export default {
+    'Id': 'ID',
+    'time_decay_rate': '日衰减率',
+    'max_total_weight': '单标签权重上限',
+    'min_effect_count': '标签有效最小次数',
+    'min_effect_weight': '标签有效最小权重',
+    'Create time': '创建时间',
+    'Update time': '更新时间',
+    'Enable': '启用',
+    'Disable': '禁用',
+    'Operate': '操作',
+    'Add': '添加',
+    'Edit': '编辑',
+    'Delete': '删除',
+    'Save': '保存',
+    'Cancel': '取消',
+    'Please input field': '请输入{field}',
+}

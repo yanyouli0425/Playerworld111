@@ -85,4 +85,51 @@ Thumbs.db
 # ===== 密钥 / 凭证 =====
 *.pem
 *.key
+*.p12
+*.jks
+*.keystore
 secrets/
+
+# ===== 导入源码（front / admin）：敏感数据与凭据 =====
+admin/pc_playerworld_c.sql
+admin/.env
+admin/.env.*
+admin/web/.env
+admin/web/.env.*
+front/**/.env
+front/**/.env.*
+front/资料/
+admin/pay/
+admin/runtime/
+admin/config/sms.php
+admin/config/pay.php
+admin/config/apidoc.php
+admin/extend/ba/PayLib.php
+admin/app/common/library/upload/driver/Alioss.php
+admin/app/common/service/RealnameService.php
+admin/app/common/service/AppleIapService.php
+admin/app/common/service/AliyunDypnsService.php
+admin/app/common/service/AliyunModerationService.php
+admin/modules/alioss/Alioss.php
+admin/modules/alioss/install.sql
+admin/database/migrations/20260507120000_aliyun_dypns_config.php
+admin/database/migrations/20260626000000_aliyun_moderation_config.php
+admin/web/src/views/backend/pay/config.vue
+front/peiwan_uniapp-main/manifest.json
+
+# ===== 导入源码：依赖与构建产物 =====
+**/node_modules/
+**/vendor/
+**/unpackage/
+front/zhuomianduan_gitlab/release/
+**/dist/
+**/nativePlugins/
+**/.npmrc
+admin/public/assets/
+admin/public/app-static/
+admin/public/apidoc/
+admin/public/storage/
+
+# 保留桌面端打包配置与图标
+!front/zhuomianduan_gitlab/build/
+!front/zhuomianduan_gitlab/build/**

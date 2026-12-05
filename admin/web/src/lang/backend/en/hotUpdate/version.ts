@@ -1,0 +1,22 @@
+export default {
+    Id: 'ID',
+    version: 'Version',
+    is_force: 'Force update',
+    is_latest: 'Latest',
+    update_desc: 'Update description',
+    wgt_file: 'WGT file',
+    publish_time: 'Publish time',
+    status: 'Status',
+    Enable: 'Enable',
+    Disable: 'Disable',
+    Yes: 'Yes',
+    No: 'No',
+    'Create time': 'Create time',
+    Operate: 'Operate',
+    'Set latest': 'Set latest',
+    'Confirm set latest': 'Set this version as latest?',
+    'Please input field': 'Please input {field}',
+    'Please select field': 'Please select {field}',
+    'Quick search placeholder': 'Quick search: version',
+}
+

@@ -1,0 +1,12 @@
+---
+description: Pinia store 与持久化约定
+globs: src/stores/**/*.ts
+alwaysApply: false
+---
+
+# Pinia
+
+- **持久化**：`login`、`user` 使用 `persist`；避免把不必要的大对象或敏感明文持久化到 localStorage。
+- **登录**：`useLoginStore` 与 `localStorage` 的 `pw_token` 必须同步（`setToken` 已处理）。
+- **用户信息**：`useUserStore.getUser` 有缓存；强制刷新传 `force: true`。
+- **与路由协作**：`useModalStore.openLoginRequired` 与 `router/index.ts` 黑名单守卫配套，修改登录拦截逻辑时两处兼顾。

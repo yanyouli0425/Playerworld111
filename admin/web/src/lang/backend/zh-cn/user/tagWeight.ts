@@ -1,0 +1,18 @@
+export default {
+    'Id': 'ID',
+    'user_id': '用户ID',
+    'tag_id': '标签ID',
+    'weight': '权重值',
+    'last_behavior_time': '最后触发时间',
+    'trigger_count': '触发次数',
+    'Create time': '创建时间',
+    'Update time': '更新时间',
+    'Operate': '操作',
+    'User tags': '用户标签',
+    'Adjust weight': '调整权重',
+    'Reset tag': '重置标签',
+    'Get user tags': '获取用户标签',
+    'Please input field': '请输入{field}',
+    'Quick search placeholder': '快速搜索{fields}',
+    'Fuzzy query': '模糊查询',
+}

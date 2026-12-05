@@ -1,0 +1,18 @@
+export default {
+    'Id': 'ID',
+    'user_id': 'User ID',
+    'tag_id': 'Tag ID',
+    'weight': 'Weight Value',
+    'last_behavior_time': 'Last Trigger Time',
+    'trigger_count': 'Trigger Count',
+    'Create time': 'Create Time',
+    'Update time': 'Update Time',
+    'Operate': 'Operate',
+    'User tags': 'User Tags',
+    'Adjust weight': 'Adjust Weight',
+    'Reset tag': 'Reset Tag',
+    'Get user tags': 'Get User Tags',
+    'Please input field': 'Please input {field}',
+    'Quick search placeholder': 'Quick search {fields}',
+    'Fuzzy query': 'Fuzzy Query',
+}

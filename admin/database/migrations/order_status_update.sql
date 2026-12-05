@@ -1,0 +1,1 @@
+ALTER TABLE `ba_site_accompany_order` MODIFY COLUMN `order_status` enum('pending','accepted','playing','waiting_confirmation','completed','cancelled') NOT NULL DEFAULT 'pending' COMMENT '订单状态:pending=待接单,accepted=待服务,playing=服务中,waiting_confirmation=待确认,completed=已完成,cancelled=已取消';

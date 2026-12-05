@@ -1,0 +1,15 @@
+export default {
+    Id: 'ID',
+    user_id: 'User',
+    amount: 'Commission Amount',
+    before: 'Before Amount',
+    after: 'After Amount',
+    distribution_user_id: 'Distribution User ID',
+    commission_rate: 'Commission Rate',
+    order_no: 'Order ID',
+    memo: 'Memo',
+    'Create time': 'Create Time',
+    Operate: 'Operate',
+    'Quick search placeholder': 'Search memo',
+    'Fuzzy query': 'Fuzzy Query',
+}

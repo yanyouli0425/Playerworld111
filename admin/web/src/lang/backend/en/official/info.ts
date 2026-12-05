@@ -1,0 +1,16 @@
+export default {
+    Id: 'ID',
+    company_name: 'Company name',
+    company_address: 'Address',
+    after_sale_email: 'After-sales email',
+    recruit_email: 'Recruitment email',
+    cooperate_email: 'Cooperation email',
+    record_number: 'ICP record number',
+    status: 'Status',
+    Enable: 'Enable',
+    Disable: 'Disable',
+    'Update time': 'Update time',
+    Operate: 'Operate',
+    'Please input field': 'Please input {field}',
+    'Quick search placeholder': 'Quick search {fields}',
+}

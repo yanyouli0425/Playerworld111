@@ -1,0 +1,18 @@
+export default {
+    Id: 'ID',
+    amount: 'Amount',
+    before: 'Balance Before',
+    after: 'Balance After',
+    type: 'Type',
+    typeOrderCommission: 'Order commission',
+    typeWithdrawFee: 'Withdrawal fee',
+    typeIncome: 'Income',
+    source_id: 'Source ID',
+    source_no: 'Source No',
+    memo: 'Memo',
+    is_rollback: 'Rollback',
+    Yes: 'Yes',
+    No: 'No',
+    createtime: 'Create Time',
+    'Quick search placeholder': 'Search by memo or source no',
+}

@@ -1,0 +1,393 @@
+/* 原子化 SCSS */
+// 文本颜色 (常用)
+.color-fff {
+  color: #fff;
+}
+.color-1c {
+  color: #1c1c1c;
+}
+.color-000 {
+  color: #000;
+}
+.color-333 {
+  color: #333;
+}
+.color-666 {
+  color: #666;
+}
+.color-999 {
+  color: #999;
+}
+.color-blue {
+  color: #59a3ff;
+} // 假设主题色
+.color-red {
+  color: #ea0018;
+}
+.color-lv {
+  color: #00a72a;
+}
+.color-orange {
+  color: #ff8000;
+}
+
+.word-break-keep-all {
+  word-break: keep-all;
+}
+// 背景色
+.bg-page {
+  background-color: #f7f8fa;
+}
+.bg-fff {
+  background-color: #fff;
+}
+.bg-blue {
+  background-color: #59a3ff;
+}
+.bg-blue-10 {
+  background-color: #f3f8ff;
+}
+.bg-lv {
+  background-color: #00a72a;
+}
+.bg-orange {
+  background-color: #ff8000;
+}
+.bg-lv-10 {
+  background-color: #00c131;
+}
+.bg-primary {
+  background-image: linear-gradient(0deg, #92c3ff 0%, #59a3ff 100%);
+}
+.bg-black {
+  background-color: #0a0d13;
+}
+.bg-999 {
+  background-color: #999;
+}
+.bg-black-50 {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+// 边框
+.border {
+  border: 1rpx solid #f2f2f2;
+}
+.border-b {
+  border-bottom: 1rpx solid #f2f2f2;
+}
+.border-t {
+  border-top: 1rpx solid #f2f2f2;
+}
+.border-r {
+  border-right: 1rpx solid #f2f2f2;
+}
+.border-l {
+  border-left: 1rpx solid #f2f2f2;
+}
+.border-blue {
+  border-color: #59a3ff;
+}
+.border-transparent {
+  border-color: transparent;
+}
+
+// 阴影
+.shadow {
+  box-shadow: 0rpx 0rpx 20rpx 0rpx rgba(0, 0, 0, 0.1);
+}
+// 间距生成配置
+$spacing-types: (
+  "m": "margin",
+  "p": "padding",
+);
+$directions: (
+  "t": "top",
+  "r": "right",
+  "b": "bottom",
+  "l": "left",
+  "x": (
+    "left",
+    "right",
+  ),
+  "y": (
+    "top",
+    "bottom",
+  ),
+  "": "",
+);
+
+// 生成 0-100 的间距 (步长 2)
+@for $i from 0 through 50 {
+  $size: $i * 2;
+
+  @each $type-key, $type-val in $spacing-types {
+    @each $dir-key, $dir-val in $directions {
+      @if $dir-key == "" {
+        .#{$type-key}-#{$size} {
+          #{$type-val}: #{$size}rpx;
+        }
+      } @else if $dir-key == "x" or $dir-key == "y" {
+        .#{$type-key}#{$dir-key}-#{$size} {
+          @each $d in $dir-val {
+            #{$type-val}-#{$d}: #{$size}rpx;
+          }
+        }
+      } @else {
+        .#{$type-key}#{$dir-key}-#{$size} {
+          #{$type-val}-#{$dir-val}: #{$size}rpx !important;
+        }
+      }
+    }
+  }
+}
+// 字体大小 (20-60, 步长 2)
+@for $i from 10 through 40 {
+  $size: $i * 2;
+  .text-#{$size} {
+    font-size: #{$size}rpx;
+  }
+}
+// 字体大小 (20-60, 步长 2)
+@for $i from 4 through 110 {
+  $size: $i * 2;
+  .size-#{$size} {
+    width: #{$size}rpx;
+    height: #{$size}rpx;
+    min-width: #{$size}rpx;
+    min-height: #{$size}rpx;
+  }
+}
+// 圆角
+.round-full {
+  border-radius: 9999px;
+}
+@for $i from 1 through 20 {
+  $size: $i * 2;
+  .round-#{$size} {
+    border-radius: #{$size}rpx;
+  }
+  .gap-#{$size} {
+    gap: #{$size}rpx;
+  }
+}
+// Flex 布局
+.flex {
+  display: flex;
+}
+.flex-row {
+  display: flex;
+  flex-direction: row;
+}
+.flex-col {
+  display: flex;
+  flex-direction: column;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.flex-nowrap {
+  flex-wrap: nowrap;
+}
+
+.items-center {
+  align-items: center;
+}
+.items-start {
+  align-items: flex-start;
+}
+.items-end {
+  align-items: flex-end;
+}
+.items-stretch {
+  align-items: stretch;
+}
+.items-baseline {
+  align-items: baseline;
+}
+
+.justify-center {
+  justify-content: center;
+}
+.justify-start {
+  justify-content: flex-start;
+}
+.justify-end {
+  justify-content: flex-end;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.justify-around {
+  justify-content: space-around;
+}
+
+.flex-1 {
+  flex: 1 1 0%;
+}
+.flex-none {
+  flex: none;
+}
+.grow {
+  flex-grow: 1;
+}
+.shrink {
+  flex-shrink: 1;
+}
+
+// 快捷 Flex 组合
+.f-c-c {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.f-r-c {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.f-sb-c {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.grid {
+  display: grid;
+}
+.grid-cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+.grid-cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.grid-cols-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+.grid-cols-5 {
+  grid-template-columns: repeat(5, 1fr);
+}
+.grid-cols-7 {
+  grid-template-columns: repeat(7, 1fr);
+}
+.place-items-center {
+  place-items: center;
+}
+.overflow-hidden {
+  overflow: hidden;
+}
+.box-sizing-border {
+  box-sizing: border-box;
+}
+// 字体粗细
+.font-bold {
+  font-weight: bold;
+}
+.font-normal {
+  font-weight: normal;
+}
+.font-500 {
+  font-weight: 500;
+}
+
+// 文本对齐
+.text-center {
+  text-align: center;
+}
+.text-left {
+  text-align: left;
+}
+.text-right {
+  text-align: right;
+}
+
+// 尺寸
+.w-0 {
+  width: 0;
+}
+.h-0 {
+  height: 0;
+}
+.w-full {
+  width: 100%;
+  // #ifndef APP-PLUS
+  box-sizing: border-box;
+  // #endif
+}
+.h-full {
+  height: 100%;
+  // #ifndef APP-PLUS
+  box-sizing: border-box;
+  // #endif
+}
+
+// 定位
+.relative {
+  position: relative;
+}
+.absolute {
+  position: absolute;
+}
+.fixed {
+  position: fixed;
+}
+.sticky {
+  position: sticky;
+}
+.top-0 {
+  top: 0;
+}
+.left-0 {
+  left: 0;
+}
+.right-0 {
+  right: 0;
+}
+.bottom-0 {
+  bottom: 0;
+}
+@for $i from 1 through 10 {
+  $size: $i * 2;
+  .z-#{$size} {
+    z-index: #{$size};
+  }
+}
+
+// 显示隐藏
+.hidden {
+  display: none;
+}
+.block {
+  display: block;
+}
+.inline {
+  display: inline;
+}
+.inline-block {
+  display: inline-block;
+}
+
+.u-checkbox__label-wrap {
+  flex: 1;
+}
+
+.u-number-box .u-number-box__input {
+  background-color: #ffffff !important;
+}
+.text-you {
+  font-family: youshebiaoti;
+}
+.u-waterfall {
+  .u-column:first-child {
+    padding: 0 10rpx 0 30rpx;
+  }
+  .u-column:not(:first-child) {
+    padding: 0 30rpx 0 10rpx;
+    margin-left: 0 !important;
+  }
+}
+.u-keyboard {
+  background-color: #f7f8fa !important;
+  .u-keyboard__button-wrapper {
+    box-shadow: 0 2px 0px #eeeeee !important;
+  }
+}

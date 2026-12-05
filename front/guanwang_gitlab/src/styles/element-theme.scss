@@ -1,0 +1,59 @@
+// Element Plus 主题配置
+@forward "element-plus/theme-chalk/src/common/var.scss" with (
+  $colors: (
+    'primary': (
+      'base': #00438E,
+    ),
+    'success': (
+      'base': #67c23a,
+    ),
+    'warning': (
+      'base': #e6a23c,
+    ),
+    'danger': (
+      'base': #f56c6c,
+    ),
+    'error': (
+      'base': #f56c6c,
+    ),
+    'info': (
+      'base': #909399,
+    ),
+  )
+);
+
+// 自定义 CSS 变量
+:root {
+  // 主色调 - #00438E
+  --el-color-primary: #00438E;
+  --el-color-primary-light-3: #1a56a2;
+  --el-color-primary-light-5: #3369b6;
+  --el-color-primary-light-7: #4d7cca;
+  --el-color-primary-light-9: #80a2f2;
+  --el-color-primary-dark-2: #00357a;
+  
+  // 其他颜色
+  --el-color-success: #67c23a;
+  --el-color-warning: #e6a23c;
+  --el-color-danger: #f56c6c;
+  --el-color-error: #f56c6c;
+  --el-color-info: #909399;
+  
+  // 组件特定颜色
+  --el-button-bg-color: var(--el-color-primary);
+  --el-button-border-color: var(--el-color-primary);
+  --el-button-hover-bg-color: var(--el-color-primary-light-3);
+  --el-button-hover-border-color: var(--el-color-primary-light-3);
+  --el-button-active-bg-color: var(--el-color-primary-dark-2);
+  --el-button-active-border-color: var(--el-color-primary-dark-2);
+  
+  // 菜单颜色
+  --el-menu-bg-color: transparent;
+  --el-menu-hover-bg-color: var(--el-color-primary-light-9);
+  --el-menu-active-color: var(--el-color-primary);
+  
+  // 标签颜色
+  --el-tag-bg-color: var(--el-color-primary-light-9);
+  --el-tag-border-color: var(--el-color-primary-light-8);
+  --el-tag-font-color: var(--el-color-primary);
+}

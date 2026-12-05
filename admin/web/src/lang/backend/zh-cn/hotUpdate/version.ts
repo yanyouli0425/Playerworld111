@@ -1,0 +1,22 @@
+export default {
+    Id: 'ID',
+    version: '版本号',
+    is_force: '强制更新',
+    is_latest: '最新版本',
+    update_desc: '更新描述',
+    wgt_file: 'WGT文件',
+    publish_time: '发布时间',
+    status: '状态',
+    Enable: '启用',
+    Disable: '禁用',
+    Yes: '是',
+    No: '否',
+    'Create time': '创建时间',
+    Operate: '操作',
+    'Set latest': '设为最新',
+    'Confirm set latest': '确认将该版本设为最新版本吗？',
+    'Please input field': '请输入{field}',
+    'Please select field': '请选择{field}',
+    'Quick search placeholder': '快速搜索:版本号',
+}
+

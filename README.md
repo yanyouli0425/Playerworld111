@@ -83,3 +83,16 @@ GitHub Pages 构建使用 `VITE_BASE_PATH=/Playerworld111/`，本地开发和其
 现有应用保留 Vue 3，工牌使用 React 独立挂载，通过 `CompanionBadgeShowcase.vue` 与订单选择状态同步。组件目录为 `src/components/ui`（`@/components/ui`），样式在 `src/components/ui/companion-badges.css`；Tailwind 工具类入口为 `src/tailwind.css`，TypeScript 和 shadcn 路径配置已添加。
 
 `lanyard-badge.tsx` 提供 Canvas 绳带物理与拖拽；当前点单流程关闭翻面，点击工牌选择陪玩、横向拖动切换。中间工牌聚焦，左右工牌保留动态虚影，Vue 订单面板负责人数限制、取消选择及金额汇总。展示明星与响应候选分别维护，明星不可加入订单。资料和排班时段均为示例。
+
+## 导入的陪玩项目源码
+
+以下目录于 2026-12-05 从本地归档 `陪玩前端源码.zip`、`陪玩后台+数据库.rar` 解压导入，原始压缩包未修改。
+
+| 目录 | 说明 |
+| --- | --- |
+| `front/guanwang_gitlab` | Vue 3 + Vite 官网前端 |
+| `front/peiwan_uniapp-main` | uni-app 移动端源码 |
+| `front/zhuomianduan_gitlab` | Electron 桌面端源码 |
+| `admin` | ThinkPHP 后台服务端源码 |
+
+为保证公开仓库安全，以下内容未提交：数据库导出、`.env` 文件、支付证书与私钥、命中密钥特征的配置/代码、依赖目录（`node_modules`、`vendor`）、构建产物（`unpackage`、`release`、`dist`）、原生插件包，以及打包证书与账号资料。排除规则见 `.gitignore`。

@@ -1,0 +1,16 @@
+export default {
+    'Quick search placeholder': 'Enter nickname/mobile',
+    Id: 'ID',
+    nickname: 'Accompany',
+    mobile: 'Mobile',
+    apply_remark: 'Apply Remark',
+    audit_remark: 'Audit Remark',
+    apply_time: 'Apply Time',
+    Operate: 'Operate',
+    'Audit pass': 'Pass',
+    'Audit reject': 'Reject',
+    'Batch audit pass': 'Batch Pass',
+    'Batch audit reject': 'Batch Reject',
+    'Confirm audit pass': 'Confirm to pass this application?',
+    'Please input reject reason': 'Please input reject reason',
+}

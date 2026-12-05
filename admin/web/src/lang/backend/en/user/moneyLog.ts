@@ -1,0 +1,16 @@
+export default {
+    'User name': 'Username',
+    'User nickname': 'User nickname',
+    balance: 'Diamond',
+    'User ID': 'User ID',
+    'Change balance': 'Change diamond',
+    'Before change': 'Before the change',
+    'After change': 'After the change',
+    remarks: 'Remark',
+    'Current balance': 'Current diamond',
+    'Change amount': 'Change amount',
+    'Please enter the balance change amount': 'Please enter the diamond change amount.',
+    'Balance after change': 'Diamond after change',
+    'Please enter change remarks / description': 'Please enter change remarks/description',
+    User: 'User',
+}
