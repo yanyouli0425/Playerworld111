@@ -133,3 +133,8 @@ admin/public/storage/
 # 保留桌面端打包配置与图标
 !front/zhuomianduan_gitlab/build/
 !front/zhuomianduan_gitlab/build/**
+
+# ===== 老项目已迁移到 PlayerWorld123，整个目录从本仓库移除 =====
+# https://github.com/yanyouli0425/PlayerWorld123
+admin/
+front/
