@@ -1,0 +1,21 @@
+import { mkdir,writeFile } from 'node:fs/promises'
+// Keep the approved silhouettes; rank 1 uses the former top crest and rank 8 the simplest shield.
+for (const theme of ['neutral','male','female']) {
+  const directory=`public/images/levels${theme==='neutral' ? '' : `/${theme}`}`
+  await mkdir(directory,{recursive:true})
+  for(let level=1;level<=8;level++) {
+    const strength=9-level
+    const red=theme==='female'
+    const light=red?'#ffbac8':'#b9e5ff',mid=red?'#f35b7d':'#4bafff',dark=red?'#a91848':'#1655ba'
+    const wings=strength>=4 ? `<path d="M17 24 3 17 7 34 17 42M47 24 61 17 57 34 47 42" fill="url(#base)" stroke="${light}" stroke-width="1.2"/><path d="m6 25 11 6m-9 2 10 5m40-13-11 6m9 2-10 5" stroke="#fff" stroke-opacity=".7"/>` : ''
+    const crown=strength>=7 ? `<path d="m18 16-2-11 10 6 6-9 6 9 10-6-2 11Z" fill="url(#gold)" stroke="#fff1bc"/><circle cx="16" cy="5" r="2" fill="#ffe9a5"/><circle cx="48" cy="5" r="2" fill="#ffe9a5"/>` : ''
+    const outline=strength<=3 ? 'M32 7 49 17 49 38 32 56 15 38 15 17Z' : 'M32 10 48 16 52 34 43 49 32 58 21 49 12 34 16 16Z'
+    const cuts=strength>=3 ? `<path d="M17 19 32 13 47 19 42 39 32 51 22 39Z" fill="none" stroke="#fff" stroke-opacity=".46" stroke-width="1"/>` : ''
+    const star=strength>=2 ? `<path d="m32 13 1.7 3.4 3.8.6-2.7 2.7.6 3.8-3.4-1.8-3.4 1.8.6-3.8-2.7-2.7 3.8-.6Z" fill="#fff6b7"/>` : ''
+    const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><title>陪玩等级 ${level}</title><defs><linearGradient id="base" x2=".8" y2="1"><stop stop-color="${strength<=2 ? '#edf9ff' : light}"/><stop offset=".45" stop-color="${mid}"/><stop offset="1" stop-color="${dark}"/></linearGradient><linearGradient id="gold" x2=".7" y2="1"><stop stop-color="#fff6ca"/><stop offset=".5" stop-color="#ffda6a"/><stop offset="1" stop-color="#dca746"/></linearGradient></defs>${wings}${crown}<path d="${outline}" transform="translate(0 2)" fill="${dark}" opacity=".18"/><path d="${outline}" fill="url(#base)" stroke="${strength>=6 ? '#ffe4a2' : '#eaf7ff'}" stroke-width="2" stroke-linejoin="round"/>${cuts}${star}<path d="M17 18 32 10 47 18" fill="none" stroke="#fff" stroke-opacity=".8" stroke-linecap="round"/><text x="32" y="44" text-anchor="middle" font-family="Arial,sans-serif" font-size="${strength===1?32:28}" font-weight="800" fill="white" stroke="${dark}" stroke-opacity=".24" stroke-width="1" paint-order="stroke">${level}</text>${strength===8 ? '<path d="m9 49 3 4 5-1-3 4v5l-4-3-5 1 3-5Z" fill="url(#gold)"/>' : ''}</svg>`
+    await writeFile(`${directory}/level-${level}.svg`,svg)
+  }
+  const female=theme==='female',light=female?'#ffbac8':'#b9e5ff',mid=female?'#f35b7d':'#4bafff',dark=female?'#a91848':'#1655ba'
+  const star=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><title>${female?'女性':'男性'}明星陪玩</title><defs><linearGradient id="base" x2=".8" y2="1"><stop stop-color="${light}"/><stop offset=".46" stop-color="${mid}"/><stop offset="1" stop-color="${dark}"/></linearGradient><linearGradient id="gold" x2=".7" y2="1"><stop stop-color="#fff8d5"/><stop offset=".48" stop-color="#ffe094"/><stop offset="1" stop-color="#d2a243"/></linearGradient></defs><path d="m16 25-14-8 4 16 12 11m30-19 14-8-4 16-12 11" fill="url(#base)" stroke="url(#gold)" stroke-width="1.5"/><path d="m6 25 11 7m-8 1 9 5m40-13-11 7m8 1-9 5" stroke="#fff" stroke-opacity=".65"/><path d="m18 17-3-11 11 6 6-10 6 10 11-6-3 11Z" fill="url(#gold)" stroke="#fff4cb"/><path d="M32 12 49 19 53 35 44 51 32 61 20 51 11 35 15 19Z" fill="url(#base)" stroke="url(#gold)" stroke-width="2.2" stroke-linejoin="round"/><path d="M32 17 45 23 48 34 40 47 32 54 24 47 16 34 19 23Z" fill="none" stroke="#fff" stroke-opacity=".45"/><path d="m32 19 4.1 8.3 9.2 1.3-6.6 6.5 1.5 9.1L32 40l-8.2 4.2 1.5-9.1-6.6-6.5 9.2-1.3Z" fill="url(#gold)" stroke="#fff9df" stroke-width="1.1"/><path d="m32 22 2 6-2-1-3 4Z" fill="#fff" opacity=".7"/><path d="m12 44 20 6 20-6-3 13-17 5-17-5Z" fill="url(#base)" stroke="url(#gold)" stroke-width="1.2"/><text x="32" y="57" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="9.5" font-weight="750" fill="white">明星</text><path d="m6 6 1.3 3.7L11 11l-3.7 1.3L6 16l-1.3-3.7L1 11l3.7-1.3ZM56 45l1.5 3.5L61 50l-3.5 1.5L56 55l-1.5-3.5L51 50l3.5-1.5Z" fill="url(#gold)"/></svg>`
+  await writeFile(`${directory}/level-star.svg`,star)
+}

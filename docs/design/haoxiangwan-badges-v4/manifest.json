@@ -1,0 +1,1627 @@
+{
+  "version": "haoxiangwan-badges-v4",
+  "date": "2026-12-06",
+  "preview": "preview/index.html",
+  "counts": {
+    "spending": 75,
+    "fan_backgrounds": 40,
+    "fan_haoxiangwan_white_text": 40,
+    "companion_neutral": 9,
+    "companion_male": 9,
+    "companion_female": 9,
+    "spending_source_images": 75
+  },
+  "rank_rule": "1级最高、8级最低，明星独立",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3097,
+      "sha256": "af2dd5466a50394d08336c79056f151b49147f663983650bee7ef4dc5f79d5a4"
+    },
+    {
+      "path": "preview/01-spending-levels-1-75.svg",
+      "bytes": 805137,
+      "sha256": "1a2528c2448c70a368a79bd9f9b6a895374fad53a1dcbfd2f774bbff6fd2492e"
+    },
+    {
+      "path": "preview/02-fan-levels-1-20.svg",
+      "bytes": 55910,
+      "sha256": "b0bf07abf767fc95b5f95676ff7e444474b7baea07ec841aa4f861ab40daa3cb"
+    },
+    {
+      "path": "preview/03-companion-nine-ranks.svg",
+      "bytes": 36242,
+      "sha256": "10c60d58b7085b92bc6ec0c48a3f4c7612016088b754bedf6491642bcd7a8390"
+    },
+    {
+      "path": "preview/04-companion-badges-in-product.jpg",
+      "bytes": 100400,
+      "sha256": "2756a648e4a8dbd0bcd2c75db61618a3684448b13e743ae8e0de56ef7ade0c77"
+    },
+    {
+      "path": "preview/index.html",
+      "bytes": 19600,
+      "sha256": "7a1cd3edca41bb2f99ce291ab943d466d447e7ffe177f95f28d707481ef1616c"
+    },
+    {
+      "path": "public/images/identity/fans/level-01-short.svg",
+      "bytes": 1770,
+      "sha256": "71e12fd64ecb7abb223ec43bed53a3fd9064cebb343ecd63068e05cb055c89e8"
+    },
+    {
+      "path": "public/images/identity/fans/level-01.svg",
+      "bytes": 1771,
+      "sha256": "22a616c0bc578fb0ebe7f9c9eb53ab79a6f9cab42ff54bf422e82cbbe97f7934"
+    },
+    {
+      "path": "public/images/identity/fans/level-02-short.svg",
+      "bytes": 1770,
+      "sha256": "ba1af4e034c160bc5a90afd7e94d09823e8be20df22c636763cc7b099f64863d"
+    },
+    {
+      "path": "public/images/identity/fans/level-02.svg",
+      "bytes": 1771,
+      "sha256": "2ca57ed2d22b5de6338a2a263ac9b20f9efb4183f6d6fee7df44cf0f2d00ea1f"
+    },
+    {
+      "path": "public/images/identity/fans/level-03-short.svg",
+      "bytes": 1770,
+      "sha256": "ff7c5d04ba30ffa8266ca3741a39fda7c6e31268f69c26a47f9d2dfc27f732a4"
+    },
+    {
+      "path": "public/images/identity/fans/level-03.svg",
+      "bytes": 1771,
+      "sha256": "8fb301d9495593e0814fcc5625794470d8a00ac56beb01b119dcddf7f1e9c1e4"
+    },
+    {
+      "path": "public/images/identity/fans/level-04-short.svg",
+      "bytes": 1770,
+      "sha256": "2a506e60eea0271bd6ab2b48452831b12b0988b4c094d6672794a759f4f20a8f"
+    },
+    {
+      "path": "public/images/identity/fans/level-04.svg",
+      "bytes": 1771,
+      "sha256": "c1e36243a26b544044b855e3e7c5295866c600042b1bce4e28cdaf93842e19d0"
+    },
+    {
+      "path": "public/images/identity/fans/level-05-short.svg",
+      "bytes": 1770,
+      "sha256": "bff81a87cb1b2c6b1c803f735422185a3e255736d530ef8dab95c5c88e58e59c"
+    },
+    {
+      "path": "public/images/identity/fans/level-05.svg",
+      "bytes": 1771,
+      "sha256": "ed600881d9cbfad48dce1b5aadaa024836ce8f9ee9c989d3c06948d2521a838e"
+    },
+    {
+      "path": "public/images/identity/fans/level-06-short.svg",
+      "bytes": 1770,
+      "sha256": "be70349c2b31bc603252f80536106437949a889994a4637b447bc22bf435f26b"
+    },
+    {
+      "path": "public/images/identity/fans/level-06.svg",
+      "bytes": 1771,
+      "sha256": "03aa949d67fb863a072613ef6dfe493c0a90d8abaafdc4b97260c676a7a9c3d6"
+    },
+    {
+      "path": "public/images/identity/fans/level-07-short.svg",
+      "bytes": 1770,
+      "sha256": "325435da9158d5d0d4f8163b2589a3f44e6c83e20f1d4b47944323732790e907"
+    },
+    {
+      "path": "public/images/identity/fans/level-07.svg",
+      "bytes": 1771,
+      "sha256": "3257b0fd3d487283d0186ad17193cae186fef8547ccebdd7fa0a41b5c0d0d393"
+    },
+    {
+      "path": "public/images/identity/fans/level-08-short.svg",
+      "bytes": 1770,
+      "sha256": "286978cea4694600a96a4f2edd9cdfef8b9293af0716c6149ac993ebf3d84f25"
+    },
+    {
+      "path": "public/images/identity/fans/level-08.svg",
+      "bytes": 1771,
+      "sha256": "f0cefbbd702dcc1f6f6d292cd01affe671c11c0110ce0d8b50a9f6df3bb0704a"
+    },
+    {
+      "path": "public/images/identity/fans/level-09-short.svg",
+      "bytes": 1770,
+      "sha256": "09e96047452c90852d8942c73182146e7a52156095060565d6dd934164b9b7dc"
+    },
+    {
+      "path": "public/images/identity/fans/level-09.svg",
+      "bytes": 1771,
+      "sha256": "f8cba6afcdb75b59ac0ef214932296b3744e2b90e21b5dc653a11032e2d09d47"
+    },
+    {
+      "path": "public/images/identity/fans/level-10-short.svg",
+      "bytes": 1773,
+      "sha256": "74e0b8874bd560ddb2914f7f99e43da08fd8e913713d89e909984a39484d9e00"
+    },
+    {
+      "path": "public/images/identity/fans/level-10.svg",
+      "bytes": 1774,
+      "sha256": "f59a2170ed323f5e92d2ab80670b89e43c2e030ad15d5bfdb1415dd3ad6f5722"
+    },
+    {
+      "path": "public/images/identity/fans/level-11-short.svg",
+      "bytes": 1773,
+      "sha256": "3998b350d7b2a71e78783830f78cdab077c0cd8e84ca2affca9460d41930baec"
+    },
+    {
+      "path": "public/images/identity/fans/level-11.svg",
+      "bytes": 1774,
+      "sha256": "34e07eba8829e23c5be010743cc3695f58f7022e62461365d3bba4b12d884f3c"
+    },
+    {
+      "path": "public/images/identity/fans/level-12-short.svg",
+      "bytes": 1773,
+      "sha256": "6e73a2937e9c47a8d1eb2310a467c84b2c7ccb76bb5e58aadc567f7c85f24022"
+    },
+    {
+      "path": "public/images/identity/fans/level-12.svg",
+      "bytes": 1774,
+      "sha256": "63893eaf45cee33ab4d3292ae687f2ca63a273b30eeee93be9146349fe939f77"
+    },
+    {
+      "path": "public/images/identity/fans/level-13-short.svg",
+      "bytes": 1834,
+      "sha256": "776fca782b69ce92c172567911d3fa3c449a7ca0d22e7ded54bec220d5299e80"
+    },
+    {
+      "path": "public/images/identity/fans/level-13.svg",
+      "bytes": 1835,
+      "sha256": "5eca3d68276264b644c93953bc2a47244b0c9904a56d868ddb22dccd155a3231"
+    },
+    {
+      "path": "public/images/identity/fans/level-14-short.svg",
+      "bytes": 1834,
+      "sha256": "75c7cf222abfbc658b5cce94d150a5b4060e54c5094259010e392b711677bfb6"
+    },
+    {
+      "path": "public/images/identity/fans/level-14.svg",
+      "bytes": 1835,
+      "sha256": "b890bfafc2b7726bbd28685898d3285ef72a5de1f2c4e44a5ac393338382909a"
+    },
+    {
+      "path": "public/images/identity/fans/level-15-short.svg",
+      "bytes": 1834,
+      "sha256": "4548b5cc9ede35ae83b8be79263bffdbedd4fc492625f85a95ce32163539858f"
+    },
+    {
+      "path": "public/images/identity/fans/level-15.svg",
+      "bytes": 1835,
+      "sha256": "9f48ee240eef4217e5da159485fd64496a1190891d51ae201036046973a4df99"
+    },
+    {
+      "path": "public/images/identity/fans/level-16-short.svg",
+      "bytes": 1834,
+      "sha256": "f8e54865217c23a4cd24c802db272467989a72df965db71d8f13dd85c5751136"
+    },
+    {
+      "path": "public/images/identity/fans/level-16.svg",
+      "bytes": 1835,
+      "sha256": "51b3af15b761323fbf1b3aaf992bdb76f8cbe360862d8584e2b6a245d6022b98"
+    },
+    {
+      "path": "public/images/identity/fans/level-17-short.svg",
+      "bytes": 1834,
+      "sha256": "d588000f4c25982cf5d24f818dae36e9ec404f7da31838c6d6cc140d69f870e5"
+    },
+    {
+      "path": "public/images/identity/fans/level-17.svg",
+      "bytes": 1835,
+      "sha256": "604b74fd095c476213054d828b40ccd072fcabbb970772bb2f5f95814510b563"
+    },
+    {
+      "path": "public/images/identity/fans/level-18-short.svg",
+      "bytes": 1834,
+      "sha256": "72b1d66d69e279eab59a7f282d66777ccae71eb9dd15888e8a011c61cdd4143c"
+    },
+    {
+      "path": "public/images/identity/fans/level-18.svg",
+      "bytes": 1835,
+      "sha256": "0b69b3e0a3ed44d5c19993c092290405b24ce7389470b783f821dfaaa6a576bd"
+    },
+    {
+      "path": "public/images/identity/fans/level-19-short.svg",
+      "bytes": 1834,
+      "sha256": "903fbe4a7db481a96e8d83b021eef2c74fdf8a8fcb0f111f376d34c2abf5f0fd"
+    },
+    {
+      "path": "public/images/identity/fans/level-19.svg",
+      "bytes": 1835,
+      "sha256": "a2db0e0c381e6daebd7090d08ea84c6d8cf693ec97f82bfea4092a4b228d05a6"
+    },
+    {
+      "path": "public/images/identity/fans/level-20-short.svg",
+      "bytes": 1834,
+      "sha256": "142781c2e40abdccb68ef3086d19182272eeeb2acb69c8c549f05dd47559233d"
+    },
+    {
+      "path": "public/images/identity/fans/level-20.svg",
+      "bytes": 1835,
+      "sha256": "b7429ff47be2ba6f5ffcf61211812c311003e69e6c22e3696b4ea657f4121dd0"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-01-short.svg",
+      "bytes": 1930,
+      "sha256": "bb4326d496636caf11083a86a79562d91aa29e9730d5eec61c33cc2f1bca2d2e"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-01.svg",
+      "bytes": 1929,
+      "sha256": "4914cfe9bac4dd062aab0f212b7201dc66a8ff32a3d322b74ac1db916870d831"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-02-short.svg",
+      "bytes": 1930,
+      "sha256": "546a3875c31c9a0769ecfc518293cb474c405801520976e6be4905cae1ef22f3"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-02.svg",
+      "bytes": 1929,
+      "sha256": "4febc15776e40af3b4a821a542cdf4f9bd5d0c809059a3ebd952061157aa70c1"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-03-short.svg",
+      "bytes": 1930,
+      "sha256": "adf0c1535aaf6651992aed34c260b24d1b9ba14ae5ed1c83146cd65a9d4d1dc8"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-03.svg",
+      "bytes": 1929,
+      "sha256": "1482a075ccb186dfd378a16fa3e54660dd9f8de8c98b407c4566f3b42381a5b7"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-04-short.svg",
+      "bytes": 1930,
+      "sha256": "317dddfaf37ae4b321d985981b035c1ed8af979b1365fb4f6827a4536bdec66b"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-04.svg",
+      "bytes": 1929,
+      "sha256": "54f0e03a5ce8dd6891c3e10a5148218d15da74960dbbc9d0d35b1405370977cb"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-05-short.svg",
+      "bytes": 1930,
+      "sha256": "48722f685e21b92f691639919a114e360ed5a79300a73973e80535ae3f95b3d3"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-05.svg",
+      "bytes": 1929,
+      "sha256": "7b41191cfb4847b903b43cd38800d4d6f15efe0fa4332022ebde27dc51d7d29d"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-06-short.svg",
+      "bytes": 1930,
+      "sha256": "79a691c82b890d937a04ccf9498b849a8cfb3d2ed2e87a824bbf0ec02b0fc4f1"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-06.svg",
+      "bytes": 1929,
+      "sha256": "d5d5b754f836ab88c2e4f537fc4ed49c4a296da0a93576c17f8985ad464f7623"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-07-short.svg",
+      "bytes": 1930,
+      "sha256": "f0efcbd2c3a5b33d7de5de00e0e9be76daf7ff555fc8c1cb5ccb399cce1541a2"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-07.svg",
+      "bytes": 1929,
+      "sha256": "ca562da4805f3b6cfedc996bb11cf1136d57c0ac1a7e545b68158f5f48fc928a"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-08-short.svg",
+      "bytes": 1930,
+      "sha256": "59dd19d3d4fb36afb05f5c0bbe8e320a732212d245ad58e44990c3b9950b26b3"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-08.svg",
+      "bytes": 1929,
+      "sha256": "1eca0078a88606d6e5bf29587582136f1dafef215bc5db90e616e9d53bb79fa7"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-09-short.svg",
+      "bytes": 1930,
+      "sha256": "71a2d46c4092eed224b6d2b2b6ef571c53058d3f8b095a786d370cdf6971e816"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-09.svg",
+      "bytes": 1929,
+      "sha256": "f301b9d373ad7ee456484691ab8ca0dc1e54720b98e955992159d8886cb8ef73"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-10-short.svg",
+      "bytes": 1933,
+      "sha256": "1c2e7670232ba61c4f0adb57e71b4204d29930e04d1e49b457d153e2449943b8"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-10.svg",
+      "bytes": 1932,
+      "sha256": "32edbdf6a36873cd20b51b5c61d6c05a3580c577c3d52eb3c4e2f836084b7141"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-11-short.svg",
+      "bytes": 1933,
+      "sha256": "10e70b975ce927b35ec927e913e2f0ed7f107f7b55b9d9de361fe8a89e5226b5"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-11.svg",
+      "bytes": 1932,
+      "sha256": "f141753d7a2b86dd4c2ad78f85c170f66c688c481af7b1bb32e98c0ce88c7d5a"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-12-short.svg",
+      "bytes": 1933,
+      "sha256": "bb576e3da72161364bbaac3ca7cae86a6ae5bc21d948afb622040e44da832d39"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-12.svg",
+      "bytes": 1932,
+      "sha256": "5eaad9bb9efa63f3d4ad0580894e7cc9a1c78bfeddf0fc33d7a026d121625079"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-13-short.svg",
+      "bytes": 1994,
+      "sha256": "ccf3c3257c01b07d3be89a772c2f704944bfdd197a5627397600c1b1b2cd5dfa"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-13.svg",
+      "bytes": 1993,
+      "sha256": "b18c42e10b2d55c717fdc708c8b203bb0da2e8f6ae169d301bb572df5d3c03f3"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-14-short.svg",
+      "bytes": 1994,
+      "sha256": "7cc7aa6d8b0f77649541d5701d63ee1c5977a3ce740ee8362123f0e9ba9ea336"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-14.svg",
+      "bytes": 1993,
+      "sha256": "849044e2d54ebabc5db39c926ab9ce3525d4e3c1a50245c90571047ecefa9dae"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-15-short.svg",
+      "bytes": 1994,
+      "sha256": "5d25f71fa16c84b9cfad5bf79f3b6171a18ab7a910c3ea5ab74f44353a20135c"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-15.svg",
+      "bytes": 1993,
+      "sha256": "d06b4c11c320b5b8cc15e9217b66e5bda0f86e3b48e5dc133dde4fa346f1b5c2"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-16-short.svg",
+      "bytes": 1994,
+      "sha256": "daf8d93297de2c10436a3e5e4f636098b6e42fdd74db6d47888027152bba4dfe"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-16.svg",
+      "bytes": 1993,
+      "sha256": "1db15039c22a9042c8a7f32c45aa9083ac40117eedc896fa88f883c299e7beb5"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-17-short.svg",
+      "bytes": 1994,
+      "sha256": "045bcedde751c4da8480eff641ab2b2b4692068e083a16a4d874388e64c32106"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-17.svg",
+      "bytes": 1993,
+      "sha256": "03907f57823748ed22de729ac1967eb8af4a973a925332d71b25654bc5d828cd"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-18-short.svg",
+      "bytes": 1994,
+      "sha256": "6eed79c4aaee2c436d8bab20f3b0f82b0e705daa62ccfd1beeb2d76f68c9e502"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-18.svg",
+      "bytes": 1993,
+      "sha256": "11b7d7539834d9718eb1d8461260aef9f825722f772cba12e31f634f0772caac"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-19-short.svg",
+      "bytes": 1994,
+      "sha256": "8b11408bfabebe813eca8f4300ff1698d3ad3732548d9fa468daa70c4dac8319"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-19.svg",
+      "bytes": 1993,
+      "sha256": "f0e1c3e7354471389bef62d3a079061b2dd3c2974db5fbc23d1553229bca7bc0"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-20-short.svg",
+      "bytes": 1994,
+      "sha256": "2b032a4e31a7b3ec71ddd2f3e33bed46cb917285a933951030540876493f721a"
+    },
+    {
+      "path": "public/images/identity/fans-branded/level-20.svg",
+      "bytes": 1993,
+      "sha256": "c69c26e83abf50534231c7d4d492aa7fa482d7ac4ccd078b2f1737bfe52f8d81"
+    },
+    {
+      "path": "public/images/identity/source/honor-01.png",
+      "bytes": 1752,
+      "sha256": "13cceaac4471183f6392ed1238f8a1bd0dd1f3e5204d9112e858d00dbfb8ee58"
+    },
+    {
+      "path": "public/images/identity/source/honor-02.png",
+      "bytes": 2049,
+      "sha256": "851fe5f2b1300c3ffc6f7b15271f0ad159a5a052d1ac588d00a8811e2c581fd8"
+    },
+    {
+      "path": "public/images/identity/source/honor-03.png",
+      "bytes": 2286,
+      "sha256": "4ace3840920cf76a65bdd4f4a48bf4da439fa831110f9edf61e5dd81fc1b4609"
+    },
+    {
+      "path": "public/images/identity/source/honor-04.png",
+      "bytes": 1842,
+      "sha256": "169a513e7c74ae053e21610546a6b2a586ce95f0c567274ffb44bf14cb388baf"
+    },
+    {
+      "path": "public/images/identity/source/honor-05.png",
+      "bytes": 2108,
+      "sha256": "ade26ad4182df5d8357a0282bffc31465fdd1afad84d993e277331984378b81f"
+    },
+    {
+      "path": "public/images/identity/source/honor-06.png",
+      "bytes": 2188,
+      "sha256": "a1f04d4ef373da869db9be745e138cdeb46e56e2b0bf7000f2d0e93c24dfb7bd"
+    },
+    {
+      "path": "public/images/identity/source/honor-07.png",
+      "bytes": 1871,
+      "sha256": "718f44002ee4b1833db7d707f6a80c4d25256a4d969126bdd046ae3613c6b4c9"
+    },
+    {
+      "path": "public/images/identity/source/honor-08.png",
+      "bytes": 2212,
+      "sha256": "af810b7baf6b6b646b1cbd9b8f5b4de6696716f9fe4cfec0ad392e6c6481cc51"
+    },
+    {
+      "path": "public/images/identity/source/honor-09.png",
+      "bytes": 2213,
+      "sha256": "70b317a85f07f148f3af688e7cab462b56d34c1a38750130e5be729f16af4e1f"
+    },
+    {
+      "path": "public/images/identity/source/honor-10.png",
+      "bytes": 2254,
+      "sha256": "388204a082999e8b8b832e2789571c3f95f8359a2daeab96f9740ae009006560"
+    },
+    {
+      "path": "public/images/identity/source/honor-11.png",
+      "bytes": 2108,
+      "sha256": "5733d0170991f80a1abe2fc611cd9ead4ae893d2eaca43752d7e23050714da5c"
+    },
+    {
+      "path": "public/images/identity/source/honor-12.png",
+      "bytes": 2433,
+      "sha256": "60327094f45a99e638d77a7602ebb59bae3ae6c4cf968bae46f05086ca6f30b1"
+    },
+    {
+      "path": "public/images/identity/source/honor-13.png",
+      "bytes": 2586,
+      "sha256": "992f8ac915c38cacc93bdd8849a928a9dafaf4712c6a9784016175320da231bb"
+    },
+    {
+      "path": "public/images/identity/source/honor-14.png",
+      "bytes": 2272,
+      "sha256": "6d8c06a39c5b8139aad025800a2c4f739ba6b23bf2addadf014698b807f0d723"
+    },
+    {
+      "path": "public/images/identity/source/honor-15.png",
+      "bytes": 2460,
+      "sha256": "66dd2ff6582038c7ba949f398b15c3a7c56380bc314de06e06018cb73d3a256b"
+    },
+    {
+      "path": "public/images/identity/source/honor-16.png",
+      "bytes": 2739,
+      "sha256": "a6af680c3cbbc959809fe909389418082aa0e33c9f2b88cdd6eba558bcf7bfe5"
+    },
+    {
+      "path": "public/images/identity/source/honor-17.png",
+      "bytes": 2451,
+      "sha256": "e6d093e4347f34e2d4a24d51ced395e6ee5d2a04a31c0b418e5516b1e35ad509"
+    },
+    {
+      "path": "public/images/identity/source/honor-18.png",
+      "bytes": 2794,
+      "sha256": "9309381e1a452e16393707389891864a4b9526b62ff9bc7649f31903598dd711"
+    },
+    {
+      "path": "public/images/identity/source/honor-19.png",
+      "bytes": 2741,
+      "sha256": "fa9747cfafa5b16cd744642bf3f796ebda2209d553888af918bc896b19b556b9"
+    },
+    {
+      "path": "public/images/identity/source/honor-20.png",
+      "bytes": 2852,
+      "sha256": "08d9c283223cfc9705371e77e7b5762ce5ec0447abb499dd3acfd9f3233fa6e7"
+    },
+    {
+      "path": "public/images/identity/source/honor-21.png",
+      "bytes": 4058,
+      "sha256": "997e7414533aa2ce383ff8932e736939ce0e59ab8ff63442b21769eb215b8a81"
+    },
+    {
+      "path": "public/images/identity/source/honor-22.png",
+      "bytes": 4254,
+      "sha256": "8475d049cd259d70f01ef295297ac8e88d4b97261a4b2a80fcdbab99c09a990b"
+    },
+    {
+      "path": "public/images/identity/source/honor-23.png",
+      "bytes": 4422,
+      "sha256": "cd24c28489dc600390dd98ed0f5590e82dc28f9f7e54122a255680bb7c3f73bf"
+    },
+    {
+      "path": "public/images/identity/source/honor-24.png",
+      "bytes": 4272,
+      "sha256": "99aad1005ce23805ae236e995de66c681c68829a7cb0ad0085164f70b68ae1af"
+    },
+    {
+      "path": "public/images/identity/source/honor-25.png",
+      "bytes": 4401,
+      "sha256": "34357e8a3eee6caf36f08458e7f175729aa6de60652c00bce72e857005cb2491"
+    },
+    {
+      "path": "public/images/identity/source/honor-26.png",
+      "bytes": 4447,
+      "sha256": "16145fa0c7e48255e606d259bbf3b1515350675a12f2266405a3a57b7d0b43da"
+    },
+    {
+      "path": "public/images/identity/source/honor-27.png",
+      "bytes": 4283,
+      "sha256": "152f1344bd48305169f9981439822b35c094b3fc53ee6e503da90a0ceb146ae1"
+    },
+    {
+      "path": "public/images/identity/source/honor-28.png",
+      "bytes": 4481,
+      "sha256": "4a62f5288cee301f51a1934d29924463c206dc7f72df057a2a606f7789665412"
+    },
+    {
+      "path": "public/images/identity/source/honor-29.png",
+      "bytes": 4424,
+      "sha256": "791219e2d1e67d376757a368f4125f3cdc91ee1d9a6296a0a1c7f864dc9e8d6b"
+    },
+    {
+      "path": "public/images/identity/source/honor-30.png",
+      "bytes": 4540,
+      "sha256": "b16723a24944f18b4ef5d5065d80430fe45b9d0d8b3cef0f149e849f2788669f"
+    },
+    {
+      "path": "public/images/identity/source/honor-31.png",
+      "bytes": 4696,
+      "sha256": "da75d3dd13967ce6e900148218a5bb971e30724ffd36f79a35061eddf48596c3"
+    },
+    {
+      "path": "public/images/identity/source/honor-32.png",
+      "bytes": 4856,
+      "sha256": "4ab5ba50e84da171fb8d93a7ecfe7c819f0ac33d00c448b64d3839c16fb29465"
+    },
+    {
+      "path": "public/images/identity/source/honor-33.png",
+      "bytes": 4927,
+      "sha256": "89e584e468ce099b8a688c18774cb32cbc69cf94f85cad38791727a512a82768"
+    },
+    {
+      "path": "public/images/identity/source/honor-34.png",
+      "bytes": 4767,
+      "sha256": "cdbe3ea121f08bebd0a1af3398edcac5f405ed5216944f217c313f6844b5f4da"
+    },
+    {
+      "path": "public/images/identity/source/honor-35.png",
+      "bytes": 4835,
+      "sha256": "8e70546d06a95496c486428eb0ecee51cebcee586c47119a3bc0d7621102e837"
+    },
+    {
+      "path": "public/images/identity/source/honor-36.png",
+      "bytes": 4907,
+      "sha256": "eb9136422edf583a493416fb8ba3a47ddda7b084f4c86bfc844a4951ae366dbe"
+    },
+    {
+      "path": "public/images/identity/source/honor-37.png",
+      "bytes": 4757,
+      "sha256": "d41c352df49215ebb84dce4302c9ff04f3544c88116863b1024c258d36a18be9"
+    },
+    {
+      "path": "public/images/identity/source/honor-38.png",
+      "bytes": 4932,
+      "sha256": "dacc119437441374a0f8c46d1b5271020d2e3410c5d8a6abede0066b88a4d532"
+    },
+    {
+      "path": "public/images/identity/source/honor-39.png",
+      "bytes": 4964,
+      "sha256": "78c69044d2fe18603195ea2d1daaf79ee61f11e43dc79851f89b6bde4a26a599"
+    },
+    {
+      "path": "public/images/identity/source/honor-40.png",
+      "bytes": 4698,
+      "sha256": "e55838385ca1009cdbd5cd2ccc49caf9c4ba369456f6ea59296abe43dd49a785"
+    },
+    {
+      "path": "public/images/identity/source/honor-41.png",
+      "bytes": 6557,
+      "sha256": "be131b87f4f4c0561adf401d86627827a332af7b65c4bcb41efe0f355ce20f8b"
+    },
+    {
+      "path": "public/images/identity/source/honor-42.png",
+      "bytes": 6669,
+      "sha256": "c7ebbbfaf1f883727174bd11f914cae2906cc6c5bb41102a8cf55f4dea3067b6"
+    },
+    {
+      "path": "public/images/identity/source/honor-43.png",
+      "bytes": 6773,
+      "sha256": "6bfbdd7649b64a390b46645fd7fea97b2d44d17662c4743ced08992407866944"
+    },
+    {
+      "path": "public/images/identity/source/honor-44.png",
+      "bytes": 6573,
+      "sha256": "cd3b758afe5d4a1c4b84383e305821433db684e48bf44b1c9dc453f5e7a727d7"
+    },
+    {
+      "path": "public/images/identity/source/honor-45.png",
+      "bytes": 6705,
+      "sha256": "1fe3aac112514e64163eadd2aaa93d93cdf5ae1d77416a4461d2328ef8b44734"
+    },
+    {
+      "path": "public/images/identity/source/honor-46.png",
+      "bytes": 6765,
+      "sha256": "ca72d6c361ab4b7331ab3cf7400304c1f672cccb7f9d8881e9e5bfd5d1801877"
+    },
+    {
+      "path": "public/images/identity/source/honor-47.png",
+      "bytes": 6639,
+      "sha256": "cbf1702f04d7dbc4f4d7c89d50174a4e205dfdb28806295ed696a6e7dbb06d7c"
+    },
+    {
+      "path": "public/images/identity/source/honor-48.png",
+      "bytes": 6758,
+      "sha256": "f193c58d3a20afc0787b30dca6c748098db6759bda4eff601a47e92f81459116"
+    },
+    {
+      "path": "public/images/identity/source/honor-49.png",
+      "bytes": 6739,
+      "sha256": "15fe1bed007fdc9c0b4549caead526e685724c9f992ed84ffb2adb3c1cbdafdb"
+    },
+    {
+      "path": "public/images/identity/source/honor-50.png",
+      "bytes": 6797,
+      "sha256": "987895249b939a68a4089b7ffd6c939b4e413a34588a26c7759d66dcd1583891"
+    },
+    {
+      "path": "public/images/identity/source/honor-51.png",
+      "bytes": 7565,
+      "sha256": "2dd08b9b445aea29cae7d7ef97ae3e7daa5fe22d8b21514ba104cce276ea0a6d"
+    },
+    {
+      "path": "public/images/identity/source/honor-52.png",
+      "bytes": 7693,
+      "sha256": "8ddfc4704bb6f4935e5d33f6a9f9e1cb442b71fc01a9c4757b8c8990379d64cc"
+    },
+    {
+      "path": "public/images/identity/source/honor-53.png",
+      "bytes": 7846,
+      "sha256": "ad5370bd2f9d90313f32cea61c7653eb18b1ed56967e9f8ccd0b666c3eb03c15"
+    },
+    {
+      "path": "public/images/identity/source/honor-54.png",
+      "bytes": 7620,
+      "sha256": "00d7dd21aeabc8600a0b34f6dc59de4876cc4abeb5108853733a1747467e4207"
+    },
+    {
+      "path": "public/images/identity/source/honor-55.png",
+      "bytes": 7718,
+      "sha256": "50d05305b48fb7b5e500788e9ca63ec6b1eaebbc083eecc458907f83a65944e6"
+    },
+    {
+      "path": "public/images/identity/source/honor-56.png",
+      "bytes": 7862,
+      "sha256": "1c94ab29407681b4df6e9ec38adc758d6862d1b4f4958cf491ba833047165cf5"
+    },
+    {
+      "path": "public/images/identity/source/honor-57.png",
+      "bytes": 7706,
+      "sha256": "0dd6fd6e180f7d3d20d4f26e50682798761330dc6396a523af08e14ae3f493e2"
+    },
+    {
+      "path": "public/images/identity/source/honor-58.png",
+      "bytes": 7882,
+      "sha256": "0f7f217404534e602dfc1a5464636947952134cf4c4e08f3bc8bb10f7ff6c50d"
+    },
+    {
+      "path": "public/images/identity/source/honor-59.png",
+      "bytes": 7886,
+      "sha256": "773a129177d767299da99a1aa49aaa9825d4418a4e31384f0dcf05bc7d73b363"
+    },
+    {
+      "path": "public/images/identity/source/honor-60.png",
+      "bytes": 8005,
+      "sha256": "d005e7e4cf2d4557e9847ea5d688bf6fd8dfb33eb7fc5a25339cb8e9463b85ab"
+    },
+    {
+      "path": "public/images/identity/source/honor-61.png",
+      "bytes": 7536,
+      "sha256": "df498fc7e6d1b954c83112ec9c6ab684f99bb11b535ca4c759632b915157a8f5"
+    },
+    {
+      "path": "public/images/identity/source/honor-62.png",
+      "bytes": 7683,
+      "sha256": "9f94720b3a5cdd95f79d92e73ed7a1232cb1c7ecd79f5c884b328aa39251bde9"
+    },
+    {
+      "path": "public/images/identity/source/honor-63.png",
+      "bytes": 7856,
+      "sha256": "178556845d7088974f28522c8e30f832866565d05994f342f0664e82083b6fc6"
+    },
+    {
+      "path": "public/images/identity/source/honor-64.png",
+      "bytes": 7607,
+      "sha256": "4b133780359b049c656666e6c86f8a8ef1f1a5d2d1b24ee456292f432d182905"
+    },
+    {
+      "path": "public/images/identity/source/honor-65.png",
+      "bytes": 7700,
+      "sha256": "bddd25494bc13a000225d67d61bd743b3f4de648502032b6a29cc35be0c2bc49"
+    },
+    {
+      "path": "public/images/identity/source/honor-66.png",
+      "bytes": 7732,
+      "sha256": "18fd8b60f41e1196dd5be376ca268fb90f226dd5d55d644c576b9cbfd11fe009"
+    },
+    {
+      "path": "public/images/identity/source/honor-67.png",
+      "bytes": 7630,
+      "sha256": "b4355930257cafeec61b0ec5d509a7a23f9ad25da263e3a6fa6eb85f79c32dde"
+    },
+    {
+      "path": "public/images/identity/source/honor-68.png",
+      "bytes": 7748,
+      "sha256": "e40587ebaf7902a61246d30b26da7a88d1b2b382100e7ed26cc085b4f8a52b81"
+    },
+    {
+      "path": "public/images/identity/source/honor-69.png",
+      "bytes": 7720,
+      "sha256": "c1229d64b0bf5e82b164c262d7a16cfffd453fd0d4eda2db12ac389edf19c903"
+    },
+    {
+      "path": "public/images/identity/source/honor-70.png",
+      "bytes": 7530,
+      "sha256": "bdb31955eb15ab73be02720bfe2c92e9af5288ff5f415fa669e91df0cbc62a27"
+    },
+    {
+      "path": "public/images/identity/source/honor-71.png",
+      "bytes": 6520,
+      "sha256": "70843ed1e47a900665b3cd6b5f42eb69ac8c99e768746c462ecc1ac107cae92a"
+    },
+    {
+      "path": "public/images/identity/source/honor-72.png",
+      "bytes": 6735,
+      "sha256": "52c10781ec7b4b42d281a6395c7f006ddb41af844d7747e4623655e20e79b0d5"
+    },
+    {
+      "path": "public/images/identity/source/honor-73.png",
+      "bytes": 6907,
+      "sha256": "a293a0b0322d60a49152f3f79ae5036de11eafc021841cc1620958f15e88c403"
+    },
+    {
+      "path": "public/images/identity/source/honor-74.png",
+      "bytes": 6580,
+      "sha256": "dec5b4656fee578b5a1422eec830b1ba658ba53cad9342537ec546f624eee2a0"
+    },
+    {
+      "path": "public/images/identity/source/honor-75.png",
+      "bytes": 6775,
+      "sha256": "ab87b81891f6674f9e5c9320d85e16047ae544c1374310c69aa60853cde76cf7"
+    },
+    {
+      "path": "public/images/identity/source/sources.json",
+      "bytes": 18210,
+      "sha256": "05e1a145668c7f64b8d680c951fe79d93210117d6c3431435ba921cbe6cc3ff2"
+    },
+    {
+      "path": "public/images/identity/spending/level-01.svg",
+      "bytes": 3266,
+      "sha256": "655153fe6d2341bb503929138124de255f6893d9160a6000a1febf92fbe69600"
+    },
+    {
+      "path": "public/images/identity/spending/level-02.svg",
+      "bytes": 3662,
+      "sha256": "f6e5e26cedbd997b0ff7c6139828c0ec3e773ea1151f438095b3cb1012f5bcfd"
+    },
+    {
+      "path": "public/images/identity/spending/level-03.svg",
+      "bytes": 3978,
+      "sha256": "26b3b2b494ff6f5dfc0c81220e5f2faca5499822a7e83a5901c9971d5573a39a"
+    },
+    {
+      "path": "public/images/identity/spending/level-04.svg",
+      "bytes": 3386,
+      "sha256": "d040b0c1a4e397c84e74cdbc01be82663e35ca48a8ef6972db6e8dd5db70635d"
+    },
+    {
+      "path": "public/images/identity/spending/level-05.svg",
+      "bytes": 3742,
+      "sha256": "86babd6da96d67afac22e17b92d5d040fb1710fc1108469615f6deb945c36ea5"
+    },
+    {
+      "path": "public/images/identity/spending/level-06.svg",
+      "bytes": 3850,
+      "sha256": "21261eaf4174eb48d6b4763c0792c14df4a211c2ee03afdaae5dd77f61f41448"
+    },
+    {
+      "path": "public/images/identity/spending/level-07.svg",
+      "bytes": 3426,
+      "sha256": "d74f6db173a0b1c617995f47847292f1d43820384b896386b12d9d21479d2dfa"
+    },
+    {
+      "path": "public/images/identity/spending/level-08.svg",
+      "bytes": 3882,
+      "sha256": "2776b699a9526ffb2653857e9b0be0e1e2b4c6eea8b33d5ec0067e7bdcc38eaf"
+    },
+    {
+      "path": "public/images/identity/spending/level-09.svg",
+      "bytes": 3882,
+      "sha256": "81faf616a248a28135c37dc87c8bd16a48b59b4b4556ada8dcdf9de3a5920d8e"
+    },
+    {
+      "path": "public/images/identity/spending/level-10.svg",
+      "bytes": 3940,
+      "sha256": "6df9f6b906c715f8093cd4586c0b90b5ab54bf88f2af59622d92fb573efb12ea"
+    },
+    {
+      "path": "public/images/identity/spending/level-11.svg",
+      "bytes": 3744,
+      "sha256": "6226e09dcea2cdb18381337f23ebb41bd318387f9c4171292d3e623ede2899c6"
+    },
+    {
+      "path": "public/images/identity/spending/level-12.svg",
+      "bytes": 4176,
+      "sha256": "1fb8bf85d89cc3fb3f54875a08662a54f4d780630c2ec3fcecf0b703dde18d7e"
+    },
+    {
+      "path": "public/images/identity/spending/level-13.svg",
+      "bytes": 4380,
+      "sha256": "3b0d2a00f90b29d3eca02bbfb20c909ce5d2f45c6c8cda556f72a31b911fca0a"
+    },
+    {
+      "path": "public/images/identity/spending/level-14.svg",
+      "bytes": 3964,
+      "sha256": "90c206f9dec0b6fa4edc0e2988d35eb826e93499d34de380d194c280813f1c22"
+    },
+    {
+      "path": "public/images/identity/spending/level-15.svg",
+      "bytes": 4212,
+      "sha256": "484ba17d92bba47c861c7a545af4c4960b5f6f98ee6fba4f9fd24e3fde712f25"
+    },
+    {
+      "path": "public/images/identity/spending/level-16.svg",
+      "bytes": 4584,
+      "sha256": "a35c180db99bd2a5c2870873d791e85888cb3b4fc33cf42bc757ace5eb7798b4"
+    },
+    {
+      "path": "public/images/identity/spending/level-17.svg",
+      "bytes": 4200,
+      "sha256": "d13883e3ca442ad5dcc2c35f6cacc79d925d59ddf598438837ad5a47149355c2"
+    },
+    {
+      "path": "public/images/identity/spending/level-18.svg",
+      "bytes": 4660,
+      "sha256": "ce008bd6887147142721f0312aa81e4f168a8ee962ab15aadca1ca7228b0d00b"
+    },
+    {
+      "path": "public/images/identity/spending/level-19.svg",
+      "bytes": 4588,
+      "sha256": "4a4804fbf928fe68ee980b162b904628ed591c003a5f9d86ab749c2834c387ec"
+    },
+    {
+      "path": "public/images/identity/spending/level-20.svg",
+      "bytes": 4736,
+      "sha256": "2bd92051c8c0bfc4019a11e8a4a4efd65134ca328e3f5c256713e226271b077d"
+    },
+    {
+      "path": "public/images/identity/spending/level-21.svg",
+      "bytes": 6344,
+      "sha256": "7dda87a49fe78cd84850bb97cd2aead1a22eab3d740146927b85adbb71ba9857"
+    },
+    {
+      "path": "public/images/identity/spending/level-22.svg",
+      "bytes": 6604,
+      "sha256": "bad48d8bf1d6f7de4e024b25d8d3e14745fe4e6aba6a65af6c3ede46da8180c0"
+    },
+    {
+      "path": "public/images/identity/spending/level-23.svg",
+      "bytes": 6828,
+      "sha256": "81d86ab0f8a2a56337c9d1028e6f4f6522629b79dae1419499db371b4c5e1435"
+    },
+    {
+      "path": "public/images/identity/spending/level-24.svg",
+      "bytes": 6628,
+      "sha256": "22108d9ae1fb2f46022ee3e44c79b69d8bcf1944cb9a008ed5f036f6d1835f48"
+    },
+    {
+      "path": "public/images/identity/spending/level-25.svg",
+      "bytes": 6800,
+      "sha256": "add068e8de56ac80ea244a05904b12a7d255fde62ed8fb2cf132342f9361aefa"
+    },
+    {
+      "path": "public/images/identity/spending/level-26.svg",
+      "bytes": 6864,
+      "sha256": "aae90ee8606cac31891eb3125840b48ff9d1420f696c87af7ef441756681e833"
+    },
+    {
+      "path": "public/images/identity/spending/level-27.svg",
+      "bytes": 6644,
+      "sha256": "c635c8bd211951b06034678797686e0a787cfa0516d6e28f5f5feb5a2ff5d3f7"
+    },
+    {
+      "path": "public/images/identity/spending/level-28.svg",
+      "bytes": 6908,
+      "sha256": "8c5b3c7a0ba282c0bbfe5902affcd81909905b55a6da04e35941b2952978ce17"
+    },
+    {
+      "path": "public/images/identity/spending/level-29.svg",
+      "bytes": 6832,
+      "sha256": "e9560417db0485f839998d0aabeab0a4cbb55dc7ce0f0bc2a09fdd260dceca03"
+    },
+    {
+      "path": "public/images/identity/spending/level-30.svg",
+      "bytes": 6988,
+      "sha256": "4da00eafd55a6b48006c2e9e53645bb33f363d660629d14361dbbc9ec83f21c0"
+    },
+    {
+      "path": "public/images/identity/spending/level-31.svg",
+      "bytes": 7196,
+      "sha256": "2ba92fe8d01b55f29c28f7c77116a8a679f538d73cbcad02b52d77afc5cc4a80"
+    },
+    {
+      "path": "public/images/identity/spending/level-32.svg",
+      "bytes": 7408,
+      "sha256": "cf7720a97fb7b8de4b7fdd3561c1c8362af068a04ab5234c4cb4be84be6159e1"
+    },
+    {
+      "path": "public/images/identity/spending/level-33.svg",
+      "bytes": 7504,
+      "sha256": "9a7db3686ffdc4319a82317779d125962f48f5c335e727417f2b884c899f96d6"
+    },
+    {
+      "path": "public/images/identity/spending/level-34.svg",
+      "bytes": 7288,
+      "sha256": "c1d6915c105a93d6e8af96f86b8ed4c4b3376b5def712f7bef7b96e9aef6425f"
+    },
+    {
+      "path": "public/images/identity/spending/level-35.svg",
+      "bytes": 7380,
+      "sha256": "2e1e6646d0681664ffa33277d05bfb825c7099a5df5eed0d24792ef43fd3dc2b"
+    },
+    {
+      "path": "public/images/identity/spending/level-36.svg",
+      "bytes": 7476,
+      "sha256": "40519a6a54e89384ee2d579efa5cb5b8f6b754cee74302592424829da784948e"
+    },
+    {
+      "path": "public/images/identity/spending/level-37.svg",
+      "bytes": 7276,
+      "sha256": "c95343c63b5a693d4b8e78f73b09fe5d2170355a4e95dc4e305143dc570e0d7c"
+    },
+    {
+      "path": "public/images/identity/spending/level-38.svg",
+      "bytes": 7508,
+      "sha256": "374fb36e4f25efddd2ae3faee09acb0187d570d565cc9ff3bf47331f4c30700a"
+    },
+    {
+      "path": "public/images/identity/spending/level-39.svg",
+      "bytes": 7552,
+      "sha256": "c31624606495481c391caa22a1baf43378967608b2d578d557dde7c45f559caa"
+    },
+    {
+      "path": "public/images/identity/spending/level-40.svg",
+      "bytes": 7196,
+      "sha256": "1bda4c2d1e114aff488cee53fdcd892a1c36cd6240743b002625b869467e340e"
+    },
+    {
+      "path": "public/images/identity/spending/level-41.svg",
+      "bytes": 9676,
+      "sha256": "cdffbb6aa74bc9ee1a882c650ef37315c87ecc36afdf4e8d683d0c48dec46384"
+    },
+    {
+      "path": "public/images/identity/spending/level-42.svg",
+      "bytes": 9824,
+      "sha256": "d2d66d9b9680d2a08a977d50501843bcd2cfb9458a37aa9f24786a798ad62c8e"
+    },
+    {
+      "path": "public/images/identity/spending/level-43.svg",
+      "bytes": 9964,
+      "sha256": "b46e11bd8ac819d5ba2d1d0e36a242d5f895539fae492bc596328f27bda50bb3"
+    },
+    {
+      "path": "public/images/identity/spending/level-44.svg",
+      "bytes": 9696,
+      "sha256": "06cb162a17aeca4c2772f901d990c62f891f9384f8e653e55f1cb3ad95187469"
+    },
+    {
+      "path": "public/images/identity/spending/level-45.svg",
+      "bytes": 9872,
+      "sha256": "4e93f151332c1105de5cc6030a127d6e8de6f1faec8f4a8add88342cc11cf037"
+    },
+    {
+      "path": "public/images/identity/spending/level-46.svg",
+      "bytes": 9952,
+      "sha256": "33b9ab1f8b0fc8606d6920036984d8fad719ff70179c5f10f64833b4cecbf402"
+    },
+    {
+      "path": "public/images/identity/spending/level-47.svg",
+      "bytes": 9784,
+      "sha256": "21327facdc655b470504cf6b711eb8089bf24d24a59ebf232aada7502301c2af"
+    },
+    {
+      "path": "public/images/identity/spending/level-48.svg",
+      "bytes": 9944,
+      "sha256": "311e25263dcab8f1c5a9af74f3dbe8ece077d10e7e405347f08201701c637caf"
+    },
+    {
+      "path": "public/images/identity/spending/level-49.svg",
+      "bytes": 9920,
+      "sha256": "494d6a46b29368876222adc42735d09335dac553fc78b7556c63b819e8f1208a"
+    },
+    {
+      "path": "public/images/identity/spending/level-50.svg",
+      "bytes": 9996,
+      "sha256": "58fd364aea41edde1b90d8a04d5c6d0d091d77d6ece8d0e8318ed1b3e7ca3920"
+    },
+    {
+      "path": "public/images/identity/spending/level-51.svg",
+      "bytes": 11020,
+      "sha256": "25ad8e9ff90ecb147692e85f8b8e222b14d42e154fb3c463383767feb94081b3"
+    },
+    {
+      "path": "public/images/identity/spending/level-52.svg",
+      "bytes": 11192,
+      "sha256": "9d3cd5ca0123b9a53b906f1112bf3e5af43f11d25b1107f9a28ced8c28438357"
+    },
+    {
+      "path": "public/images/identity/spending/level-53.svg",
+      "bytes": 11396,
+      "sha256": "4b2a2ff22b27c0dfb54a52cfa151ce2b8e0ad12e60065443ddfd6c08f234521f"
+    },
+    {
+      "path": "public/images/identity/spending/level-54.svg",
+      "bytes": 11092,
+      "sha256": "ebd5eaa522dcc31f185e71afb9b7b15441a9e4e18ff04a7f69dce4a5c7f6edb8"
+    },
+    {
+      "path": "public/images/identity/spending/level-55.svg",
+      "bytes": 11224,
+      "sha256": "6cc6744c9e567606a26158bdb93a4ab461f4207b1496e1a6abd4442d13234795"
+    },
+    {
+      "path": "public/images/identity/spending/level-56.svg",
+      "bytes": 11416,
+      "sha256": "f8ac4b580661bcb4e2385e75ea6702d8e66e5e2603d7155baa51cfad80025fcd"
+    },
+    {
+      "path": "public/images/identity/spending/level-57.svg",
+      "bytes": 11208,
+      "sha256": "a776fba1504a85afcf82c9447fdb3bc8a010bc478f57c2405c4be3fbccaf54e6"
+    },
+    {
+      "path": "public/images/identity/spending/level-58.svg",
+      "bytes": 11444,
+      "sha256": "53731374f904981abe217639ec0004d671556ade3c5c7cea081089cd1ce7940f"
+    },
+    {
+      "path": "public/images/identity/spending/level-59.svg",
+      "bytes": 11448,
+      "sha256": "79f9b5f805b61b8c05402e84d5dd2e980b37450361459e63cfbb774b727b7c66"
+    },
+    {
+      "path": "public/images/identity/spending/level-60.svg",
+      "bytes": 11608,
+      "sha256": "819e7db3523407d02b7ca49272efca3bc3969f44ae43a67796800761112e9515"
+    },
+    {
+      "path": "public/images/identity/spending/level-61.svg",
+      "bytes": 10980,
+      "sha256": "e62a9c01fa1da878240bbb17e96244bb4c02bb179496e0a00a0a27cd9ea52864"
+    },
+    {
+      "path": "public/images/identity/spending/level-62.svg",
+      "bytes": 11176,
+      "sha256": "7ab79ae74c41cb12086a18dfe6a1087a08ffe573dfb9b303ae833907f943542e"
+    },
+    {
+      "path": "public/images/identity/spending/level-63.svg",
+      "bytes": 11408,
+      "sha256": "96eb40da62213d5c3c2d017d19a3c94cbb3a827fc66a05eb82e6c3464aacb5a6"
+    },
+    {
+      "path": "public/images/identity/spending/level-64.svg",
+      "bytes": 11076,
+      "sha256": "c929a49444a5c89b6d547c64db712422990199189172e9238314b279d9ac3546"
+    },
+    {
+      "path": "public/images/identity/spending/level-65.svg",
+      "bytes": 11200,
+      "sha256": "77d0f8d0003d07f467d76cffa4910a00fd10984e5936c5d1d84e4ab8a11b54dc"
+    },
+    {
+      "path": "public/images/identity/spending/level-66.svg",
+      "bytes": 11244,
+      "sha256": "ab7342db7f8c8b0d3f6a70cba29f88329d7228a2bb82ed8393109272514113fc"
+    },
+    {
+      "path": "public/images/identity/spending/level-67.svg",
+      "bytes": 11108,
+      "sha256": "13f86cf76c39e4ed4d05ed3d6f272e8ffc63984619c4610d3ca7443067fd4e33"
+    },
+    {
+      "path": "public/images/identity/spending/level-68.svg",
+      "bytes": 11264,
+      "sha256": "ad5fc3826e6dfd4490471900c4da8d298d64ffbb98706ce62228b212108529e8"
+    },
+    {
+      "path": "public/images/identity/spending/level-69.svg",
+      "bytes": 11228,
+      "sha256": "f15c2a354809323c1f27b9574f1595aeac5cc3a107f977bef64d096204f29c6a"
+    },
+    {
+      "path": "public/images/identity/spending/level-70.svg",
+      "bytes": 10972,
+      "sha256": "f814553a82d1c222b7afbb8048154a973edaf06e6ad1c3489e4ed9ac60dcf9a5"
+    },
+    {
+      "path": "public/images/identity/spending/level-71.svg",
+      "bytes": 9628,
+      "sha256": "156e955b7fe700856a4aff73c05548a7832fd9ad59bd51ea16a0983307b95375"
+    },
+    {
+      "path": "public/images/identity/spending/level-72.svg",
+      "bytes": 9912,
+      "sha256": "314eec64ddd264d14e52debc5fcbf037d74f46e2df35ce525984869a229283e4"
+    },
+    {
+      "path": "public/images/identity/spending/level-73.svg",
+      "bytes": 10144,
+      "sha256": "fce6aa2d3fb5121d94e3a2f4b36ba7827e87d605cdc89b41ea8ef939f19878f4"
+    },
+    {
+      "path": "public/images/identity/spending/level-74.svg",
+      "bytes": 9708,
+      "sha256": "83d0b54a7f4d523c8abdd91b99fee868c08630c74d5082d38a0b4f942936ca69"
+    },
+    {
+      "path": "public/images/identity/spending/level-75.svg",
+      "bytes": 9968,
+      "sha256": "52c87e041facc2ecbcba27c665a014013cda69e595f81d6d1fc0553a6035080f"
+    },
+    {
+      "path": "public/images/levels/female/level-1.svg",
+      "bytes": 1639,
+      "sha256": "eb9dafdffb4052b0951745441ef4841e91960947e85c019a3de7eba42d724b74"
+    },
+    {
+      "path": "public/images/levels/female/level-2.svg",
+      "bytes": 1576,
+      "sha256": "216b970a7c0961c0a769f0f2e7f4936855a0f7f4566a194873e515f1d3ef255d"
+    },
+    {
+      "path": "public/images/levels/female/level-3.svg",
+      "bytes": 1404,
+      "sha256": "408f5545ba46c4d7c2314a991bf1098039c9346019a6e78746ba4d7a3000eff1"
+    },
+    {
+      "path": "public/images/levels/female/level-4.svg",
+      "bytes": 1404,
+      "sha256": "554b82f8ba36fbb1557b8718b352050d6db75d278bb8075cc449b5cf0ed8f586"
+    },
+    {
+      "path": "public/images/levels/female/level-5.svg",
+      "bytes": 1404,
+      "sha256": "d91f7269451620f6276dd639d758f2880527a15a50b5b6536377ca9f8c556716"
+    },
+    {
+      "path": "public/images/levels/female/level-6.svg",
+      "bytes": 1180,
+      "sha256": "726873de93170ac2c469bb6654c68c31e8d095317acf8c299c6462fb7eb2942a"
+    },
+    {
+      "path": "public/images/levels/female/level-7.svg",
+      "bytes": 1067,
+      "sha256": "24b14be7909115adb4dffb1c92e5a75785f81c0b681b23fac052b94f12c2265b"
+    },
+    {
+      "path": "public/images/levels/female/level-8.svg",
+      "bytes": 968,
+      "sha256": "ec87c4f833325145cc4af3145f3272392d47d4e6fa6318484e2d5991915e0fdb"
+    },
+    {
+      "path": "public/images/levels/female/level-star.svg",
+      "bytes": 1575,
+      "sha256": "a73bec5244a87c7d4c2bdcb6889067ac5bda51082b3ebecd2f9cb91c6b256c3a"
+    },
+    {
+      "path": "public/images/levels/level-1.svg",
+      "bytes": 1639,
+      "sha256": "f74ac6e0e996b46030ebef5d653e7baf33d549a6936bd9fac1f33d3dce6fc809"
+    },
+    {
+      "path": "public/images/levels/level-2.svg",
+      "bytes": 1576,
+      "sha256": "f9aee3a87d26d1517bbf0a8862a534ed35be849c4db8570b1c97eb25f7782de1"
+    },
+    {
+      "path": "public/images/levels/level-3.svg",
+      "bytes": 1404,
+      "sha256": "157cff8ec5de10070cc111f8483ff90e9ddc01ba8eb56ef8cc0281aae60c1dda"
+    },
+    {
+      "path": "public/images/levels/level-4.svg",
+      "bytes": 1404,
+      "sha256": "b8dd79a955ea2f4da4f7d7147f7a45dc5580ba793da0d4e39e4d513e1eb02c6e"
+    },
+    {
+      "path": "public/images/levels/level-5.svg",
+      "bytes": 1404,
+      "sha256": "8922a98c1cb60694c639b70b84200a8126967cedc2cb90a13dd66ce5629b5f6a"
+    },
+    {
+      "path": "public/images/levels/level-6.svg",
+      "bytes": 1180,
+      "sha256": "47fa60e4cb1d238a710f8477c2fb5d9ef774f2b7aa03a05c1fc3cf9adc438d1a"
+    },
+    {
+      "path": "public/images/levels/level-7.svg",
+      "bytes": 1067,
+      "sha256": "30771cadc96a875eb3439aa474fd2471b6b231372e9f712a459f1ed177826cde"
+    },
+    {
+      "path": "public/images/levels/level-8.svg",
+      "bytes": 968,
+      "sha256": "b0950fccf08930bdbf1d02ff5bd81be253998f97b0e73e9d5839fe812f4fba54"
+    },
+    {
+      "path": "public/images/levels/level-star.svg",
+      "bytes": 1575,
+      "sha256": "7c08f282cda660cec1a48b7d2ddb52bed11143174d334fdd6f5b529ee268ec6d"
+    },
+    {
+      "path": "public/images/levels/male/level-1.svg",
+      "bytes": 1639,
+      "sha256": "f74ac6e0e996b46030ebef5d653e7baf33d549a6936bd9fac1f33d3dce6fc809"
+    },
+    {
+      "path": "public/images/levels/male/level-2.svg",
+      "bytes": 1576,
+      "sha256": "f9aee3a87d26d1517bbf0a8862a534ed35be849c4db8570b1c97eb25f7782de1"
+    },
+    {
+      "path": "public/images/levels/male/level-3.svg",
+      "bytes": 1404,
+      "sha256": "157cff8ec5de10070cc111f8483ff90e9ddc01ba8eb56ef8cc0281aae60c1dda"
+    },
+    {
+      "path": "public/images/levels/male/level-4.svg",
+      "bytes": 1404,
+      "sha256": "b8dd79a955ea2f4da4f7d7147f7a45dc5580ba793da0d4e39e4d513e1eb02c6e"
+    },
+    {
+      "path": "public/images/levels/male/level-5.svg",
+      "bytes": 1404,
+      "sha256": "8922a98c1cb60694c639b70b84200a8126967cedc2cb90a13dd66ce5629b5f6a"
+    },
+    {
+      "path": "public/images/levels/male/level-6.svg",
+      "bytes": 1180,
+      "sha256": "47fa60e4cb1d238a710f8477c2fb5d9ef774f2b7aa03a05c1fc3cf9adc438d1a"
+    },
+    {
+      "path": "public/images/levels/male/level-7.svg",
+      "bytes": 1067,
+      "sha256": "30771cadc96a875eb3439aa474fd2471b6b231372e9f712a459f1ed177826cde"
+    },
+    {
+      "path": "public/images/levels/male/level-8.svg",
+      "bytes": 968,
+      "sha256": "b0950fccf08930bdbf1d02ff5bd81be253998f97b0e73e9d5839fe812f4fba54"
+    },
+    {
+      "path": "public/images/levels/male/level-star.svg",
+      "bytes": 1575,
+      "sha256": "7c08f282cda660cec1a48b7d2ddb52bed11143174d334fdd6f5b529ee268ec6d"
+    },
+    {
+      "path": "scripts/build-identity-badges.py",
+      "bytes": 5023,
+      "sha256": "a7a5fdb051b6e79a2abdd920b4f87d0172973e4c8c9796f9de84e8df8c8c9443"
+    },
+    {
+      "path": "scripts/generate-companion-levels.mjs",
+      "bytes": 4374,
+      "sha256": "0b9cfc8500c1386b3387a9b2d85f1eac9fbb7e4d7deb9b2eb2e172517e46002b"
+    },
+    {
+      "path": "src/brand-theme.css",
+      "bytes": 17757,
+      "sha256": "838fee63000bf6d3463e739376f29e2e7ab7cf2f1f5899ea297292f3d2ff361a"
+    },
+    {
+      "path": "src/components/CompanionBadgeShowcase.vue",
+      "bytes": 1275,
+      "sha256": "c47557c2f8081c6a8d24c7534cc03e3870ff9e4106e1b339930c02bed840a4ce"
+    },
+    {
+      "path": "src/components/GlassLevelSelect.vue",
+      "bytes": 4488,
+      "sha256": "7db646fbc6ffa7b8063bdc87fe80340a6d675cc7c9764412c34a4206f8c854d5"
+    },
+    {
+      "path": "src/components/MatchConfirmationPanel.vue",
+      "bytes": 4739,
+      "sha256": "512df1af57eff9eb9636767fede3c3f49a30bb7f6c4ac6678e5db79a88f0ecb9"
+    },
+    {
+      "path": "src/components/MatchParticipantCard.vue",
+      "bytes": 5656,
+      "sha256": "29ff169fdcfc56b7b6bcc4c8fa3aacca43b7c24f9fde0a9c182fb8b5f811740d"
+    },
+    {
+      "path": "src/components/OrderPlayerIdentity.vue",
+      "bytes": 2736,
+      "sha256": "28bcc9b51bc3e3682297bcdfeade71ad5b2a06f1505dc651bc57ca6860aa3493"
+    },
+    {
+      "path": "src/components/UserIdentityBadges.vue",
+      "bytes": 2245,
+      "sha256": "5fe6b0f5a4dd9ff30a5fac0e7c7d61d51ee7bd13f2de7c01b95bc40b5f25f07e"
+    },
+    {
+      "path": "src/components/ui/companion-badges.css",
+      "bytes": 20029,
+      "sha256": "73ff5f69b748d497c7a205762ec8f81238e91c7ad1033bdcd54af4f44afe306f"
+    },
+    {
+      "path": "src/components/ui/companion-badges.tsx",
+      "bytes": 12369,
+      "sha256": "8bb2e92144ccfb6917f81f3db707786129628fe8c5a5b73b9bb7485af51f77eb"
+    },
+    {
+      "path": "src/components/ui/lanyard-badge.tsx",
+      "bytes": 21241,
+      "sha256": "8414d3cd73e9cc241d3db768fa842819866692f6127f823acec0d96f96e39c58"
+    },
+    {
+      "path": "src/components/ui/use-badge-rack-motion.ts",
+      "bytes": 2704,
+      "sha256": "fbd7a21a4cbadcb3680bd0fc52f5079dc0d2f8c3e820d9a0336d27371875ec99"
+    },
+    {
+      "path": "src/components/ui/use-rotating-badge-rack.ts",
+      "bytes": 3541,
+      "sha256": "50cf0bc3b820e837a0c41897ee19da223c92b54654f87a654fdaa7cf65db0cb0"
+    },
+    {
+      "path": "src/data/assetPaths.js",
+      "bytes": 328,
+      "sha256": "034a76512e7849c2440d95f317c4e9e4d78065f7de93f39d0639af3e76837790"
+    },
+    {
+      "path": "src/data/badgeProfile.js",
+      "bytes": 679,
+      "sha256": "ff3db5084e8f9cf4f1fcfe0bb01181bddfd74e30c7d725b454f33d26efbbc179"
+    },
+    {
+      "path": "src/data/playerLevels.js",
+      "bytes": 1435,
+      "sha256": "e733f588bbb554de996ae20a365f7940f1352a64b3015d8fe1e2666dc8981c6a"
+    },
+    {
+      "path": "src/data/pricing.js",
+      "bytes": 177,
+      "sha256": "78879756b9d3f3f12e7f5f28f2aa66a713d8cef6359794e415c71412272b4b92"
+    },
+    {
+      "path": "src/data/userIdentityBadges.js",
+      "bytes": 1473,
+      "sha256": "4c293fe8fc20c355b06f6e685bbfe1fe629564be4f724f6b49fb0d2c1d12bc13"
+    },
+    {
+      "path": "vendor/glassy-liquid/LICENSE",
+      "bytes": 1067,
+      "sha256": "e1530db16f0929722dbb6df958d2f68d2df220fcdfdef01e558ce0bec712c289"
+    },
+    {
+      "path": "vendor/glassy-liquid/NOTICE",
+      "bytes": 1152,
+      "sha256": "611d86eae5fad7820de47825727b926b3eb20ba344ec74c9bcb16da0c89d15a5"
+    },
+    {
+      "path": "vendor/glassy-liquid/UPSTREAM.md",
+      "bytes": 1050,
+      "sha256": "2618a0de5114e2e24c3f7b87552d377fbce713b2c5aa9831f61e434b433fa435"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/bindings/specs.ts",
+      "bytes": 21443,
+      "sha256": "c97e4bde74a8b9bcc36c9e70610689ea52dddacf3f8be2ee6ca6fb7009c5eaa7"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/components/base.ts",
+      "bytes": 10840,
+      "sha256": "f2276de666bc3825f0a425c0dbe2b8d79dd17f7eb0faf3de80bd0cd90e051b31"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/components/button.ts",
+      "bytes": 5410,
+      "sha256": "fab253592eda39272cca95b7a3e1559f66ff1babef866a897ad7e1c1465f1e88"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/components/form.ts",
+      "bytes": 728,
+      "sha256": "64d7c769e69977fc7d80fa6a213cfd3f38b1341baab49063211933c3edbd9e44"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/components/menu.ts",
+      "bytes": 18847,
+      "sha256": "3a8c7f71f481e4d5e55b746bec1a09f21b9cf9fa9620e6ccacace90db56f0d0e"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/components/progressive-blur.ts",
+      "bytes": 3948,
+      "sha256": "c7eddd1530a805e58853faa4035512ba9010053955e648f9e444dbe6add8b553"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/components/search.ts",
+      "bytes": 5038,
+      "sha256": "6fa1c86b94cb1009618413e320e6e8051ea0a9a0e2177a53b96ab6da5b09b478"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/components/selector.ts",
+      "bytes": 21541,
+      "sha256": "3baa35a92cbe8f58d3bab8e224746f9ce758c5e81a5c463bb4006272efefa38a"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/components/sheet.ts",
+      "bytes": 14063,
+      "sha256": "b7c56cdcb0393c66831160f7a40d6bfddb591aace70f3e6fd059a96ce60654c6"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/components/slider.ts",
+      "bytes": 13585,
+      "sha256": "89811108241cb7e519ff36ee28485f2e87e27bb9bd21121daaf22e75bacdfd4c"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/components/surface.ts",
+      "bytes": 523,
+      "sha256": "3006f90a86a3f87e918168a20b3af013fbcc0cf609f6d6e13cef834539c0e64e"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/components/switch.ts",
+      "bytes": 9687,
+      "sha256": "5bc06243314dab7813866dff8606598564c3105c47757603a5a20803edc29337"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/components/toolbar.ts",
+      "bytes": 3241,
+      "sha256": "9233ad071b038bc7bfcb75027dfb403b23694cb545c1ca62d21e6e108358114f"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/core/env.ts",
+      "bytes": 3240,
+      "sha256": "2ff1d1ae5e9715a074bb7d780ff31358c85e4a6418eda1842280f6a583582b78"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/core/maps.ts",
+      "bytes": 13186,
+      "sha256": "286f8689aa671671cde95e45d38b7e3799832c55679f750324a53ce5351e09c5"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/core/optics.ts",
+      "bytes": 4332,
+      "sha256": "df5e918c41afc21e3199373996011e7e0200523048aabd30377b19e8727b2a73"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/core/png.ts",
+      "bytes": 4285,
+      "sha256": "588886234b4e1ed5c2c200f931ce8c9cd535bbe5cfca339a49ab560d14ff4d73"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/core/shape.ts",
+      "bytes": 4314,
+      "sha256": "75c92bed0baaeb370ed7d7132da7a618281322ccaee14edfe5050a0e8c4f60a2"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/core/spring.ts",
+      "bytes": 4260,
+      "sha256": "5004f203bf75d52382657f0c274a63cd855985cf5eec323b5e8098c873149dec"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/core/ticker.ts",
+      "bytes": 1711,
+      "sha256": "0089ec8da8019e1ef6f91f0169f7bb214573f4ce7d237e2c8930e8a065616dc5"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/elements.ts",
+      "bytes": 586,
+      "sha256": "2fe5bdd4d0521013940f82a242e6c0f9d5c27f2199a87e837ba1b71c8b4e444a"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/engine/appearance.ts",
+      "bytes": 3448,
+      "sha256": "4344ce20fed18fbe90c044e2a7ab07646870bc1f6ead3fdc6b1ebe3b4864b50c"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/engine/materials.ts",
+      "bytes": 7978,
+      "sha256": "a423215f06fdc0f9457a18d2ecd1714c889d8537e64650cf69334cb3e728e468"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/engine/observe.ts",
+      "bytes": 1805,
+      "sha256": "76525f954afb71c8062913ca9fd5487bdf21d59dd7028e54c2c87f702cbaa60b"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/engine/styles.ts",
+      "bytes": 4003,
+      "sha256": "23943211df4a09593e5cb5da480028be72535b180556c7bf8a253337a8c07623"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/engine/surface.ts",
+      "bytes": 23375,
+      "sha256": "408ae2685116d346788380bb290ef269a5a3ddd02a556f5ca91166124688b914"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/engine/svg-filter.ts",
+      "bytes": 7743,
+      "sha256": "8f769c94cf0d186d8c815b410b3e2f883ae7c315b8e9f729711f2e5c085402f6"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/index.ts",
+      "bytes": 1535,
+      "sha256": "c782bb6c451bb143a46edfc7fe9fa21e687ed7ee8b13b9ffe00b62cc9c7a9f09"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/interaction/morph.ts",
+      "bytes": 2342,
+      "sha256": "fd7bbc8300abcc6a983d622636287d72955308738150a69bb376faaa35809d16"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/interaction/press.ts",
+      "bytes": 9068,
+      "sha256": "510029ac85d6b9aa10ea57032503a2e91c51dcadcc3b36477925d2d07ff3864e"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/interaction/thumb.ts",
+      "bytes": 4347,
+      "sha256": "653fea95681484ef02c38c96f7e911ab66928d1a76c16e578b1f2891fd927629"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/scene/dom.ts",
+      "bytes": 9942,
+      "sha256": "af4bf1bc59928541f3ff33e188aa83cf4e9463cf917dadeb2a7c7d416bc30c51"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/scene/gl.ts",
+      "bytes": 16883,
+      "sha256": "415d22ae998a889d03647a4aed38535e9d248607f2b8fef00941e5a8cf8516dc"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/scene/scene.ts",
+      "bytes": 16799,
+      "sha256": "0893931610cf8081e9adac297e9abaa92dfbba6800f93ab92f0d17b35f4d5225"
+    },
+    {
+      "path": "vendor/glassy-liquid/src/vue/index.ts",
+      "bytes": 8435,
+      "sha256": "89a5d353e9a7e3cae3629e8ff53fc8b43aa69c969e3c3c553398e71acee54998"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 511,
+      "sha256": "ae04ada9ba8b2f08bf99f5d40859e3c3b88821952516aaeb3350fb7ea9577821"
+    }
+  ]
+}

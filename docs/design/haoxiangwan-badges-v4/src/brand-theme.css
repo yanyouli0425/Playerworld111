@@ -1,0 +1,248 @@
+/* Original theme tokens: https://21st.dev/@ibrandify/themes/google-1791649869441
+   Light: primary hsl(217 89% 61%), secondary hsl(354 70% 54%), accent hsl(45 100% 51%).
+   Shared visual roles. Component layout, glass materials and behavior are unchanged. */
+:root {
+  --brand-white: #FFFFFF;
+  --brand-blue: #4387F4;
+  --brand-blue-ink: #245DB0;
+  --brand-blue-soft: #F0F5FF;
+  --brand-blue-line: #DDE8FC;
+  --brand-red: #DC3848;
+  --brand-red-hover: #C32C3D;
+  --brand-red-soft: #FFF1F3;
+  --brand-red-ink: #AD2436;
+  --brand-yellow: #FFC105;
+  --brand-yellow-soft: #FFF8DE;
+  --brand-yellow-ink: #805B04;
+  --brand-purple: #8B5CF6;
+  --brand-purple-ink: #683EA3;
+  --brand-purple-soft: #F4EEFF;
+  --brand-ink: #2E3338;
+  --brand-muted: #5C6670;
+  --brand-subtle: #8391A5;
+  --brand-line: #E3E6E8;
+  --brand-disabled: #E8EDF3;
+  --brand-surface: #F7FAFE;
+  --color-primary: var(--brand-blue);
+  --color-background: var(--brand-white);
+  --color-foreground: var(--brand-ink);
+  --color-border: var(--brand-line);
+  --color-muted: var(--brand-blue-soft);
+  color: var(--brand-ink);
+  background: var(--brand-white);
+}
+body, #app, #app .app-shell, #app .page { background: var(--brand-white); }
+#app { color: var(--brand-ink); }
+#app :is(.page-header h1, .detail-header h1, .jury-header h1, .subhead h1,
+  .payment-header h1, .shop-summary, .shop-companions, .profile, .jury-page,
+  .shop-order-page, .companion-chat, .payment-page, .quick-order) { color: var(--brand-ink); }
+#app :is(button, input, select, textarea):focus-visible { outline-color: var(--brand-blue-ink); }
+#app ::selection { background: var(--brand-blue-line); color: var(--brand-ink); }
+
+/* The glass renderer retains its translucent material; only its foreground changes. */
+#app .liquid-tabbar { --glass-accent: var(--brand-blue-ink); }
+#app :is(.glass-icon-button, .glass-control, .round-button, .glass-back, .payment-back,
+  .tab.active, .search-form button) { color: var(--brand-blue-ink); }
+
+/* White content surfaces are separated by quiet borders, rather than colored fills. */
+#app :is(.detail-content, .game-categories, .all-games-dialog, .special-service-card,
+  .special-empty, .special-service-dialog, .service-detail-spec, .price-filter-panel,
+  .merchant-row, .tiers, .jury-card, .result-popover, .profile .membership,
+  .profile .shortcuts button, .profile .menu-group, .profile .post, .profile .placeholder,
+  .push-card, .quick-order, .players-section, .form-card, .profile-sheet, .review-card,
+  .confirmation-page, .companion-showcase, .order-panel, .order-detail-popover,
+  .selected-player-card, .pending-player-card, .shop-order-page, .shop-summary,
+  .shop-category-nav, .shop-menu-content, .shop-menu-group, .shop-sheet, .shop-companions,
+  .companion-filter-nav, .shop-companion-card, .companion-detail, .companion-chat,
+  .chat-history, .chat-composer, .payment-page, .payment-card, .payment-player,
+  .payment-result-info, .dropdown-panel) { background: var(--brand-white); }
+#app :is(.jury-card, .result-popover, .profile .membership, .profile .shortcuts button,
+  .profile .menu-group, .profile .post, .profile .placeholder, .push-card, .detail-content,
+  .payment-card, .payment-result-info) { border:1px solid var(--brand-line); }
+#app :is(.special-service-card, .merchant-row, .shop-companion-card, .shop-sheet,
+  .payment-player, .package-variants button, .checkout-field input, .checkout-field textarea,
+  .checkout-field select, .chat-composer textarea, .membership-title, .menu-row + .menu-row,
+  .message-row, .payment-order-info, .payment-method + .payment-method, .chat-header,
+  .chat-composer, .compact-row + .compact-row) { border-color: var(--brand-line); }
+#app :is(.profile .membership, .profile .shortcuts button, .profile .benefits button,
+  .profile .shortcuts strong) { color: var(--brand-ink); }
+#app .profile .membership { box-shadow:0 7px 24px #25466E08; }
+#app :is(.tile-subtitle, .caption, .companion-card-shop, .companion-card-intro,
+  .companion-profile-intro, .companion-schedule, .shop-product-description, .service-shop,
+  .service-detail-description, .service-includes, .chat-header p, .profile .identity small,
+  .profile .shortcuts span, .message-row .preview, .detail-copy, .shop-order-hint,
+  .shop-product-meta, .shop-menu-group>h2 small, .shop-product-note, .shop-cart-total span,
+  .merchant-results, .demo-note, .special-demo-note, .shop-menu-end, .shop-announcement,
+  .companion-list-note, .companion-profile-note, .chat-tip, .chat-empty, .chat-message>span,
+  .chat-message small, .chat-composer>p, .payment-footer p, .checkout-demo, .service-spec,
+  .service-detail-note, .assigned-note, .required-legend, .compact-limit-hint) { color: var(--brand-muted); }
+
+/* Blue is the common language for filters, tags and secondary actions. */
+#app :is(.service-type-tags button, .game-group-tags button, .tiers button,
+  .special-filters select, .price-filter-trigger, .price-presets button,
+  .merchant-results button, .clear-service-filters, .companion-filter-nav button,
+  .shop-category-nav button, .package-variants button, .compact-options button,
+  .chips button, .profile .chevron, .filter-dimensions button) { color: var(--brand-muted); }
+#app :is(.service-type-tags button, .game-group-tags button, .price-presets button,
+  .package-variants button, .compact-options button, .chips button) {
+  background:var(--brand-white); border-color:var(--brand-line);
+}
+#app :is(.service-type-tags button.selected, .game-group-tags button.selected,
+  .tiers button.chosen, .companion-filter-nav button.selected, .shop-category-nav button.selected,
+  .package-variants button.selected, .compact-options button.selected, .chips button.selected,
+  .price-presets button.selected, .filter-dimensions button.active) {
+  background:var(--brand-blue-soft); color:var(--brand-blue-ink); border-color:var(--brand-blue-line);
+}
+#app :is(.special-filters select.active, .price-filter-trigger.active, .game-button.selected,
+  .dropdown-panel span) { color:var(--brand-blue-ink); }
+#app .game-button.selected .game-icon { outline-color:var(--brand-blue); }
+#app .all-games-button { border-color:var(--brand-blue-line); }
+#app .all-games-button::before { background:linear-gradient(90deg,transparent,#FFFFFF); }
+#app .all-games-icon i { background:var(--brand-blue); }
+#app .all-games-icon i:nth-child(2) { background:var(--brand-yellow); }
+#app .all-games-icon i:nth-child(3) { background:var(--brand-red); }
+#app :is(.special-search, .catalog-search, .search-form, .price-inputs input,
+  .compact-row input, .details input, .details textarea, .chat-composer textarea,
+  .split-item select, .checkout-field input, .checkout-field textarea, .checkout-field select) {
+  background-color:var(--brand-surface); color:var(--brand-ink); border-color:var(--brand-line);
+}
+#app :is(.special-search, .catalog-search, .search-form) { color:var(--brand-subtle); }
+#app :is(.special-search input, .catalog-search input, .compact-row input,
+  .split-item select, .checkout-field input, .checkout-field textarea,
+  .checkout-field select, .search-form input) { color:var(--brand-ink); }
+#app :is(input, textarea)::placeholder { color:var(--brand-subtle); }
+#app :is(.tier-label, .game-tag, .service-shop-tier, .service-tags>span,
+  .companion-game-tags>span, .companion-traits span, .demo-badge, .pin,
+  .companion-filter-chips button, .request-chips span, .selection-count,
+  .shop-identity h1>span, .sheet-notice, .group-order-mark, .selected-card-meta>span:first-child) {
+  color:var(--brand-blue-ink); background:var(--brand-blue-soft); border-color:var(--brand-blue-line);
+}
+#app .service-includes li::marker { color:var(--brand-blue); }
+#app :is(.service-arrow, .special-empty button, .merchant-empty button, .companion-voice,
+  .companion-card-actions .companion-chat-button, .profile-return, .companion-empty button,
+  .catalog-heading>button, .service-dialog-close, .companion-detail>header button,
+  .shop-sheet-layout>header button, .price-panel-actions button,
+  .service-dialog-footer>.continue-browsing, .stepper button, .compact-duration button,
+  .dropdown-trigger, .sheet-quantity button, .cart-line-stepper button, .skip) {
+  background:var(--brand-blue-soft); color:var(--brand-blue-ink); border-color:var(--brand-blue-line);
+}
+#app .companion-voice.playing { background:var(--brand-blue-line); color:var(--brand-blue-ink); border-color:var(--brand-blue); }
+#app :is(.chat-composer button, .next) { background:var(--brand-blue-ink); color:var(--brand-white); border-color:var(--brand-blue-ink); }
+#app :is(.companion-order-status, .chat-status) { color:#28755A; background:#EDF8F2; }
+#app .companion-order-status.grabbing { color:var(--brand-blue-ink); background:var(--brand-blue-soft); }
+#app .companion-order-status.busy { color:var(--brand-red-ink); background:var(--brand-red-soft); }
+#app .filter-dot, #app .filter-options button.selected::before { background:var(--brand-blue); }
+#app .live-dot { background:var(--brand-red); }
+#app .dropdown-panel button:is(:hover,:focus-visible) { background:var(--brand-blue-soft); }
+#app .dispatch-control input:checked { background:var(--brand-blue); border-color:var(--brand-blue); }
+
+/* E red is reserved for purchase decisions, prices and critical validation. */
+#app :is(.compact-action, .confirm-action, .bottom-action) button,
+#app :is(.edit-button, .payment-submit, .sheet-primary, .shop-checkout, .choose-package,
+  .add-package, .companion-card-actions .companion-order-button),
+#app .price-panel-actions button[type="submit"],
+#app .service-dialog-footer>button:not(.continue-browsing),
+#app .menu-line-stepper button:not(:first-child) {
+  background:var(--brand-red); color:var(--brand-white); border-color:var(--brand-red);
+}
+#app :is(.payment-submit, .sheet-primary, .shop-checkout, .choose-package,
+  .add-package, .companion-order-button):enabled:active { background:var(--brand-red-hover); }
+#app .menu-line-stepper button:first-child { color:var(--brand-red); background:var(--brand-white); border-color:var(--brand-red); }
+#app :is(.compact-action, .confirm-action) button:disabled,
+#app :is(.shop-checkout, .sheet-primary, .payment-submit, .chat-composer button):disabled {
+  background:var(--brand-disabled); color:var(--brand-muted); border-color:var(--brand-disabled); opacity:1;
+}
+#app :is(.companion-card-bottom>strong, .companion-profile-facts .profile-rate,
+  .service-card-price, .service-detail-title>strong, .estimate-price, .total-price,
+  .selected-card-price strong, .card-footer strong, .payment-amount>strong,
+  .payment-footer-summary strong, .payment-result-amount, .direct-player strong,
+  .shop-product-bottom>strong, .sheet-product strong, .package-variants b,
+  .cart-sheet-row b, .checkout-payable>strong, .order-result>strong, .coupon-line>strong,
+  .merchant-rating, .review-score>strong, .review-score>.review-stars,
+  .shop-reviews h3 span, .rating) { color:var(--brand-red); }
+#app :is(.price-error, .direct-error, .compact-error, .error, .voice-notice,
+  .required-mark, .compact-row .required-mark) { color:var(--brand-red-ink); }
+#app :is(.compact-error.form-ready, .demo-note.success) { color:var(--brand-blue-ink); }
+
+/* Shop navigation stays white; the photographic cover keeps white overlay controls. */
+#app .shop-topbar { background:transparent; border-color:transparent; color:var(--brand-white); }
+#app .shop-topbar.compact { background:#FFFFFFF2; border-color:var(--brand-line); color:var(--brand-ink); }
+#app .shop-tabs { background:var(--brand-white); color:var(--brand-ink); border-color:var(--brand-line); }
+#app .shop-tabs button { color:var(--brand-muted); }
+#app .shop-tabs button.selected { color:var(--brand-blue-ink); }
+#app .shop-tabs button.selected::after { background:var(--brand-blue); }
+#app .shop-tabs small { color:var(--brand-muted); }
+#app .shop-topbar .shop-icon-button, #app .shop-nav-pill { color:var(--brand-white); }
+#app .compact :is(.shop-icon-button, .shop-nav-pill) { color:var(--brand-blue-ink); }
+#app .compact .shop-nav-pill { background:var(--brand-blue-soft); border-color:var(--brand-blue-line); }
+#app .favorite.chosen { color:var(--brand-yellow-ink); }
+#app .favorite.chosen svg { fill:var(--brand-yellow); }
+#app .compact-mode { background:var(--brand-blue-soft); color:var(--brand-blue-ink); border-color:var(--brand-blue-line); }
+#app .compact-mode span { background:var(--brand-white); color:var(--brand-blue-ink); }
+#app .shop-cart-bar { background:#FFFFFFF2; color:var(--brand-ink); border:1px solid var(--brand-line); box-shadow:0 8px 32px #202B3E1A; }
+#app .shop-cart-total strong { color:var(--brand-red); }
+#app .shop-cart-icon { color:var(--brand-blue-ink); }
+#app .chat-header { background:var(--brand-white); color:var(--brand-ink); }
+#app .chat-header>button { color:var(--brand-blue-ink); }
+#app :is(.shop-cover-copy, .shop-featured-row button, .shop-cover-controls>span) { color:var(--brand-white); }
+#app :is(.shop-category-nav small, .shop-cart-icon>span) { background:var(--brand-red); color:var(--brand-white); }
+#app .shop-product-photo>span { background:var(--brand-yellow-soft); color:var(--brand-yellow-ink); }
+#app .shop-product-info p em { color:var(--brand-blue-ink); }
+#app .checkout-field>span { color:var(--brand-red-ink); }
+#app .shop-coupon-details button { color:var(--brand-red-ink); background:var(--brand-red-soft); border-color:var(--brand-red); }
+#app :is(.review-avatar, .order-result>span, .payment-result-check) { color:var(--brand-blue-ink); background:var(--brand-blue-soft); }
+#app :is(.payment-result-tag, .payment-brand) { color:var(--brand-blue-ink); }
+#app .payment-method input { accent-color:var(--brand-red); }
+#app .payment-footer { background:#FFFFFFF5; border-color:var(--brand-line); }
+#app .chat-message p { color:var(--brand-blue-ink); background:var(--brand-blue-soft); }
+
+/* Account, messages and adjudication share the same semantic palette. */
+#app .merchant-page .cover { background:linear-gradient(145deg,#3475C9,#244E8B); color:var(--brand-white); }
+#app :is(.profile .menu-icon, .messages-page .avatar.store) { background:var(--brand-blue-ink); color:var(--brand-white); }
+#app :is(.profile .avatar, .profile .post-avatar, .profile .shield, .messages-page .avatar,
+  .messages-page .avatar.member, .messages-page .avatar.support, .attachment-icon,
+  .placeholder-symbol) { color:var(--brand-blue-ink); background:var(--brand-blue-soft); }
+#app .profile .membership-title { border-color:var(--brand-line); }
+#app .profile .benefits b { color:var(--brand-blue-ink); }
+#app .profile .benefits i { background:var(--brand-blue-soft); }
+#app .profile .benefits em { background:var(--brand-blue); }
+#app :is(.objection, .shop-line, .attachment) { background:var(--brand-surface); color:var(--brand-muted); }
+#app :is(.objection strong, .shop-line span) { color:var(--brand-red-ink); }
+#app .consumer, #app .vote-user { background:var(--brand-red); color:var(--brand-white); }
+#app .merchant, #app .vote-shop { background:var(--brand-blue-ink); color:var(--brand-white); }
+#app .result-bar { background:var(--brand-blue); }
+#app .result-bar span { background:var(--brand-red); }
+#app .result-labels span:first-child { color:var(--brand-red-ink); }
+#app .result-labels span:last-child, #app .card-label { color:var(--brand-blue-ink); }
+#app .timeline li:before { background:var(--brand-blue); }
+#app .fade-top { background:linear-gradient(to bottom,#FFFFFF,transparent); }
+#app .fade-bottom { background:linear-gradient(to top,#FFFFFF,transparent); }
+
+/* Existing badge content and metallic hardware are preserved. */
+#app .player-badge-face { background:var(--brand-white); color:var(--brand-ink); }
+#app .player-badge-face::before { border-color:var(--brand-blue-line); box-shadow:0 0 0 8px #4387F40A,0 0 0 16px #4387F414,0 0 0 24px #4387F40A; }
+#app :is(.badge-brand, .badge-serial, .badge-name span, .schedule-name span,
+  .schedule-subtitle, .schedule-footer) { color:var(--brand-blue-ink); }
+#app .badge-line { background:var(--brand-blue); }
+#app .badge-bottom { border-color:var(--brand-blue-line); }
+#app :is(.badge-shop, .badge-intro, .badge-bottom>span, .schedule-description) { color:var(--brand-muted); }
+#app .badge-photo { background:var(--brand-blue-soft); }
+#app .badge-bottom strong { color:var(--brand-red); }
+#app .schedule-slots b { background:var(--brand-blue-soft); color:var(--brand-blue-ink); }
+#app .selected-player-card.is-selected { background:var(--brand-red-soft); border-color:var(--brand-red); box-shadow:inset 0 0 0 1px #DC38480A; }
+#app .pending-player-card { border-color:var(--brand-blue-line); }
+#app .pending-ghost-card { background:var(--brand-white); color:var(--brand-blue-ink); border-color:var(--brand-blue-line); }
+#app .pending-ghost-strap { background:var(--brand-blue); }
+#app :is(.pending-ghost-avatar, .pending-ghost-line) { background:var(--brand-blue-soft); }
+#app .roster-overflow-right { background:linear-gradient(to right,transparent,#FFFFFFF0); }
+#app .roster-overflow-left { background:linear-gradient(to left,transparent,#FFFFFFF0); }
+#app .selected-player input, #app .selected-check input { accent-color:var(--brand-red); }
+#app .selection-hint { color:var(--brand-red-ink); background:var(--brand-red-soft); }
+#app .companion-card { background:var(--brand-white); border-color:var(--brand-line); }
+#app .companion-card.chosen { background:var(--brand-red-soft); border-color:var(--brand-red); }
+#app .chosen .choice-mark { background:var(--brand-red); border-color:var(--brand-red); }
+#app .star-badge-label { color:var(--brand-blue-ink); }
+
+/* Warm accents remain small; photography and functional icon artwork are unchanged. */
+#app .profile .shield { background:var(--brand-yellow-soft); color:var(--brand-yellow-ink); }
+#app .live-dot { background:var(--brand-yellow); }
