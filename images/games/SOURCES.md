@@ -24,3 +24,5 @@
 | 英雄联盟 | league.png | [来源](https://www.leagueoflegends.com/en-us/) | [图标](https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization_live/fe7ae6c859e8c5a66324d6eea597f23bdc1f354a-104x104.png?accountingTag=LoL) |
 | 瓦罗兰特 | valorant.png | [来源](https://playvalorant.com/en-us/) | [图标](https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/cbf4460132cdfeb2a97fad5f9dd25ba0bc058f76-128x128.png?accountingTag=VAL) |
 | CS2 | counterstrike.ico | [来源](https://www.counter-strike.net/cs2) | [图标](https://www.counter-strike.net/favicon.ico) |
+
+APEX：本地绘制的游戏分类示意图（apex.svg），用于原型新增游戏入口。

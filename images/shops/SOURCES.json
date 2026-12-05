@@ -1,0 +1,1318 @@
+{
+  "collectedAt": "2026-12-05",
+  "shops": [
+    {
+      "id": "dabing",
+      "name": "大饼电竞",
+      "sourceUrl": "https://db.sybb.pw/pricing",
+      "description": "公开价目与陪玩展示，报价和安排以原店铺确认为准。",
+      "games": [
+        "delta",
+        "valorant"
+      ],
+      "mainGames": [
+        "delta",
+        "valorant"
+      ],
+      "coverImage": "/images/shops/dabing/cover.png",
+      "products": [
+        {
+          "title": "明星陪",
+          "image": "/images/shops/dabing/product-1.png",
+          "sourceUrl": "https://db.sybb.pw/pricing/product/108101022789",
+          "price": 300.0,
+          "gameId": "delta",
+          "category": "experience",
+          "description": "",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "dabing-product-1",
+          "imageSource": "https://shenyun1.file.sybb.pw/767881/2026/06/17/8abfc49c6fe346b88dace2a7b656e616.png"
+        },
+        {
+          "title": "钻石Pro男",
+          "image": "/images/shops/dabing/product-2.png",
+          "sourceUrl": "https://db.sybb.pw/pricing/product/108317432837",
+          "price": 220.0,
+          "gameId": "delta",
+          "category": "experience",
+          "description": "",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "dabing-product-2",
+          "imageSource": "https://shenyun1.file.sybb.pw/767881/2026/06/17/0d0cfc259a844b8cb87ff11c670374d1.png"
+        },
+        {
+          "title": "大Top男",
+          "image": "/images/shops/dabing/product-3.png",
+          "sourceUrl": "https://db.sybb.pw/pricing/product/358074057733",
+          "price": 180.0,
+          "gameId": "delta",
+          "category": "experience",
+          "description": "",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "dabing-product-3",
+          "imageSource": "https://shenyun1.file.sybb.pw/767881/2026/06/17/f861ecebe984462c949e7aba4e6872e3.png"
+        },
+        {
+          "title": "Top男",
+          "image": "/images/shops/dabing/product-4.png",
+          "sourceUrl": "https://db.sybb.pw/pricing/product/108317433541",
+          "price": 150.0,
+          "gameId": "delta",
+          "category": "experience",
+          "description": "",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "dabing-product-4",
+          "imageSource": "https://shenyun1.file.sybb.pw/767881/2026/06/17/3d67f4f289e94e59a6b300a9d386087e.png"
+        }
+      ],
+      "companions": [
+        {
+          "name": "菜抗",
+          "img": "/images/shops/dabing/companion-1.png",
+          "body": "菜抗来自广东汕尾，性格比较腼腆但是能接话会接话，需要的时候也能活跃气氛，主接陪玩单。游戏内打法比较稳健，信息收集能",
+          "sourceUrl": "https://db.sybb.pw/companions",
+          "sourceLevel": "三角洲S+男APEX大师男",
+          "games": [
+            "delta"
+          ],
+          "rate": null,
+          "userId": "ref-dabing-1",
+          "shop": "大饼电竞",
+          "imgSource": "https://shenyun1.file.sybb.pw/767881/2026/04/19/213a387579024a4798774d076b176320.jpg"
+        },
+        {
+          "name": "Yokoso",
+          "img": "/images/shops/dabing/companion-2.png",
+          "body": "本人对于FPS游戏有一种莫名的归属感，不管是什么样的FPS游戏都能很轻易的上手并且达到顶尖段位。瞄",
+          "sourceUrl": "https://db.sybb.pw/companions",
+          "sourceLevel": "三角洲S+男",
+          "games": [
+            "delta"
+          ],
+          "rate": null,
+          "userId": "ref-dabing-2",
+          "shop": "大饼电竞",
+          "imgSource": "https://shenyun1.file.sybb.pw/767881/2026/02/04/1d9537b1a8764a249f74b5c60937d1f9.png"
+        },
+        {
+          "name": "可乐",
+          "img": "/images/shops/dabing/companion-3.png",
+          "body": "",
+          "sourceUrl": "https://db.sybb.pw/companions",
+          "sourceLevel": "三角洲TOP男",
+          "games": [
+            "delta"
+          ],
+          "rate": null,
+          "userId": "ref-dabing-3",
+          "shop": "大饼电竞",
+          "imgSource": "https://shenyun1.file.sybb.pw/767881/2026/01/29/7162f6c8d37a4630bf630afa461e0554.jpg"
+        },
+        {
+          "name": "kawa",
+          "img": "/images/shops/dabing/companion-4.png",
+          "body": "1",
+          "sourceUrl": "https://db.sybb.pw/companions",
+          "sourceLevel": "三角洲S+男APEX大师男",
+          "games": [
+            "delta"
+          ],
+          "rate": null,
+          "userId": "ref-dabing-4",
+          "shop": "大饼电竞",
+          "imgSource": "https://shenyun1.file.sybb.pw/767881/2026/09/03/88b641d017b54f04b4d188adbf4d0d9d.jpg"
+        }
+      ],
+      "tier": "经济型",
+      "tierIsDemo": true,
+      "rating": null,
+      "coverImageSource": "https://shenyun1.file.sybb.pw/767881/2026/04/15/64aa0e9cdd5144c1b7aa52f7375a3c96.png",
+      "missingFields": [
+        "平台评分",
+        "平台店铺档次认证",
+        "实时接单状态",
+        "套餐人数和时长"
+      ]
+    },
+    {
+      "id": "4am",
+      "name": "4AM电竞",
+      "sourceUrl": "https://4am.sybb.pw/pricing",
+      "description": "公开价目与陪玩展示，报价和安排以原店铺确认为准。",
+      "games": [
+        "delta",
+        "valorant",
+        "league"
+      ],
+      "mainGames": [
+        "delta",
+        "valorant"
+      ],
+      "coverImage": "/images/shops/4am/cover.jpg",
+      "products": [
+        {
+          "title": "累计带出5发aw或累计2000w",
+          "image": "/images/shops/4am/product-1.jpg",
+          "sourceUrl": "https://4am.sybb.pw/pricing/product/893921604549",
+          "price": 388.0,
+          "gameId": "delta",
+          "category": "experience",
+          "description": "",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "4am-product-1",
+          "imageSource": "https://shenyun1.file.sybb.pw/173728/2026/10/19/d91ef4eb7e9b41c58a4d7f9157a0def4.jpg"
+        },
+        {
+          "title": "体验单178r保850w",
+          "image": "/images/shops/4am/product-2.jpg",
+          "sourceUrl": "https://4am.sybb.pw/pricing/product/1612813565893",
+          "price": 178.0,
+          "gameId": "delta",
+          "category": "escort",
+          "description": "",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "4am-product-2",
+          "imageSource": "https://shenyun1.file.sybb.pw/173728/2026/10/19/e08ea1ed355f465a8274463522348445.jpg"
+        },
+        {
+          "title": "S+",
+          "image": "/images/shops/4am/product-3.png",
+          "sourceUrl": "https://4am.sybb.pw/pricing/product/158706922309",
+          "price": 200.0,
+          "gameId": "delta",
+          "category": "experience",
+          "description": "",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "4am-product-3",
+          "imageSource": "https://shenyun1.file.sybb.pw/173728/2026/03/18/e940ec9fe480413a93383172ffdd5f5f.png"
+        },
+        {
+          "title": "Top",
+          "image": "/images/shops/4am/product-4.png",
+          "sourceUrl": "https://4am.sybb.pw/pricing/product/158706922437",
+          "price": 260.0,
+          "gameId": "delta",
+          "category": "experience",
+          "description": "",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "4am-product-4",
+          "imageSource": "https://shenyun1.file.sybb.pw/173728/2026/03/18/39bd8ffbee094fdf9bd6c4415a1597c0.png"
+        }
+      ],
+      "companions": [
+        {
+          "name": "客服-CC",
+          "img": "/images/shops/4am/companion-1.png",
+          "body": "",
+          "sourceUrl": "https://4am.sybb.pw/companions",
+          "sourceLevel": "",
+          "games": [],
+          "rate": null,
+          "userId": "ref-4am-1",
+          "shop": "4AM电竞",
+          "imgSource": "https://shenyun1.file.sybb.pw/173728/2026/05/27/c4a3abed4f59433fa779b1e1378cdf2a.jpeg"
+        },
+        {
+          "name": "三百百",
+          "img": "/images/shops/4am/companion-2.png",
+          "body": "嘻嘻",
+          "sourceUrl": "https://4am.sybb.pw/companions",
+          "sourceLevel": "三角洲行动-明星陪绝地求生PUBG-明星陪",
+          "games": [
+            "delta"
+          ],
+          "rate": null,
+          "userId": "ref-4am-2",
+          "shop": "4AM电竞",
+          "imgSource": "https://shenyun1.file.sybb.pw/173728/2026/05/16/f3ddba2318b84e2289ca7f8a74bb63bf.jpeg"
+        },
+        {
+          "name": "921",
+          "img": "/images/shops/4am/companion-3.png",
+          "body": "1",
+          "sourceUrl": "https://4am.sybb.pw/companions",
+          "sourceLevel": "",
+          "games": [],
+          "rate": null,
+          "userId": "ref-4am-3",
+          "shop": "4AM电竞",
+          "imgSource": "https://shenyun1.file.sybb.pw/173728/2026/10/10/1b2b18e7245041adba88f5809d219437.png"
+        },
+        {
+          "name": "山雨",
+          "img": "/images/shops/4am/companion-4.jpg",
+          "body": "三角洲硬核技术陪枪稳意识强带你上分声音清晰好听脾气好，听指挥好沟通，全程无配合，压力高效可靠，主接绝密各类单，随时",
+          "sourceUrl": "https://4am.sybb.pw/companions",
+          "sourceLevel": "三角洲行动-Pro",
+          "games": [
+            "delta"
+          ],
+          "rate": null,
+          "userId": "ref-4am-4",
+          "shop": "4AM电竞",
+          "imgSource": "https://shenyun1.file.sybb.pw/173728/2026/05/06/cf74d57197c54a46af88916caf67d447.jpeg"
+        },
+        {
+          "name": "彦熙",
+          "img": "/images/shops/4am/companion-5.jpg",
+          "body": "全图都熟，威龙绝活哥，其它角色也会玩，人不冷话很多",
+          "sourceUrl": "https://4am.sybb.pw/companions",
+          "sourceLevel": "三角洲行动-Pro",
+          "games": [
+            "delta"
+          ],
+          "rate": null,
+          "userId": "ref-4am-5",
+          "shop": "4AM电竞",
+          "imgSource": "https://shenyun1.file.sybb.pw/173728/2026/03/28/d239df854abb4f839135638a91534783.png"
+        },
+        {
+          "name": "八条",
+          "img": "/images/shops/4am/companion-6.jpg",
+          "body": "Midnights become my afternoons.",
+          "sourceUrl": "https://4am.sybb.pw/companions",
+          "sourceLevel": "",
+          "games": [],
+          "rate": null,
+          "userId": "ref-4am-6",
+          "shop": "4AM电竞",
+          "imgSource": "https://shenyun1.file.sybb.pw/173728/2026/03/13/a457a23e2d734ac6b0124acb2869e35f.jpeg"
+        }
+      ],
+      "tier": "标准型",
+      "tierIsDemo": true,
+      "rating": null,
+      "coverImageSource": "https://shenyun1.file.sybb.pw/173728/2026/04/30/cd116b0314d3427988aad34044dd9671.jpg",
+      "missingFields": [
+        "平台评分",
+        "平台店铺档次认证",
+        "实时接单状态",
+        "套餐人数和时长"
+      ]
+    },
+    {
+      "id": "xuezu",
+      "name": "血族电竞",
+      "sourceUrl": "https://xz.sybb.pw/pricing",
+      "description": "公开价目与陪玩展示，报价和安排以原店铺确认为准。",
+      "games": [
+        "delta",
+        "valorant",
+        "league"
+      ],
+      "mainGames": [
+        "delta",
+        "valorant"
+      ],
+      "coverImage": "/images/shops/xuezu/cover.png",
+      "products": [
+        {
+          "title": "400保底1500W 累计带出1个大红砖",
+          "image": "/images/shops/xuezu/product-1.png",
+          "sourceUrl": "https://xz.sybb.pw/pricing/product/660694803333",
+          "price": 400.0,
+          "gameId": "delta",
+          "category": "escort",
+          "description": "",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "xuezu-product-1",
+          "imageSource": "https://shenyun1.file.sybb.pw/451197/2026/04/30/8c0ddb7bed3c449c9a9ba3b12becd4f1.png"
+        },
+        {
+          "title": "800保底3000W 累计带出2个大红砖",
+          "image": "/images/shops/xuezu/product-2.jpg",
+          "sourceUrl": "https://xz.sybb.pw/pricing/product/660707895301",
+          "price": 800.0,
+          "gameId": "delta",
+          "category": "escort",
+          "description": "",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "xuezu-product-2",
+          "imageSource": "https://shenyun1.file.sybb.pw/451197/2026/04/30/5753f0a808114d398e389f6b3168d1d3.jpg"
+        },
+        {
+          "title": "1200保底7500万 累计带出5个大红砖",
+          "image": "/images/shops/xuezu/product-3.png",
+          "sourceUrl": "https://xz.sybb.pw/pricing/product/660709100869",
+          "price": 2200.0,
+          "gameId": "delta",
+          "category": "escort",
+          "description": "",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "xuezu-product-3",
+          "imageSource": "https://shenyun1.file.sybb.pw/451197/2026/04/30/70da645cc28d48dd9c9cb73d3178053e.png"
+        },
+        {
+          "title": "4000保底1.5亿 累计带出10个大红砖",
+          "image": "/images/shops/xuezu/product-4.png",
+          "sourceUrl": "https://xz.sybb.pw/pricing/product/660710881349",
+          "price": 4400.0,
+          "gameId": "delta",
+          "category": "escort",
+          "description": "",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "xuezu-product-4",
+          "imageSource": "https://shenyun1.file.sybb.pw/451197/2026/04/30/b1b2b162a5b44c32a7ab87e39999a955.png"
+        }
+      ],
+      "companions": [
+        {
+          "name": "折雪",
+          "img": "/images/shops/xuezu/companion-1.jpg",
+          "body": "",
+          "sourceUrl": "https://xz.sybb.pw/companions",
+          "sourceLevel": "纯血族明星陪玩",
+          "games": [],
+          "rate": null,
+          "userId": "ref-xuezu-1",
+          "shop": "血族电竞",
+          "imgSource": "https://shenyun1.file.sybb.pw/451197/2026/08/19/4e401a5f1ff84f039463179fd485193e.jpg"
+        },
+        {
+          "name": "三郎",
+          "img": "/images/shops/xuezu/companion-2.jpg",
+          "body": "",
+          "sourceUrl": "https://xz.sybb.pw/companions",
+          "sourceLevel": "新世代",
+          "games": [],
+          "rate": null,
+          "userId": "ref-xuezu-2",
+          "shop": "血族电竞",
+          "imgSource": "https://shenyun1.file.sybb.pw/451197/2026/08/27/86fd6d9648ed478f99c563c75c1cf837.jpg"
+        },
+        {
+          "name": "小耶曲",
+          "img": "/images/shops/xuezu/companion-3.jpg",
+          "body": "",
+          "sourceUrl": "https://xz.sybb.pw/companions",
+          "sourceLevel": "",
+          "games": [],
+          "rate": null,
+          "userId": "ref-xuezu-3",
+          "shop": "血族电竞",
+          "imgSource": "https://shenyun1.file.sybb.pw/451197/2026/09/08/dc467884fe944fb3b903d988e36b7144.jpg"
+        },
+        {
+          "name": "虎子",
+          "img": "/images/shops/xuezu/companion-4.png",
+          "body": "",
+          "sourceUrl": "https://xz.sybb.pw/companions",
+          "sourceLevel": "新世代",
+          "games": [],
+          "rate": null,
+          "userId": "ref-xuezu-4",
+          "shop": "血族电竞",
+          "imgSource": "https://shenyun1.file.sybb.pw/451197/2026/08/18/5f3e0a6615f949b5bbde9e64427199ca.jpg"
+        },
+        {
+          "name": "老张",
+          "img": "/images/shops/xuezu/companion-5.png",
+          "body": "",
+          "sourceUrl": "https://xz.sybb.pw/companions",
+          "sourceLevel": "纯血族明星陪玩",
+          "games": [],
+          "rate": null,
+          "userId": "ref-xuezu-5",
+          "shop": "血族电竞",
+          "imgSource": "https://shenyun1.file.sybb.pw/451197/2026/04/30/016185b0f3264ee186f47ee08ca0153d.png"
+        },
+        {
+          "name": "温山",
+          "img": "/images/shops/xuezu/companion-6.jpg",
+          "body": "",
+          "sourceUrl": "https://xz.sybb.pw/companions",
+          "sourceLevel": "新世代",
+          "games": [],
+          "rate": null,
+          "userId": "ref-xuezu-6",
+          "shop": "血族电竞",
+          "imgSource": "https://shenyun1.file.sybb.pw/451197/2026/11/27/64dd57ddfa4a4521a93761c98e73b26d.jpg"
+        }
+      ],
+      "tier": "舒适型",
+      "tierIsDemo": true,
+      "rating": null,
+      "coverImageSource": "https://shenyun1.file.sybb.pw/451197/2026/08/15/139a31f1dfdf41ec977d6a977ccc8435.png",
+      "missingFields": [
+        "平台评分",
+        "平台店铺档次认证",
+        "实时接单状态",
+        "套餐人数和时长"
+      ]
+    },
+    {
+      "id": "jll",
+      "name": "聚琳琅电竞",
+      "sourceUrl": "https://www.jllyx.com/",
+      "description": "三角洲行动服务与趣味玩法目录。",
+      "games": [
+        "delta"
+      ],
+      "mainGames": [
+        "delta"
+      ],
+      "coverImage": "/images/shops/jll/cover.png",
+      "products": [
+        {
+          "title": "深渊之塔【独创】",
+          "image": "/images/shops/jll/product-1.png",
+          "sourceUrl": "https://www.jllyx.com/",
+          "price": 1588,
+          "gameId": "delta",
+          "category": "fun",
+          "description": "下单后复制下单凭证联系客服派单~点击图片可查看该趣味单介绍",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "jll-product-1",
+          "imageSource": "https://www.jllyx.com/uploads/caca0e6f-1a04-4ca7-b03a-ab2aecf7412c.png"
+        },
+        {
+          "title": "翻翻乐【专属房间】",
+          "image": "/images/shops/jll/product-2.png",
+          "sourceUrl": "https://www.jllyx.com/",
+          "price": 688,
+          "gameId": "delta",
+          "category": "fun",
+          "description": "注翻一次代表翻一组牌（两张）\n仅计算成功撤离带出的红",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "jll-product-2",
+          "imageSource": "https://www.jllyx.com/uploads/4dbba64e-7ded-43be-a215-36f2849ab5a3.png"
+        },
+        {
+          "title": "258保底1888W（绝密）",
+          "image": "/images/shops/jll/product-3.jpg",
+          "sourceUrl": "https://www.jllyx.com/",
+          "price": 258,
+          "gameId": "delta",
+          "category": "escort",
+          "description": "下单后复制下单信息联系客服派单（禁止板板私带aw子弹进图 ）",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "jll-product-3",
+          "imageSource": "https://www.jllyx.com/uploads/6f4e112d-42e4-4583-8501-8ee51e357052.jpg"
+        },
+        {
+          "title": "飞行棋大作战【专属房间】",
+          "image": "/images/shops/jll/product-4.png",
+          "sourceUrl": "https://www.jllyx.com/",
+          "price": 1688,
+          "gameId": "delta",
+          "category": "fun",
+          "description": "下单后复制下单凭证联系客服派单~点击图片可查看该趣味单介绍",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "jll-product-4",
+          "imageSource": "https://www.jllyx.com/uploads/46f9a4d3-9333-40f4-aaff-99a0aadf8705.png"
+        }
+      ],
+      "companions": [],
+      "tier": "高端型",
+      "tierIsDemo": true,
+      "rating": null,
+      "coverImageSource": "https://www.jllyx.com/uploads/caca0e6f-1a04-4ca7-b03a-ab2aecf7412c.png",
+      "missingFields": [
+        "平台评分",
+        "平台店铺档次认证",
+        "实时接单状态",
+        "套餐人数和时长",
+        "公开陪玩名册"
+      ]
+    },
+    {
+      "id": "zhan",
+      "name": "战一下电竞",
+      "sourceUrl": "https://zhan1x.com/",
+      "description": "三角洲行动护航、趣味与陪玩教学。",
+      "games": [
+        "delta"
+      ],
+      "mainGames": [
+        "delta"
+      ],
+      "coverImage": "/images/shops/zhan/cover.png",
+      "products": [
+        {
+          "title": "赌约体验单",
+          "image": "/images/shops/zhan/product-1.png",
+          "sourceUrl": "https://zhan1x.com/services",
+          "price": 288,
+          "gameId": "delta",
+          "category": "fun",
+          "description": "单局带出1000w",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "zhan-product-1",
+          "imageSource": "https://zhan1x.com/logo.png"
+        },
+        {
+          "title": "赌油单【标准版】",
+          "image": "/images/shops/zhan/product-2.png",
+          "sourceUrl": "https://zhan1x.com/services",
+          "price": 209,
+          "gameId": "delta",
+          "category": "fun",
+          "description": "最高保底988w内出火箭燃料结单【出火箭燃料也要打满488w保底】",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "zhan-product-2",
+          "imageSource": "https://zhan1x.com/logo.png"
+        },
+        {
+          "title": "赌油单【困难版】",
+          "image": "/images/shops/zhan/product-3.png",
+          "sourceUrl": "https://zhan1x.com/services",
+          "price": 588,
+          "gameId": "delta",
+          "category": "fun",
+          "description": "最高保底3588w内出火箭燃料结单【出火箭燃料也要打满1588w保底】",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "zhan-product-3",
+          "imageSource": "https://zhan1x.com/logo.png"
+        },
+        {
+          "title": "赌油单【不出不结版】",
+          "image": "/images/shops/zhan/product-4.png",
+          "sourceUrl": "https://zhan1x.com/services",
+          "price": 988,
+          "gameId": "delta",
+          "category": "fun",
+          "description": "不出火箭燃料不结单【出火箭燃料也要打满4288w保底】",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "zhan-product-4",
+          "imageSource": "https://zhan1x.com/logo.png"
+        }
+      ],
+      "companions": [],
+      "tier": "尊享型",
+      "tierIsDemo": true,
+      "rating": null,
+      "coverImageSource": "https://zhan1x.com/logo.png",
+      "missingFields": [
+        "平台评分",
+        "平台店铺档次认证",
+        "实时接单状态",
+        "套餐人数和时长",
+        "公开陪玩名册"
+      ]
+    },
+    {
+      "id": "121",
+      "name": "121电竞",
+      "sourceUrl": "https://www.121esportsclub.com/",
+      "description": "三角洲行动陪玩、护航与趣味服务。",
+      "games": [
+        "delta"
+      ],
+      "mainGames": [
+        "delta"
+      ],
+      "coverImage": "/images/shops/121/cover.jpg",
+      "products": [
+        {
+          "title": "机密娱乐",
+          "image": "/images/shops/121/product-1.jpg",
+          "sourceUrl": "https://www.121esportsclub.com/",
+          "price": 60.0,
+          "gameId": "delta",
+          "category": "escort",
+          "description": "1.指定女护+20R/H\n2.1p2 +10R/H机密，+20R/H绝密",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "121-product-1",
+          "imageSource": "https://www.121esportsclub.com/uploads/89b5e24707a8554d724f1ca236124597.jpg"
+        },
+        {
+          "title": "机密s",
+          "image": "/images/shops/121/product-2.jpg",
+          "sourceUrl": "https://www.121esportsclub.com/",
+          "price": 108.0,
+          "gameId": "delta",
+          "category": "escort",
+          "description": "1.指定女护+20R/H\n2.1p2 +10R/H机密，+20R/H绝密",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "121-product-2",
+          "imageSource": "https://www.121esportsclub.com/uploads/82b5d8ede1e7455d6c04166c8ee26523.jpg"
+        },
+        {
+          "title": "机密pro",
+          "image": "/images/shops/121/product-3.jpg",
+          "sourceUrl": "https://www.121esportsclub.com/",
+          "price": 138.0,
+          "gameId": "delta",
+          "category": "escort",
+          "description": "1.指定女护+20R/H\n2.1p2 +10R/H机密，+20R/H绝密",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "121-product-3",
+          "imageSource": "https://www.121esportsclub.com/uploads/b0caa17efd6e2bcb44763ca6bf8b961f.jpg"
+        },
+        {
+          "title": "机密魔王",
+          "image": "/images/shops/121/product-4.jpg",
+          "sourceUrl": "https://www.121esportsclub.com/",
+          "price": 168.0,
+          "gameId": "delta",
+          "category": "escort",
+          "description": "1.指定女护+20R/H\n2.1p2 +10R/H机密，+20R/H绝密",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "121-product-4",
+          "imageSource": "https://www.121esportsclub.com/uploads/27a1ed2ff5e69b335ca1294cffa15211.jpg"
+        }
+      ],
+      "companions": [],
+      "tier": "经济型",
+      "tierIsDemo": true,
+      "rating": null,
+      "coverImageSource": "https://www.121esportsclub.com/assets/121-banner-1280.jpg",
+      "missingFields": [
+        "平台评分",
+        "平台店铺档次认证",
+        "实时接单状态",
+        "套餐人数和时长",
+        "公开陪玩名册"
+      ]
+    },
+    {
+      "id": "mihu",
+      "name": "米胡电竞",
+      "sourceUrl": "https://mihu88.com/",
+      "description": "游戏陪玩、语音陪伴与公开阵容。",
+      "games": [
+        "valorant",
+        "league",
+        "delta",
+        "tft"
+      ],
+      "mainGames": [
+        "valorant",
+        "league"
+      ],
+      "coverImage": "/images/shops/mihu/cover.webp",
+      "products": [
+        {
+          "title": "特战英豪陪玩",
+          "image": "/images/shops/mihu/product-1.webp",
+          "sourceUrl": "https://mihu88.com/pricing",
+          "price": null,
+          "gameId": "valorant",
+          "category": "experience",
+          "description": "",
+          "currency": null,
+          "people": null,
+          "hours": null,
+          "id": "mihu-product-1",
+          "imageSource": "https://mihu88.com/pricing/image/99defaa8-80e2-4233-989f-06946bd7ee71?v=4&w=480"
+        },
+        {
+          "title": "APEX陪玩",
+          "image": "/images/shops/mihu/product-2.webp",
+          "sourceUrl": "https://mihu88.com/pricing",
+          "price": null,
+          "gameId": "delta",
+          "category": "experience",
+          "description": "",
+          "currency": null,
+          "people": null,
+          "hours": null,
+          "id": "mihu-product-2",
+          "imageSource": "https://mihu88.com/pricing/image/01850cfa-a8ed-4279-bd74-51ad6035c041?v=2&w=480"
+        },
+        {
+          "title": "英雄联盟陪玩",
+          "image": "/images/shops/mihu/product-3.jpg",
+          "sourceUrl": "https://mihu88.com/pricing",
+          "price": null,
+          "gameId": "league",
+          "category": "experience",
+          "description": "",
+          "currency": null,
+          "people": null,
+          "hours": null,
+          "id": "mihu-product-3",
+          "imageSource": "https://mihu88.com/pricing/image/9c20286a-d07c-48ba-8014-96e43508cf20?v=2"
+        },
+        {
+          "title": "联盟战棋陪玩",
+          "image": "/images/shops/mihu/product-4.jpg",
+          "sourceUrl": "https://mihu88.com/pricing",
+          "price": null,
+          "gameId": "tft",
+          "category": "experience",
+          "description": "",
+          "currency": null,
+          "people": null,
+          "hours": null,
+          "id": "mihu-product-4",
+          "imageSource": "https://mihu88.com/pricing/image/42deddcb-ae55-4c45-8538-05b12df39017?v=2"
+        }
+      ],
+      "companions": [
+        {
+          "name": "特雷西",
+          "img": "/images/shops/mihu/companion-1.png",
+          "body": "Valorant女寶寶娛樂",
+          "sourceUrl": "https://mihu88.com/talents",
+          "sourceLevel": "Valorant女寶寶娛樂",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-mihu-1",
+          "shop": "米胡电竞",
+          "imgSource": "https://cdn.discordapp.com/avatars/1456333465799622733/21f13c138025b84508e06072a8d54b34.png?size=128"
+        },
+        {
+          "name": "小霧",
+          "img": "/images/shops/mihu/companion-2.png",
+          "body": "ValorantLOLSteam 遊戲女寶寶娛樂",
+          "sourceUrl": "https://mihu88.com/talents",
+          "sourceLevel": "ValorantLOLSteam 遊戲女寶寶娛樂",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-mihu-2",
+          "shop": "米胡电竞",
+          "imgSource": "https://cdn.discordapp.com/avatars/1236666999367536642/b1874e705010768aeb88c1400fad81b0.png?size=128"
+        },
+        {
+          "name": "6个6",
+          "img": "/images/shops/mihu/companion-3.png",
+          "body": "ValorantSteam 遊戲男寶寶娛樂",
+          "sourceUrl": "https://mihu88.com/talents",
+          "sourceLevel": "ValorantSteam 遊戲男寶寶娛樂",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-mihu-3",
+          "shop": "米胡电竞",
+          "imgSource": "https://cdn.discordapp.com/avatars/1061898569969303563/7460acc505d95a66f29d12946af1498e.png?size=128"
+        },
+        {
+          "name": "旭柚",
+          "img": "/images/shops/mihu/companion-4.png",
+          "body": "Valorant女寶寶娛樂",
+          "sourceUrl": "https://mihu88.com/talents",
+          "sourceLevel": "Valorant女寶寶娛樂",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-mihu-4",
+          "shop": "米胡电竞",
+          "imgSource": "https://cdn.discordapp.com/avatars/937980997377589368/a322bbf7d6e398e6dd662dd91b2129bf.png?size=128"
+        },
+        {
+          "name": "丁丁",
+          "img": "/images/shops/mihu/companion-5.png",
+          "body": "ValorantLOLSteam 遊戲女寶寶",
+          "sourceUrl": "https://mihu88.com/talents",
+          "sourceLevel": "ValorantLOLSteam 遊戲女寶寶",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-mihu-5",
+          "shop": "米胡电竞",
+          "imgSource": "https://cdn.discordapp.com/avatars/483192401729421312/c4c559c3c604bbeff9774969bdd31ea1.png?size=128"
+        },
+        {
+          "name": "屿风",
+          "img": "/images/shops/mihu/companion-6.png",
+          "body": "ValorantSteam 遊戲女寶寶娛樂",
+          "sourceUrl": "https://mihu88.com/talents",
+          "sourceLevel": "ValorantSteam 遊戲女寶寶娛樂",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-mihu-6",
+          "shop": "米胡电竞",
+          "imgSource": "https://cdn.discordapp.com/avatars/1543195216973135893/f91de0ec0b7b0ea394f5bf09c24f1d57.png?size=128"
+        }
+      ],
+      "tier": "标准型",
+      "tierIsDemo": true,
+      "rating": null,
+      "coverImageSource": "https://mihu88.com/images/optimized/portal-brand.webp",
+      "missingFields": [
+        "平台评分",
+        "平台店铺档次认证",
+        "实时接单状态",
+        "套餐人数和时长"
+      ]
+    },
+    {
+      "id": "tangzhou",
+      "name": "棠舟电竞",
+      "sourceUrl": "https://www.tangzhoudj.com/",
+      "description": "游戏师服务专区，按玩法查看价目和规则。",
+      "games": [
+        "valorant",
+        "delta"
+      ],
+      "mainGames": [
+        "valorant",
+        "delta"
+      ],
+      "coverImage": "/images/shops/tangzhou/cover.png",
+      "products": [
+        {
+          "title": "赋能・男陪・无畏契约（局）",
+          "image": "/images/shops/tangzhou/product-1.jpg",
+          "sourceUrl": "https://www.tangzhoudj.com/ywnr/detail?id=622",
+          "price": null,
+          "gameId": "valorant",
+          "category": "experience",
+          "description": "",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "tangzhou-product-1",
+          "imageSource": "https://tzdjoss.oss-cn-chengdu.aliyuncs.com/public/images/A1-69cba36934195.jpg"
+        },
+        {
+          "title": "赋能・男陪・无畏契约（小时）",
+          "image": "/images/shops/tangzhou/product-2.jpg",
+          "sourceUrl": "https://www.tangzhoudj.com/ywnr/detail?id=621",
+          "price": null,
+          "gameId": "valorant",
+          "category": "experience",
+          "description": "",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "tangzhou-product-2",
+          "imageSource": "https://tzdjoss.oss-cn-chengdu.aliyuncs.com/public/images/A1-69cba35f52c81.jpg"
+        },
+        {
+          "title": "神话・男陪・无畏契约（局）",
+          "image": "/images/shops/tangzhou/product-3.jpg",
+          "sourceUrl": "https://www.tangzhoudj.com/ywnr/detail?id=620",
+          "price": null,
+          "gameId": "valorant",
+          "category": "experience",
+          "description": "",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "tangzhou-product-3",
+          "imageSource": "https://tzdjoss.oss-cn-chengdu.aliyuncs.com/public/images/A1-69cba355d31b8.jpg"
+        },
+        {
+          "title": "神话・男陪・无畏契约（小时）",
+          "image": "/images/shops/tangzhou/product-4.jpg",
+          "sourceUrl": "https://www.tangzhoudj.com/ywnr/detail?id=619",
+          "price": null,
+          "gameId": "valorant",
+          "category": "experience",
+          "description": "",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "tangzhou-product-4",
+          "imageSource": "https://tzdjoss.oss-cn-chengdu.aliyuncs.com/public/images/A1-69cba34c45730.jpg"
+        }
+      ],
+      "companions": [
+        {
+          "name": "kitty",
+          "img": "/images/shops/tangzhou/companion-1.jpg",
+          "body": "",
+          "sourceUrl": "https://www.tangzhoudj.com/ywnr/list?yxlxid=13",
+          "sourceLevel": "",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-tangzhou-1",
+          "shop": "棠舟电竞",
+          "imgSource": "https://apis.tangzhoudj.com/capi/localfile/avatar/A1-6ad4e7a653d63.jpg"
+        },
+        {
+          "name": "鱼丸",
+          "img": "/images/shops/tangzhou/companion-2.jpg",
+          "body": "",
+          "sourceUrl": "https://www.tangzhoudj.com/ywnr/list?yxlxid=13",
+          "sourceLevel": "",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-tangzhou-2",
+          "shop": "棠舟电竞",
+          "imgSource": "https://apis.tangzhoudj.com/uploads/avatar/A1-6b044fa5ba51b.jpg"
+        },
+        {
+          "name": "南柠",
+          "img": "/images/shops/tangzhou/companion-3.jpg",
+          "body": "",
+          "sourceUrl": "https://www.tangzhoudj.com/ywnr/list?yxlxid=13",
+          "sourceLevel": "",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-tangzhou-3",
+          "shop": "棠舟电竞",
+          "imgSource": "https://tzdjoss.oss-cn-chengdu.aliyuncs.com/public/images/A1-6a33811e3750c.jpg"
+        },
+        {
+          "name": "鱼宝",
+          "img": "/images/shops/tangzhou/companion-4.jpg",
+          "body": "",
+          "sourceUrl": "https://www.tangzhoudj.com/ywnr/list?yxlxid=13",
+          "sourceLevel": "",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-tangzhou-4",
+          "shop": "棠舟电竞",
+          "imgSource": "https://apis.tangzhoudj.com/uploads/avatar/A1-6b101542e31cc.jpg"
+        },
+        {
+          "name": "娜野梅",
+          "img": "/images/shops/tangzhou/companion-5.jpg",
+          "body": "",
+          "sourceUrl": "https://www.tangzhoudj.com/ywnr/list?yxlxid=13",
+          "sourceLevel": "",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-tangzhou-5",
+          "shop": "棠舟电竞",
+          "imgSource": "https://tzdjoss.oss-cn-chengdu.aliyuncs.com/public/images/A1-695e7f19874ac.jpeg"
+        },
+        {
+          "name": "小韵",
+          "img": "/images/shops/tangzhou/companion-6.jpg",
+          "body": "",
+          "sourceUrl": "https://www.tangzhoudj.com/ywnr/list?yxlxid=13",
+          "sourceLevel": "",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-tangzhou-6",
+          "shop": "棠舟电竞",
+          "imgSource": "https://apis.tangzhoudj.com/uploads/avatar/A1-6b04450e8f5f1.jpg"
+        }
+      ],
+      "tier": "舒适型",
+      "tierIsDemo": true,
+      "rating": null,
+      "coverImageSource": "https://tzdjoss.oss-cn-chengdu.aliyuncs.com/public/images/A1-69d06c010f52e.png",
+      "missingFields": [
+        "平台评分",
+        "平台店铺档次认证",
+        "实时接单状态",
+        "套餐人数和时长"
+      ]
+    },
+    {
+      "id": "youzi",
+      "name": "柚子陪玩公会",
+      "sourceUrl": "https://www.youzyplay.com/list",
+      "description": "公开陪玩列表，支持按游戏和昵称查找。",
+      "games": [
+        "valorant",
+        "league",
+        "delta",
+        "counterstrike"
+      ],
+      "mainGames": [
+        "valorant",
+        "league"
+      ],
+      "coverImage": "/images/shops/youzi/cover.png",
+      "products": [
+        {
+          "title": "天地缓缓 · 瓦洛兰特陪玩",
+          "image": "/images/shops/youzi/product-1.jpg",
+          "sourceUrl": "https://www.youzyplay.com/list",
+          "price": 85.0,
+          "gameId": "valorant",
+          "category": "experience",
+          "description": "主玩烟哨信息 板板天品魔丸护",
+          "currency": null,
+          "people": null,
+          "hours": null,
+          "id": "youzi-product-1",
+          "imageSource": "https://www.youzyplay.com/uploads/images/%E5%A4%A9%E5%9C%B0%E7%BC%93%E7%BC%93.jpg"
+        },
+        {
+          "title": "pp · 瓦洛兰特陪玩",
+          "image": "/images/shops/youzi/product-2.jpg",
+          "sourceUrl": "https://www.youzyplay.com/list",
+          "price": 120.0,
+          "gameId": "valorant",
+          "category": "experience",
+          "description": "双服赋能，全位置精通，暴力瞄准，夸夸大王",
+          "currency": null,
+          "people": null,
+          "hours": null,
+          "id": "youzi-product-2",
+          "imageSource": "https://www.youzyplay.com/uploads/images/ppwyns4.jpg"
+        },
+        {
+          "title": "FrxstY · 瓦洛兰特陪玩",
+          "image": "/images/shops/youzi/product-3.jpg",
+          "sourceUrl": "https://www.youzyplay.com/list",
+          "price": 160.0,
+          "gameId": "valorant",
+          "category": "experience",
+          "description": "欧服比我厉害的很多，但是全能16岁edg青训只有我一个",
+          "currency": null,
+          "people": null,
+          "hours": null,
+          "id": "youzi-product-3",
+          "imageSource": "https://www.youzyplay.com/uploads/images/frisys3.jpg"
+        },
+        {
+          "title": "洗洗 · 瓦洛兰特陪玩",
+          "image": "/images/shops/youzi/product-4.jpg",
+          "sourceUrl": "https://www.youzyplay.com/list",
+          "price": 88.0,
+          "gameId": "valorant",
+          "category": "experience",
+          "description": "主玩烟哨，话多不高冷，会夸夸，希望可以陪到你ovo",
+          "currency": null,
+          "people": null,
+          "hours": null,
+          "id": "youzi-product-4",
+          "imageSource": "https://www.youzyplay.com/uploads/images/%E6%B4%97%E6%B4%97sh.jpg"
+        }
+      ],
+      "companions": [
+        {
+          "name": "天地缓缓",
+          "img": null,
+          "body": "主玩烟哨信息 板板天品魔丸护",
+          "sourceUrl": "https://www.youzyplay.com/list",
+          "sourceLevel": "钻石",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-youzi-1",
+          "shop": "柚子陪玩公会",
+          "imgSource": "https://cdn.discordapp.com/avatars/1076943871453450350/ca7dc3046a81bd6317cd466571299aa0.webp?size=256"
+        },
+        {
+          "name": "pp",
+          "img": "/images/shops/youzi/companion-2.webp",
+          "body": "双服赋能，全位置精通，暴力瞄准，夸夸大王",
+          "sourceUrl": "https://www.youzyplay.com/list",
+          "sourceLevel": "神话2",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-youzi-2",
+          "shop": "柚子陪玩公会",
+          "imgSource": "https://cdn.discordapp.com/avatars/1543003306824179776/a42239fa3c318912694b3b243560f00f.webp?size=256"
+        },
+        {
+          "name": "FrxstY",
+          "img": "/images/shops/youzi/companion-3.webp",
+          "body": "欧服比我厉害的很多，但是全能16岁edg青训只有我一个",
+          "sourceUrl": "https://www.youzyplay.com/list",
+          "sourceLevel": "赋能",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-youzi-3",
+          "shop": "柚子陪玩公会",
+          "imgSource": "https://cdn.discordapp.com/avatars/810427178268360704/2caeca5ee417395302e3b5c9ea65fd82.webp?size=256"
+        },
+        {
+          "name": "洗洗",
+          "img": "/images/shops/youzi/companion-4.jpg",
+          "body": "主玩烟哨，话多不高冷，会夸夸，希望可以陪到你ovo",
+          "sourceUrl": "https://www.youzyplay.com/list",
+          "sourceLevel": "铂金",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-youzi-4",
+          "shop": "柚子陪玩公会",
+          "imgSource": "https://www.youzyplay.com/uploads/20261125/nrUDCegAtWZxkORgZnot4IDCttopO19olpbqUbOt.jpg"
+        },
+        {
+          "name": "拼多多",
+          "img": "/images/shops/youzi/companion-5.webp",
+          "body": "我出生的那一天，是上帝觉得不能没有我的那一天OvO",
+          "sourceUrl": "https://www.youzyplay.com/list",
+          "sourceLevel": "超凡",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-youzi-5",
+          "shop": "柚子陪玩公会",
+          "imgSource": "https://cdn.discordapp.com/avatars/1303464822393933938/85d31514bda8150fdfb957fe3294386d.webp?size=256"
+        },
+        {
+          "name": "Tracy",
+          "img": "/images/shops/youzi/companion-6.webp",
+          "body": "国服赋能欧服神三心态好老板指哪我打哪",
+          "sourceUrl": "https://www.youzyplay.com/list",
+          "sourceLevel": "神话2",
+          "games": [
+            "valorant"
+          ],
+          "rate": null,
+          "userId": "ref-youzi-6",
+          "shop": "柚子陪玩公会",
+          "imgSource": "https://cdn.discordapp.com/avatars/1560735301381521491/6c1e845075606a47033c45f515a104fb.webp?size=256"
+        }
+      ],
+      "tier": "高端型",
+      "tierIsDemo": true,
+      "rating": null,
+      "coverImageSource": "https://www.youzyplay.com/uploads/images/faebe6407805f40f7398733840c8bef4.png",
+      "missingFields": [
+        "平台评分",
+        "平台店铺档次认证",
+        "实时接单状态",
+        "套餐人数和时长"
+      ]
+    },
+    {
+      "id": "zhuoqu",
+      "name": "卓趣互娱",
+      "sourceUrl": "https://dfpeiwan.com/services/",
+      "description": "面向国服和国际服玩家提供中文组队服务。",
+      "games": [
+        "delta"
+      ],
+      "mainGames": [
+        "delta"
+      ],
+      "coverImage": "/images/shops/zhuoqu/cover.webp",
+      "products": [
+        {
+          "title": "娱乐陪玩",
+          "image": "/images/shops/zhuoqu/product-1.webp",
+          "sourceUrl": "https://dfpeiwan.com/services/",
+          "price": null,
+          "gameId": "delta",
+          "category": "experience",
+          "description": "具体服务器、人数、时长与价格以店铺确认为准。",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "zhuoqu-product-1",
+          "imageSource": "https://dfpeiwan.com/assets/delta-squad-briefing.webp"
+        },
+        {
+          "title": "指定物资与撞车",
+          "image": "/images/shops/zhuoqu/product-2.webp",
+          "sourceUrl": "https://dfpeiwan.com/services/",
+          "price": null,
+          "gameId": "delta",
+          "category": "escort",
+          "description": "具体服务器、人数、时长与价格以店铺确认为准。",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "zhuoqu-product-2",
+          "imageSource": "https://dfpeiwan.com/assets/delta-base-service.webp"
+        },
+        {
+          "title": "护航连撤",
+          "image": "/images/shops/zhuoqu/product-3.webp",
+          "sourceUrl": "https://dfpeiwan.com/services/",
+          "price": null,
+          "gameId": "delta",
+          "category": "escort",
+          "description": "具体服务器、人数、时长与价格以店铺确认为准。",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "zhuoqu-product-3",
+          "imageSource": "https://dfpeiwan.com/assets/delta-escort-collection.webp"
+        },
+        {
+          "title": "任务与趣味单",
+          "image": "/images/shops/zhuoqu/product-4.webp",
+          "sourceUrl": "https://dfpeiwan.com/services/",
+          "price": null,
+          "gameId": "delta",
+          "category": "fun",
+          "description": "具体服务器、人数、时长与价格以店铺确认为准。",
+          "currency": "CNY",
+          "people": null,
+          "hours": null,
+          "id": "zhuoqu-product-4",
+          "imageSource": "https://dfpeiwan.com/assets/delta-fun-collection.webp"
+        }
+      ],
+      "companions": [],
+      "tier": "尊享型",
+      "tierIsDemo": true,
+      "rating": null,
+      "coverImageSource": "https://dfpeiwan.com/assets/zhuoqu-logo-wide-clean.webp",
+      "missingFields": [
+        "平台评分",
+        "平台店铺档次认证",
+        "实时接单状态",
+        "套餐人数和时长",
+        "公开陪玩名册"
+      ]
+    }
+  ],
+  "downloadErrors": [
+    [
+      "youzi",
+      "companion-1",
+      "HTTP Error 404: Not Found"
+    ]
+  ]
+}
